@@ -26,5 +26,8 @@
 		<Row Tag="TXT_KEY_PROMOTION_SPUE_TU_TRANSFORMING_HELP">
 			<Text>Marker for the transitional unit; never granted to real units.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNITCLASS_SPUE_TU_TRANSITION">
+			<Text>Giga Fortress (Transforming)</Text>
+		</Row>
 	</Language_en_US>
 </GameData>

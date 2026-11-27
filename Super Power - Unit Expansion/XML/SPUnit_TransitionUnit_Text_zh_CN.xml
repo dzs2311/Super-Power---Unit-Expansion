@@ -26,5 +26,8 @@
 		<Row Tag="TXT_KEY_PROMOTION_SPUE_TU_TRANSFORMING_HELP">
 			<Text>过场单位标记，仅用于过滤与回收，玩家不可获得。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNITCLASS_SPUE_TU_TRANSITION">
+			<Text>超级要塞（变形中）</Text>
+		</Row>
 	</Language_zh_CN>
 </GameData>

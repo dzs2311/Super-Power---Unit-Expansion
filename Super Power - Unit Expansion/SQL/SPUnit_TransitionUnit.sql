@@ -8,15 +8,20 @@
 --==========================================================================================================================
 
 -- ----------------------------------------------------------------------------
--- 超级要塞（变形：海→空）
+-- 两个过场单位共用一个 UnitClass
+-- （同一时间只会存在一个过场单位，所以 MaxPlayerInstances = 1 就够）
 -- ----------------------------------------------------------------------------
 INSERT INTO UnitClasses
-		(Type,							Description,						DefaultUnit,				MaxPlayerInstances)
-VALUES	('UNITCLASS_SPUE_TU_SEA2AIR',	'TXT_KEY_UNIT_SPUE_TU_SEA2AIR',	'UNIT_SPUE_TU_SEA2AIR',		1);
+		(Type,								Description,								DefaultUnit,				MaxPlayerInstances)
+VALUES	('UNITCLASS_SPUE_TU_TRANSITION',	'TXT_KEY_UNITCLASS_SPUE_TU_TRANSITION',	'UNIT_SPUE_TU_SEA2AIR',		1);
+
+-- ----------------------------------------------------------------------------
+-- 超级要塞（变形：海→空）
+-- ----------------------------------------------------------------------------
 
 INSERT INTO Units 	
 		(Type, 									Class,										ProjectPrereq,				PrereqTech, 		PolicyBranchType,			RangedCombat,	Combat,		Range, 		AirInterceptRange,	ExtraMaintenanceCost,	Special, Cost, 		FaithCost, HurryCostModifier, 	RequiresFaithPurchaseEnabled, Moves,	CombatClass, Domain, DefaultUnitAI, Description,										Civilopedia,										Strategy, Help,														Pillage, MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, AdvancedStartCost, RangedCombatLimit, CombatLimit, ObsoleteTech, XPValueAttack, XPValueDefense, GoodyHutUpgradeUnitClass, UnitArtInfo,							UnitFlagIconOffset, UnitFlagAtlas,			PortraitIndex, 	IconAtlas,			NoMinorGifts)
-SELECT	'UNIT_SPUE_TU_SEA2AIR', 	'UNITCLASS_SPUE_TU_SEA2AIR', 	NULL,	NULL, 	'POLICY_BRANCH_AUTOCRACY',	1060,			1060,	    6, 			5,					60,						Special, -1, 		-1, -1,					RequiresFaithPurchaseEnabled, 8,   		CombatClass, Domain, DefaultUnitAI, 'TXT_KEY_UNIT_SPUE_TU_SEA2AIR',		'TXT_KEY_CIV5_SPUE_TU_SEA2AIR_TEXT', 	Strategy, 'TXT_KEY_UNIT_SPUE_TU_SEA2AIR_HELP', 		Pillage, MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, AdvancedStartCost, RangedCombatLimit, CombatLimit, ObsoleteTech, XPValueAttack, XPValueDefense, GoodyHutUpgradeUnitClass, 'ART_DEF_UNIT_SPUE_TU_SEA2AIR',	0,					'SPUE_HEAD_FLAG_ATLAS',	12,				'SPUE_IDEO_ATLAS',	1
+SELECT	'UNIT_SPUE_TU_SEA2AIR', 	'UNITCLASS_SPUE_TU_TRANSITION', 	NULL,	NULL, 	'POLICY_BRANCH_AUTOCRACY',	1060,			1060,	    6, 			5,					60,						Special, -1, 		-1, -1,					RequiresFaithPurchaseEnabled, 8,   		CombatClass, Domain, DefaultUnitAI, 'TXT_KEY_UNIT_SPUE_TU_SEA2AIR',		'TXT_KEY_CIV5_SPUE_TU_SEA2AIR_TEXT', 	Strategy, 'TXT_KEY_UNIT_SPUE_TU_SEA2AIR_HELP', 		Pillage, MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, AdvancedStartCost, RangedCombatLimit, CombatLimit, ObsoleteTech, XPValueAttack, XPValueDefense, GoodyHutUpgradeUnitClass, 'ART_DEF_UNIT_SPUE_TU_SEA2AIR',	0,					'SPUE_HEAD_FLAG_ATLAS',	12,				'SPUE_IDEO_ATLAS',	1
 FROM Units WHERE Type = 'UNIT_MISSILE_CRUISER';
 
 INSERT INTO Unit_FreePromotions (UnitType, PromotionType)
@@ -52,13 +57,10 @@ INSERT OR REPLACE INTO ArtDefine_StrategicView (StrategicViewType, Asset, TileTy
 -- ----------------------------------------------------------------------------
 -- 超级要塞（变形：空→海）
 -- ----------------------------------------------------------------------------
-INSERT INTO UnitClasses
-		(Type,							Description,						DefaultUnit,				MaxPlayerInstances)
-VALUES	('UNITCLASS_SPUE_TU_AIR2SEA',	'TXT_KEY_UNIT_SPUE_TU_AIR2SEA',	'UNIT_SPUE_TU_AIR2SEA',		1);
 
 INSERT INTO Units 	
 		(Type, 									Class,										ProjectPrereq,				PrereqTech, 		PolicyBranchType,			RangedCombat,	Combat,		Range, 		AirInterceptRange,	ExtraMaintenanceCost,	Special, Cost, 		FaithCost, HurryCostModifier, 	RequiresFaithPurchaseEnabled, Moves,	CombatClass, Domain, DefaultUnitAI, Description,										Civilopedia,										Strategy, Help,														Pillage, MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, AdvancedStartCost, RangedCombatLimit, CombatLimit, ObsoleteTech, XPValueAttack, XPValueDefense, GoodyHutUpgradeUnitClass, UnitArtInfo,							UnitFlagIconOffset, UnitFlagAtlas,			PortraitIndex, 	IconAtlas,			NoMinorGifts)
-SELECT	'UNIT_SPUE_TU_AIR2SEA', 	'UNITCLASS_SPUE_TU_AIR2SEA', 	NULL,	NULL, 	'POLICY_BRANCH_AUTOCRACY',	1060,			1060,	    6, 			5,					60,						Special, -1, 		-1, -1,					RequiresFaithPurchaseEnabled, 8,   		CombatClass, Domain, DefaultUnitAI, 'TXT_KEY_UNIT_SPUE_TU_AIR2SEA',		'TXT_KEY_CIV5_SPUE_TU_AIR2SEA_TEXT', 	Strategy, 'TXT_KEY_UNIT_SPUE_TU_AIR2SEA_HELP', 		Pillage, MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, AdvancedStartCost, RangedCombatLimit, CombatLimit, ObsoleteTech, XPValueAttack, XPValueDefense, GoodyHutUpgradeUnitClass, 'ART_DEF_UNIT_SPUE_TU_AIR2SEA',	0,					'SPUE_HEAD_FLAG_ATLAS',	12,				'SPUE_IDEO_ATLAS',	1
+SELECT	'UNIT_SPUE_TU_AIR2SEA', 	'UNITCLASS_SPUE_TU_TRANSITION', 	NULL,	NULL, 	'POLICY_BRANCH_AUTOCRACY',	1060,			1060,	    6, 			5,					60,						Special, -1, 		-1, -1,					RequiresFaithPurchaseEnabled, 8,   		CombatClass, Domain, DefaultUnitAI, 'TXT_KEY_UNIT_SPUE_TU_AIR2SEA',		'TXT_KEY_CIV5_SPUE_TU_AIR2SEA_TEXT', 	Strategy, 'TXT_KEY_UNIT_SPUE_TU_AIR2SEA_HELP', 		Pillage, MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, AdvancedStartCost, RangedCombatLimit, CombatLimit, ObsoleteTech, XPValueAttack, XPValueDefense, GoodyHutUpgradeUnitClass, 'ART_DEF_UNIT_SPUE_TU_AIR2SEA',	0,					'SPUE_HEAD_FLAG_ATLAS',	12,				'SPUE_IDEO_ATLAS',	1
 FROM Units WHERE Type = 'UNIT_MISSILE_CRUISER';
 
 INSERT INTO Unit_FreePromotions (UnitType, PromotionType)
