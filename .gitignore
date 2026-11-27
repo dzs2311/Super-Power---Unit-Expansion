@@ -1,4 +1,5 @@
 CIV5MPDLL.civ5suo
 build/
 Packages/
-_preview/build-*.log
+_preview/
+build-*.log
