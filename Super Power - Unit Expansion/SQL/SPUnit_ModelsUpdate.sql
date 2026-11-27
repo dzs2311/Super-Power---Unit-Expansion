@@ -152,7 +152,8 @@ WHERE Type = 'UNIT_ROMAN_LITTORIO';
 
 --PZL W3 Helicopter--
 --UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_POLISH_PZLW3_HELICOPTER'
-WHERE Type = 'UNIT_POLISH_PZLW3_HELICOPTER';
+-- [FIX 2026-11-27] 上一条 UPDATE 已注释，本行同步注释（否则 SQLite 语法错误会中断整个文件）
+-- WHERE Type = 'UNIT_POLISH_PZLW3_HELICOPTER';
 
 --French Eurocopter--
 UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_FRANCE_EUROCOPTER_TIGER'
@@ -253,7 +254,8 @@ WHERE Type = 'UNIT_KNIGHT';
 
 --***火枪手***--
 --UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_SPUE_MUSKETMAN'
-WHERE Type = 'UNIT_MUSKETMAN';
+-- [FIX 2026-11-27] 上一条 UPDATE 已注释，本行同步注释（否则 SQLite 语法错误会中断整个文件）
+-- WHERE Type = 'UNIT_MUSKETMAN';
 
 --***步兵支援装甲车****--
 UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_MOBILE_SAM'
