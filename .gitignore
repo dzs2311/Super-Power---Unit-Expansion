@@ -3,3 +3,5 @@ build/
 Packages/
 _preview/
 build-*.log
+*.nb2
+*.na2
