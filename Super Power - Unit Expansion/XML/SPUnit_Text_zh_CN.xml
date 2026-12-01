@@ -316,8 +316,7 @@
 			<Text>
 				建造一个可以临近国境线的[COLOR_POSITIVE_TEXT]禁卫军堡垒[ENDCOLOR]，整局游戏你只能建造4个。
 				[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]禁卫军堡垒[ENDCOLOR]能够控制临近单元格，并使得任何靠近的敌军单位在结束其回合时受到20伤害。
-				[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]禁卫军堡垒[ENDCOLOR]每回合消耗3[ICOON_GOLD]维护费。
-				[NEWLINE][NEWLINE]建造禁卫军堡垒会[COLOR_NEGATIVE_TEXT]消耗[ENDCOLOR]掉该单位。
+				[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]禁卫军堡垒[ENDCOLOR]每回合消耗3[ICON_GOLD]维护费。
 			</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILD_FORT_SPUE">
@@ -1897,6 +1896,12 @@
 		</Row>
 		<Row Tag='TXT_KEY_COND_SPUE_EMPEROR_USED'>
 			<Text>本回合已使用过力量投射。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SPUE_FORT_LIMIT_TITLE">
+			<Text>禁卫军堡垒已达上限</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SPUE_FORT_LIMIT">
+			<Text>你已建造 4 座禁卫军堡垒，无法再建造更多。</Text>
 		</Row>
 	</Language_zh_CN>
 </GameData>

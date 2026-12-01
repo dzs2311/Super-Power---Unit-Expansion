@@ -57,8 +57,7 @@
 			<OrderPriority>98</OrderPriority>
 			<IconIndex>1</IconIndex>
 			<IconAtlas>SPUE_RECC_ATLAS</IconAtlas>
-			<Kill>1</Kill>
-		</Row>
+</Row>
 	</Builds>
 	<Unit_Builds>
 		<Row>

@@ -383,6 +383,7 @@ WARN_NOT_SHARED = false; include("SaveUtils"); MY_MOD_NAME = "SPUE";
 -- 禁卫军堡垒上限
 local eBuiltFortSPUE = GameInfoTypes["BUILD_FORT_SPUE"]
 local eImprovementFortSPUE = GameInfoTypes.IMPROVEMENT_FORT_SPUE
+local FORT_LIMIT = 4   -- 禁卫军堡垒上限
 function BuildAvailableSPUE(iPlayer, iUnit, iX, iY, iBuild)
 	if iBuild ~= eBuiltFortSPUE then return true end
 
@@ -390,7 +391,7 @@ function BuildAvailableSPUE(iPlayer, iUnit, iX, iY, iBuild)
 	if pPlayer == nil then return false end
 
 	local iFortTotalCount = load(pPlayer, "Fort_SPUE") or 0
-	if iFortTotalCount >= 4 then return false end
+	if iFortTotalCount >= FORT_LIMIT then return false end
 
 	return true
 end
@@ -402,6 +403,15 @@ function ImprovementBuiltSPUE(iPlayer, x, y, eImprovement)
 	if pPlayer == nil then return end;
 
 	local iFortTotalCount = load(pPlayer, "Fort_SPUE") or 0
-	save(pPlayer, "Fort_SPUE", iFortTotalCount + 1)
+	iFortTotalCount = iFortTotalCount + 1
+	save(pPlayer, "Fort_SPUE", iFortTotalCount)
+
+	-- 达到上限时给玩家一个明确提示（否则按钮直接变灰，玩家不知道为什么）
+	if iFortTotalCount >= FORT_LIMIT then
+		pPlayer:AddNotification(NotificationTypes.NOTIFICATION_GENERIC,
+			Locale.ConvertTextKey("TXT_KEY_NOTIFICATION_SPUE_FORT_LIMIT"),
+			Locale.ConvertTextKey("TXT_KEY_NOTIFICATION_SPUE_FORT_LIMIT_TITLE"),
+			x, y)
+	end
 end
 GameEvents.BuildFinished.Add(ImprovementBuiltSPUE) 
