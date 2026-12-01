@@ -6,6 +6,10 @@
       <track id="2" name="Effect"/>
       <track id="3" name="Transfer"/>
       <track id="4" name="Action"/>
+
+      <track id="5" name="Effect" />
+
+      <track id="6" name="Effect" />
     </event_track>
     <event_track ec="1160">
       <track id="1" name="Sound"/>

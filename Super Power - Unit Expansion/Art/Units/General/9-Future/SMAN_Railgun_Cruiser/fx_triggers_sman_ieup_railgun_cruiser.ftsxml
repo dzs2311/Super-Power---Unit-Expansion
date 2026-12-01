@@ -285,7 +285,6 @@
     <trigger type="FTimedTriggerSound" id="62" time="0.309259" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_MECH_RAILGUN_FIRE" bone=""/>
     <trigger type="FTimedTriggerSound" id="52" time="0.162963" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_MECH_RAILGUN_FIRE" bone=""/>
 
-	  <trigger type="FTimedTriggerTransfer" id="108" time="0.112613671" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="91" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
     <trigger type="FTimedTriggerEffect" id="89" time="0" duration="1.33333" repeat="0" ec="2180" track="2" tier="0" event="ART_DEF_VEFFECT_IDLE_WATER_WAKE_LONG_01_MISSILECRUISER" bone="World_Center"/>
     <trigger type="FTimedTriggerEffect" id="91" time="0.348148316" duration="0" repeat="0" ec="2180" track="2" tier="0" event="ART_DEF_VEFFECT_TRAIL_RAILGUN_PROJ" bone="Bone_Cannon_Front_01"/>
     <trigger type="FTimedTriggerSound" id="77" time="0.318519" duration="0" repeat="0" ec="2180" track="1" tier="-1" event="AS3D_UNIT_MECH_RAILGUN_FIRE" bone=""/>
