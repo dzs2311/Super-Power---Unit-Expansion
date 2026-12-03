@@ -58,16 +58,49 @@ end
 --==========================================================================================
 -- 是否已选过
 --==========================================================================================
-function IsHasChoose(player)
-	for _, d in ipairs(MED) do
-		local u = U(d.type)
-		if u and player:HasPolicy(GameInfoTypes[u.PolicyType]) then return true end
+-- 文明自动解锁的佣兵（不计入玩家的主动选择）
+local CIV_AUTO = {
+	["CIVILIZATION_BYZANTIUM"] = { "UNIT_SPUE_VARANGIAN", "UNIT_SPUE_GENOAXBOW" },
+	["CIVILIZATION_FRANCE"]    = { "UNIT_SPUE_ELMETI" },
+	["CIVILIZATION_GERMANY"]   = { "UNIT_SPUE_HESSIAN" },
+	["CIVILIZATION_AUSTRIA"]   = { "UNIT_SPUE_HESSIAN" },
+	["CIVILIZATION_CHINA"]     = { "UNIT_SPUE_SSPRIVATEER" },
+	["CIVILIZATION_JAPAN"]     = { "UNIT_SPUE_FUNE" },
+}
+
+-- 本局各组是否已完成「玩家主动选择」
+local g_medDone, g_enlDone = false, false
+
+local function AutoSet(player)
+	local set = {}
+	local civ = GameInfo.Civilizations[player:GetCivilizationType()]
+	if civ and CIV_AUTO[civ.Type] then
+		for _, name in ipairs(CIV_AUTO[civ.Type]) do set[name] = true end
 	end
-	for _, d in ipairs(ENL) do
-		local u = U(d.type)
-		if u and player:HasPolicy(GameInfoTypes[u.PolicyType]) then return true end
+	return set
+end
+
+-- 该组里是否有玩家主动选的（排除文明自动解锁的那些）
+local function GroupChosen(player, data, autoSet)
+	for _, d in ipairs(data) do
+		if not autoSet[d.type] then
+			local u = U(d.type)
+			if u and player:HasPolicy(GameInfoTypes[u.PolicyType]) then return true end
+		end
 	end
 	return false
+end
+
+local function GroupDone(side)
+	if side == "L" then return g_medDone end
+	return g_enlDone
+end
+
+-- 两组都选完才算完成；只选一组时仍可再次打开补选
+function IsHasChoose(player)
+	local autoSet = AutoSet(player)
+	return GroupChosen(player, MED, autoSet)
+		and GroupChosen(player, ENL, autoSet)
 end
 
 --==========================================================================================
@@ -127,16 +160,33 @@ local function ApplySelection(side, row)
 	HideAllHi(side)
 	ShowHi(side, row)
 
-	if side == "L" then selL = row else selR = row end
+	-- 已完成的一组只用来展示已获得的单位，不可再选
+	if side == "L" then
+		selL = row
+		if entry.locked then unitL = nil end
+	else
+		selR = row
+		if entry.locked then unitR = nil end
+	end
 end
 
 -- 把可用单位填进名单行，多余的隐藏
 local function BuildSide(side, data)
 	local rows = {}
-	for _, d in ipairs(data) do
-		local u = U(d.type)
-		if u and not activePlayer:HasPolicy(GameInfoTypes[u.PolicyType]) then
-			rows[#rows + 1] = { unit = u, bg = d.bg }
+	if GroupDone(side) then
+		-- 该组已选过：列出已获得的单位，锁定不可再选
+		for _, d in ipairs(data) do
+			local u = U(d.type)
+			if u and activePlayer:HasPolicy(GameInfoTypes[u.PolicyType]) then
+				rows[#rows + 1] = { unit = u, bg = d.bg, locked = true }
+			end
+		end
+	else
+		for _, d in ipairs(data) do
+			local u = U(d.type)
+			if u and not activePlayer:HasPolicy(GameInfoTypes[u.PolicyType]) then
+				rows[#rows + 1] = { unit = u, bg = d.bg }
+			end
 		end
 	end
 
@@ -183,24 +233,18 @@ function initializeDialog()
 	local leader  = GameInfo.Leaders[pPlayer:GetLeaderType()]
 	local civ     = GameInfo.Civilizations[pPlayer:GetCivilizationType()]
 
-	-- 文明自动解锁
-	if civ then
-		local function grant(name)
+	-- 文明自动解锁（不计入玩家的主动选择）
+	if civ and CIV_AUTO[civ.Type] then
+		for _, name in ipairs(CIV_AUTO[civ.Type]) do
 			local u = U(name)
 			if u then pPlayer:SetHasPolicy(GameInfoTypes[u.PolicyType], true, true) end
 		end
-		if civ.Type == "CIVILIZATION_BYZANTIUM" then
-			grant("UNIT_SPUE_VARANGIAN"); grant("UNIT_SPUE_GENOAXBOW")
-		elseif civ.Type == "CIVILIZATION_FRANCE" then
-			grant("UNIT_SPUE_ELMETI")
-		elseif civ.Type == "CIVILIZATION_GERMANY" or civ.Type == "CIVILIZATION_AUSTRIA" then
-			grant("UNIT_SPUE_HESSIAN")
-		elseif civ.Type == "CIVILIZATION_CHINA" then
-			grant("UNIT_SPUE_SSPRIVATEER")
-		elseif civ.Type == "CIVILIZATION_JAPAN" then
-			grant("UNIT_SPUE_FUNE")
-		end
 	end
+
+	-- 逐一判定每组是否已完成主动选择
+	local autoSet = AutoSet(pPlayer)
+	g_medDone = GroupChosen(pPlayer, MED, autoSet)
+	g_enlDone = GroupChosen(pPlayer, ENL, autoSet)
 
 	if leader then
 		IconHookup(leader.PortraitIndex, 128, leader.IconAtlas, Ctl("MercenaryUnitLeaderPortrait"))
@@ -270,9 +314,13 @@ end
 -- 按钮回调
 --==========================================================================================
 function onApplyButton()
-	-- 允许只剩一列可选时直接确定（避免某列已被自动授予清空后无法关闭）
-	if not unitL and not unitR then return end
-	if unitL and unitR and unitL.ID == unitR.ID then return end
+	-- 已完成的一组不再提交；未完成的一组必须选好，否则不允许关闭
+	-- 列表为空说明该组已无可选，不再阻塞关闭
+	local needL = (not g_medDone) and #rowsL > 0
+	local needR = (not g_enlDone) and #rowsR > 0
+	if needL and not unitL then return end
+	if needR and not unitR then return end
+	if not needL and not needR then hideDialog(); return end
 	if unitL then activePlayer:SetHasPolicy(GameInfoTypes[unitL.PolicyType], true, true) end
 	if unitR then activePlayer:SetHasPolicy(GameInfoTypes[unitR.PolicyType], true, true) end
 	hideDialog()

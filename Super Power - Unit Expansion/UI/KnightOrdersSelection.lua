@@ -221,8 +221,43 @@ Controls.CreedButton2:RegisterCallback(Mouse.eLClick, onAdoptButton2);
 -- Smaller Functions
 --==========================================================================================
 
+-- 该面板三条道对应的政策
+local g_PathPolicies = { "POLICY_SPUE_FOOT_KNIGHT_TEMPLAR", "POLICY_SPUE_FOOT_KNIGHT_HOSPITALLER", "POLICY_SPUE_FOOT_KNIGHT_TEUTONIC" }
+
+-- 文明自动解锁的那条道（1/2/3，无则 nil）——不占用玩家的主动选择
+local function CivAutoPath(player)
+	local civ = GameInfo.Civilizations[player:GetCivilizationType()]
+	if not civ then return nil end
+	if civ.Type == "CIVILIZATION_GERMANY" then return 3 end
+	return nil
+end
+
+-- 是否已经选过一条道（排除文明自动解锁的那条）
+local function HasChosenPath(player, autoPathNo)
+	for p = 1, 3 do
+		if p ~= autoPathNo then
+			local id = GameInfoTypes[g_PathPolicies[p]]
+			if id and player:HasPolicy(id) then return true end
+		end
+	end
+	return false
+end
+
 -- Show function
 function showDialog()
+	-- 热座/多人下当前玩家可能已切换，开窗前刷新
+	activePlayerID = Game.GetActivePlayer()
+	activePlayer = Players[activePlayerID]
+	if not activePlayer then return end
+
+	-- 已经选过（且不是文明自动解锁那条）就不再弹
+	if HasChosenPath(activePlayer, CivAutoPath(activePlayer)) then return end
+
+	-- 复原上次可能被自动解锁隐藏的按钮
+	Controls.CreedButton0:SetHide(false)
+	Controls.CreedButton1:SetHide(false)
+	Controls.CreedButton2:SetHide(false)
+
 	-- Show panel
 	ContextPtr:SetHide(false)
 
