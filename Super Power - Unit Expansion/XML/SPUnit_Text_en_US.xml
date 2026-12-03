@@ -1903,5 +1903,15 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SPUE_FORT_LIMIT">
 			<Text>You have built 4 Praetorian Fortresses and cannot build any more.</Text>
 		</Row>
+
+		<Row Tag="TXT_KEY_SPUE_MERCENARY_ROW_MEDIEVAL_DONE">
+			<Text>Medieval Mercenaries (chosen)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPUE_MERCENARY_ROW_ENLIGHTENMENT_DONE">
+			<Text>Enlightenment Mercenaries (chosen)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPUE_MERC_ROW_TAKEN">
+			<Text> (chosen)</Text>
+		</Row>
 	</Language_en_US>
 </GameData>

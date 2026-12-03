@@ -146,10 +146,13 @@ local function ShowHi(side, row)
 	if hi  then hi:SetHide(false)  end
 	if bar then bar:SetHide(false) end
 end
-local function ApplySelection(side, row)
+local function ApplySelection(side, row, force)
 	local rows = (side == "L") and rowsL or rowsR
 	local entry = rows[row]
 	if not entry then return end
+
+	-- 已完成的一组：玩家点击不产生任何反应（初始化时用 force 展示一次）
+	if entry.locked and not force then return end
 
 	HideAllBg(side)
 	local bg = Ctl(entry.bg)
@@ -158,9 +161,8 @@ local function ApplySelection(side, row)
 	ShowBig(side, entry)
 
 	HideAllHi(side)
-	ShowHi(side, row)
+	if not entry.locked then ShowHi(side, row) end
 
-	-- 已完成的一组只用来展示已获得的单位，不可再选
 	if side == "L" then
 		selL = row
 		if entry.locked then unitL = nil end
@@ -172,6 +174,20 @@ end
 
 -- 把可用单位填进名单行，多余的隐藏
 local function BuildSide(side, data)
+	-- 组标题：已完成的那组直接写「已完成」
+	local gl = Ctl(side == "L" and "GroupLabelL" or "GroupLabelR")
+	if gl then
+		if GroupDone(side) then
+			gl:SetText(Locale.ConvertTextKey(side == "L"
+				and "TXT_KEY_SPUE_MERCENARY_ROW_MEDIEVAL_DONE"
+				or "TXT_KEY_SPUE_MERCENARY_ROW_ENLIGHTENMENT_DONE"))
+		else
+			gl:SetText(Locale.ConvertTextKey(side == "L"
+				and "TXT_KEY_SPUE_MERCENARY_ROW_MEDIEVAL"
+				or "TXT_KEY_SPUE_MERCENARY_ROW_ENLIGHTENMENT"))
+		end
+	end
+
 	local rows = {}
 	if GroupDone(side) then
 		-- 该组已选过：列出已获得的单位，锁定不可再选
@@ -199,7 +215,13 @@ local function BuildSide(side, data)
 				local ic = Ctl("Row" .. side .. i .. "Icon")
 				if ic then IconHookup(row.unit.PortraitIndex, 45, row.unit.IconAtlas, ic) end
 				local nm = Ctl("Row" .. side .. i .. "Name")
-				if nm then nm:SetText(PlainText(row.unit.Description)) end
+				if nm then
+					local text = PlainText(row.unit.Description)
+					if row.locked then
+						text = text .. Locale.ConvertTextKey("TXT_KEY_SPUE_MERC_ROW_TAKEN")
+					end
+					nm:SetText(text)
+				end
 
 				if row.unit.Help then btn:SetToolTipString(Locale.ConvertTextKey(row.unit.Help)) end
 			else
@@ -213,9 +235,9 @@ local function BuildSide(side, data)
 
 	HideAllHi(side)
 
-	-- 默认选中第一行
+	-- 默认选中第一行（已完成的一组用 force 允许展示）
 	if rows[1] then
-		ApplySelection(side, 1)
+		ApplySelection(side, 1, true)
 	else
 		HideAllBg(side)
 		local nm = Ctl(side == "L" and "NameL" or "NameR")

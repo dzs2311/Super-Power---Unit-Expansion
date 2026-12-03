@@ -1903,5 +1903,15 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SPUE_FORT_LIMIT">
 			<Text>你已建造 4 座禁卫军堡垒，无法再建造更多。</Text>
 		</Row>
+
+		<Row Tag="TXT_KEY_SPUE_MERCENARY_ROW_MEDIEVAL_DONE">
+			<Text>中古佣兵团（已完成）</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPUE_MERCENARY_ROW_ENLIGHTENMENT_DONE">
+			<Text>启蒙佣兵团（已完成）</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPUE_MERC_ROW_TAKEN">
+			<Text>（已完成）</Text>
+		</Row>
 	</Language_zh_CN>
 </GameData>

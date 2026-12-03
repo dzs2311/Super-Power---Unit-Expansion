@@ -23,7 +23,7 @@
 			<Image ID="BgL4" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercCavalry.dds"    Hidden="1"/>
 			<Image ID="BgL5" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercWarWagon.dds"   Hidden="1"/>
 
-			<Label Anchor="C,T" Offset="0,4" Font="TwCenMT18" FontStyle="Shadow"
+			<Label ID="GroupLabelL" Anchor="C,T" Offset="0,4" Font="TwCenMT18" FontStyle="Shadow"
 			       Color0="Beige.255" Color1="Black.255" String="TXT_KEY_SPUE_MERCENARY_ROW_MEDIEVAL"/>
 
 			<Image Anchor="C,T" Offset="0,18" Size="80,80" Texture="NotificationFrameBase.dds">
@@ -92,7 +92,7 @@
 			<Image ID="BgR3" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercPrivateer.dds" Hidden="1"/>
 			<Image ID="BgR4" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercWako.dds"      Hidden="1"/>
 
-			<Label Anchor="C,T" Offset="0,4" Font="TwCenMT18" FontStyle="Shadow"
+			<Label ID="GroupLabelR" Anchor="C,T" Offset="0,4" Font="TwCenMT18" FontStyle="Shadow"
 			       Color0="Beige.255" Color1="Black.255" String="TXT_KEY_SPUE_MERCENARY_ROW_ENLIGHTENMENT"/>
 
 			<Image Anchor="C,T" Offset="0,18" Size="80,80" Texture="NotificationFrameBase.dds">
