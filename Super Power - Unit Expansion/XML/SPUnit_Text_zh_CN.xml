@@ -1430,9 +1430,6 @@
 			<Text>{1_Num}[ICON_STRENGTH]  {2_Num}[ICON_RANGE_STRENGTH]  {3_Num}[ICON_MOVES]  {4_Num}[ICON_GOLD]</Text>
 		</Row>
 
-		<Row Tag="TXT_KEY_SPUE_MERC_PROGRESS">
-			<Text>已选 {1_Num} / 2</Text>
-		</Row>
 
 		<Row Tag="TXT_KEY_SPUE_MERC_PICK_ONE">
 			<Text>{1_Num} 选 1</Text>
@@ -1913,5 +1910,6 @@
 		<Row Tag="TXT_KEY_SPUE_MERC_ROW_TAKEN">
 			<Text>（已完成）</Text>
 		</Row>
+
 	</Language_zh_CN>
 </GameData>

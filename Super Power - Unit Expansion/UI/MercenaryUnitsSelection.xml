@@ -44,39 +44,74 @@
 				<DownButton Anchor="R,B" AnchorSide="I,I" Offset="-2,-2" Style="ScrollBarDown"/>
 				<Stack ID="StackL" Anchor="L,T" Offset="0,0" StackGrowth="Bottom" Padding="0" Size="280,250">
 					<Button ID="RowL1" Anchor="L,T" Size="280,50">
-						<Box ID="RowL1Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowL1Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowL1Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowL1Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowL1Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowL1Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowL1Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowL1Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowL1Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowL2" Anchor="L,T" Size="280,50">
-						<Box ID="RowL2Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowL2Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowL2Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowL2Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowL2Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowL2Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowL2Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowL2Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowL2Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowL3" Anchor="L,T" Size="280,50">
-						<Box ID="RowL3Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowL3Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowL3Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowL3Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowL3Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowL3Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowL3Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowL3Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowL3Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowL4" Anchor="L,T" Size="280,50">
-						<Box ID="RowL4Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowL4Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowL4Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowL4Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowL4Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowL4Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowL4Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowL4Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowL4Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowL5" Anchor="L,T" Size="280,50">
-						<Box ID="RowL5Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowL5Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowL5Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowL5Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowL5Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowL5Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowL5Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowL5Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowL5Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 				</Stack>
 			</ScrollPanel>
@@ -112,39 +147,74 @@
 				<DownButton Anchor="R,B" AnchorSide="I,I" Offset="-2,-2" Style="ScrollBarDown"/>
 				<Stack ID="StackR" Anchor="L,T" Offset="0,0" StackGrowth="Bottom" Padding="0" Size="280,250">
 					<Button ID="RowR1" Anchor="L,T" Size="280,50">
-						<Box ID="RowR1Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowR1Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowR1Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowR1Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowR1Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowR1Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowR1Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowR1Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowR1Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowR2" Anchor="L,T" Size="280,50">
-						<Box ID="RowR2Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowR2Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowR2Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowR2Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowR2Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowR2Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowR2Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowR2Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowR2Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowR3" Anchor="L,T" Size="280,50">
-						<Box ID="RowR3Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowR3Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowR3Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowR3Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowR3Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowR3Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowR3Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowR3Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowR3Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowR4" Anchor="L,T" Size="280,50">
-						<Box ID="RowR4Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowR4Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowR4Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowR4Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowR4Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowR4Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowR4Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowR4Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowR4Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 					<Button ID="RowR5" Anchor="L,T" Size="280,50" Hidden="1">
-						<Box ID="RowR5Hi"  Anchor="C,C" Offset="0,0" Size="280,50" Color="214,178,90,110" Hidden="1"/>
+						<!-- 选中底：左深右浅 -->
+						<Box ID="RowR5Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
+						<Box ID="RowR5Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
 						<Box ID="RowR5Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
 						<Image ID="RowR5Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<Label ID="RowR5Name"  Anchor="L,C" Offset="60,0" WrapWidth="214" Font="TwCenMT18" FontStyle="Shadow"
+						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
+						<Label ID="RowR5Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
 						       Color0="Beige.255" Color1="Black.128"/>
+						<Label ID="RowR5Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
+						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
+						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
+						<Image ID="RowR5Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
 					</Button>
 				</Stack>
 			</ScrollPanel>

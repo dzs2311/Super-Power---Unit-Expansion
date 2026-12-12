@@ -58,6 +58,16 @@ end
 --==========================================================================================
 -- 是否已选过
 --==========================================================================================
+-- 精英化配对（右侧「→ 目标」只给这些显示）
+local ELITE_OF = {
+	UNIT_SPUE_VARANGIAN  = "UNIT_SPUE_VARANGIAN_GUARD",
+	UNIT_SPUE_GENOAXBOW  = "UNIT_SPUE_GENOAXBOW_ELITE",
+	UNIT_SPUE_SWISSGUARD = "UNIT_SPUE_SWISSGUARD_ELITE",
+	UNIT_SPUE_ELMETI     = "UNIT_SPUE_ELMETI_ELITE",
+	UNIT_SPUE_TABOR      = "UNIT_SPUE_TABOR_ELITE",
+	UNIT_SPUE_HESSIAN    = "UNIT_SPUE_HESSIAN_ELITE",
+}
+
 -- 文明自动解锁的佣兵（不计入玩家的主动选择）
 local CIV_AUTO = {
 	["CIVILIZATION_BYZANTIUM"] = { "UNIT_SPUE_VARANGIAN", "UNIT_SPUE_GENOAXBOW" },
@@ -133,19 +143,24 @@ end
 
 local function HideAllHi(side)
 	for i = 1, MAX_ROWS do
-		local hi  = Ctl("Row" .. side .. i .. "Hi")
-		local bar = Ctl("Row" .. side .. i .. "Bar")
-		if hi  then hi:SetHide(true)  end
-		if bar then bar:SetHide(true) end
+		local hi   = Ctl("Row" .. side .. i .. "Hi")
+		local hi2  = Ctl("Row" .. side .. i .. "Hi2")
+		local bar  = Ctl("Row" .. side .. i .. "Bar")
+		if hi   then hi:SetHide(true)  end
+		if hi2  then hi2:SetHide(true) end
+		if bar  then bar:SetHide(true) end
 	end
 end
 
 local function ShowHi(side, row)
-	local hi  = Ctl("Row" .. side .. row .. "Hi")
-	local bar = Ctl("Row" .. side .. row .. "Bar")
-	if hi  then hi:SetHide(false)  end
-	if bar then bar:SetHide(false) end
+	local hi   = Ctl("Row" .. side .. row .. "Hi")
+	local hi2  = Ctl("Row" .. side .. row .. "Hi2")
+	local bar  = Ctl("Row" .. side .. row .. "Bar")
+	if hi   then hi:SetHide(false)  end
+	if hi2  then hi2:SetHide(false) end
+	if bar  then bar:SetHide(false) end
 end
+
 local function ApplySelection(side, row, force)
 	local rows = (side == "L") and rowsL or rowsR
 	local entry = rows[row]
@@ -223,9 +238,32 @@ local function BuildSide(side, data)
 					nm:SetText(text)
 				end
 
+				-- 永备化目标：只有真有精英版的才显示
+				local up = Ctl("Row" .. side .. i .. "Up")
+				if up then
+					local target = ELITE_OF[row.unit.Type]
+					if target and GameInfo.Units[target] then
+						up:SetText("\226\134\146 " .. PlainText(GameInfo.Units[target].Description))
+						up:SetHide(false)
+					else
+						up:SetText("")
+						up:SetHide(true)
+					end
+				end
+
+				-- 行间分隔条：最后一行不显示
+				local sep = Ctl("Row" .. side .. i .. "Sep")
+				if sep then
+					sep:SetHide(i >= #rows)
+				end
+
 				if row.unit.Help then btn:SetToolTipString(Locale.ConvertTextKey(row.unit.Help)) end
 			else
 				btn:SetHide(true)
+				local up = Ctl("Row" .. side .. i .. "Up")
+				if up then up:SetHide(true) end
+				local sep = Ctl("Row" .. side .. i .. "Sep")
+				if sep then sep:SetHide(true) end
 			end
 		end
 	end
