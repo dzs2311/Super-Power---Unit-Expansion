@@ -250,12 +250,12 @@ WHERE Type = 'UNIT_HORSEMAN';
 --***具装骑兵***--
 UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_SPUE_HEAVY_CAVALRY'
 WHERE Type = 'UNIT_KNIGHT';
--- [SPUE 停用] 新火枪手 · UnitArtInfo —— 美术定义已注释，回退到 SP / 原版模型
+-- [2026-12-14 恢复] 新火枪手 · UnitArtInfo 已重新启用
 
 --***火枪手***--
---UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_SPUE_MUSKETMAN'
--- [FIX 2026-11-27] 上一条 UPDATE 已注释，本行同步注释（否则 SQLite 语法错误会中断整个文件）
--- WHERE Type = 'UNIT_MUSKETMAN';
+UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_SPUE_MUSKETMAN'
+-- [2026-12-14 恢复] 火枪手美术定义重新启用（撤销 8dfdf3d 的停用）
+ WHERE Type = 'UNIT_MUSKETMAN';
 
 --***步兵支援装甲车****--
 UPDATE Units SET UnitArtInfo =  'ART_DEF_UNIT_MOBILE_SAM'
