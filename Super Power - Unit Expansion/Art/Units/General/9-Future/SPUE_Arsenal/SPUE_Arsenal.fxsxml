@@ -60,6 +60,12 @@
 		<Bone name="Bone_Cannon_Back_01"/>
 		<Bone name="bone_vulcanGun_GUN_L"/>
 		<Bone name="bone_vulcanGun_GUN_R"/>
+		<Bone name="VLS_BACK_L"/>
+		<Bone name="VLS_BACK_R"/>
+		<Bone name="VLS_Front_B_L"/>
+		<Bone name="VLS_Front_B_R"/>
+		<Bone name="VLS_Front_F_L"/>
+		<Bone name="VLS_Front_F_R"/>
 	</BoneUsage>
 </Asset>
 

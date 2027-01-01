@@ -67,6 +67,7 @@
 		<Bone name="VLS_Front_B_R"/>
 		<Bone name="VLS_Front_F_L"/>
 		<Bone name="VLS_Front_F_R"/>
+		<Bone name="Bone_Cannon_Back_01"/>
 	</BoneUsage>
 
 </Asset>

@@ -264,145 +264,108 @@
   <triggers>
 
 
-    <trigger type="FTimedTriggerTransfer" id="83" time="0.292592585" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="81" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="87" time="0.5185185" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="85" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="84" time="0.47820124" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="80" time="0.228201285" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="82" time="0.269700557" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="86" time="0.512293" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="81" time="0.224073529" duration="0.08" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="85" time="0.4685178" duration="0.07" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_R" />
     <trigger type="FTimedTriggerSound" id="88" time="0.224074021" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
     <trigger type="FTimedTriggerSound" id="89" time="0.4703703" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
+    <trigger type="FTimedTriggerTransfer" id="183" time="0.347592585" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="181" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="187" time="0.5735185" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="185" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="184" time="0.53320124" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="180" time="0.283201285" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="182" time="0.324700557" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="186" time="0.567293" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="181" time="0.279073529" duration="0.08" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="185" time="0.5235178" duration="0.07" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerTransfer" id="283" time="0.402592585" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="281" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="287" time="0.6285185" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="285" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="284" time="0.58820124" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="280" time="0.338201285" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="282" time="0.379700557" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="286" time="0.622293" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="281" time="0.334073529" duration="0.08" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="285" time="0.5785178" duration="0.07" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
     
-    <trigger type="FTimedTriggerTransfer" id="183" time="0.292592585" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="181" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="187" time="0.5185185" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="185" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="184" time="0.47820124" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="180" time="0.228201285" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="182" time="0.269700557" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="186" time="0.512293" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="181" time="0.224073529" duration="0.08" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="185" time="0.4685178" duration="0.07" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
     
-    <trigger type="FTimedTriggerTransfer" id="283" time="0.292592585" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="281" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="287" time="0.5185185" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="285" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="284" time="0.47820124" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="280" time="0.228201285" duration="0.0333333" repeat="0" ec="1100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="282" time="0.269700557" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="286" time="0.512293" duration="0" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="281" time="0.224073529" duration="0.08" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="285" time="0.4685178" duration="0.07" repeat="0" ec="1100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
 
-    <trigger type="FTimedTriggerTransfer" id="583" time="0.292592585" duration="0" repeat="0" ec="1130" track="3" tier="0" refid="581" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="584" time="0.228073529" duration="0.0333333" repeat="0" ec="1130" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="582" time="0.269700557" duration="0" repeat="0" ec="1130" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="581" time="0.224073529" duration="0.08" repeat="0" ec="1130" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerSound" id="588" time="0.224074021" duration="0" repeat="0" ec="1130" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
     
     
 
 
 
 
-    <trigger type="FTimedTriggerTransfer" id="103" time="0.292592585" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="101" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="107" time="0.5185185" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="105" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="104" time="0.47820124" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="100" time="0.228201285" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="102" time="0.269700557" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="106" time="0.512293" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="101" time="0.224073529" duration="0.08" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="105" time="0.4685178" duration="0.07" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_R" />
     <trigger type="FTimedTriggerSound" id="108" time="0.224074021" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
     <trigger type="FTimedTriggerSound" id="109" time="0.4703703" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
+    <trigger type="FTimedTriggerTransfer" id="203" time="0.347592585" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="201" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="207" time="0.5735185" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="205" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="204" time="0.53320124" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="200" time="0.283201285" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="202" time="0.324700557" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="206" time="0.567293" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="201" time="0.279073529" duration="0.08" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="205" time="0.5235178" duration="0.07" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerTransfer" id="303" time="0.402592585" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="301" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="307" time="0.6285185" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="305" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="304" time="0.58820124" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="300" time="0.338201285" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="302" time="0.379700557" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="306" time="0.622293" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="301" time="0.334073529" duration="0.08" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="305" time="0.5785178" duration="0.07" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
 
-    <trigger type="FTimedTriggerTransfer" id="203" time="0.292592585" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="201" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="207" time="0.5185185" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="205" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="204" time="0.47820124" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="200" time="0.228201285" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="202" time="0.269700557" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="206" time="0.512293" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="201" time="0.224073529" duration="0.08" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="205" time="0.4685178" duration="0.07" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
     
-    <trigger type="FTimedTriggerTransfer" id="303" time="0.292592585" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="301" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="307" time="0.5185185" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="305" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="304" time="0.47820124" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="300" time="0.228201285" duration="0.0333333" repeat="0" ec="1160" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="302" time="0.269700557" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="306" time="0.512293" duration="0" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="301" time="0.224073529" duration="0.08" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="305" time="0.4685178" duration="0.07" repeat="0" ec="1160" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
 
 
 
-    <trigger type="FTimedTriggerTransfer" id="113" time="0.292592585" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="111" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="117" time="0.5185185" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="115" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="114" time="0.47820124" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="110" time="0.228201285" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="112" time="0.269700557" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="116" time="0.512293" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="111" time="0.224073529" duration="0.08" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="115" time="0.4685178" duration="0.07" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_R" />
     <trigger type="FTimedTriggerSound" id="118" time="0.224074021" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
     <trigger type="FTimedTriggerSound" id="119" time="0.4703703" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
+    <trigger type="FTimedTriggerTransfer" id="213" time="0.347592585" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="211" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="217" time="0.5735185" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="215" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="214" time="0.53320124" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="210" time="0.283201285" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="212" time="0.324700557" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="216" time="0.567293" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="211" time="0.279073529" duration="0.08" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="215" time="0.5235178" duration="0.07" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerTransfer" id="313" time="0.402592585" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="311" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="317" time="0.6285185" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="315" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="314" time="0.58820124" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="310" time="0.338201285" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="312" time="0.379700557" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="316" time="0.622293" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="311" time="0.334073529" duration="0.08" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="315" time="0.5785178" duration="0.07" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
 
-    <trigger type="FTimedTriggerTransfer" id="213" time="0.292592585" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="211" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="217" time="0.5185185" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="215" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="214" time="0.47820124" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="210" time="0.228201285" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="212" time="0.269700557" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="216" time="0.512293" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="211" time="0.224073529" duration="0.08" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="215" time="0.4685178" duration="0.07" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
     
-    <trigger type="FTimedTriggerTransfer" id="313" time="0.292592585" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="311" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="317" time="0.5185185" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="315" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="314" time="0.47820124" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="310" time="0.228201285" duration="0.0333333" repeat="0" ec="1180" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="312" time="0.269700557" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="316" time="0.512293" duration="0" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="311" time="0.224073529" duration="0.08" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="315" time="0.4685178" duration="0.07" repeat="0" ec="1180" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
 
 
 
 
-    <trigger type="FTimedTriggerTransfer" id="123" time="0.292592585" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="121" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="127" time="0.5185185" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="125" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="124" time="0.47820124" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="120" time="0.228201285" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="122" time="0.269700557" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="126" time="0.512293" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_B_R" />
-    <trigger type="FTimedTriggerEffect" id="121" time="0.224073529" duration="0.08" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_L" />
-    <trigger type="FTimedTriggerEffect" id="125" time="0.4685178" duration="0.07" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_B_R" />
     <trigger type="FTimedTriggerSound" id="128" time="0.224074021" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
     <trigger type="FTimedTriggerSound" id="129" time="0.4703703" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
+    <trigger type="FTimedTriggerTransfer" id="223" time="0.347592585" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="221" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="227" time="0.5735185" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="225" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="224" time="0.53320124" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="220" time="0.283201285" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="222" time="0.324700557" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="226" time="0.567293" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerEffect" id="221" time="0.279073529" duration="0.08" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
+    <trigger type="FTimedTriggerEffect" id="225" time="0.5235178" duration="0.07" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
+    <trigger type="FTimedTriggerTransfer" id="323" time="0.402592585" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="321" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerTransfer" id="327" time="0.6285185" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="325" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
+    <trigger type="FTimedTriggerEffect" id="324" time="0.58820124" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="320" time="0.338201285" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="322" time="0.379700557" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="326" time="0.622293" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
+    <trigger type="FTimedTriggerEffect" id="321" time="0.334073529" duration="0.08" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
+    <trigger type="FTimedTriggerEffect" id="325" time="0.5785178" duration="0.07" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
     
-    <trigger type="FTimedTriggerTransfer" id="223" time="0.292592585" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="221" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="227" time="0.5185185" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="225" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="224" time="0.47820124" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="220" time="0.228201285" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="222" time="0.269700557" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="226" time="0.512293" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_Front_F_R" />
-    <trigger type="FTimedTriggerEffect" id="221" time="0.224073529" duration="0.08" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_L" />
-    <trigger type="FTimedTriggerEffect" id="225" time="0.4685178" duration="0.07" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_Front_F_R" />
     
     
-    <trigger type="FTimedTriggerTransfer" id="323" time="0.292592585" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="321" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerTransfer" id="327" time="0.5185185" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="325" speed="6.17189" tangent.x="0.0171443466" tangent.y="-0.3974306" tangent.z="-0.89557406" />
-    <trigger type="FTimedTriggerEffect" id="324" time="0.47820124" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="320" time="0.228201285" duration="0.0333333" repeat="0" ec="2100" track="5" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="322" time="0.269700557" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="326" time="0.512293" duration="0" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_MECH_LAUNCH_SMOKE_FRONT" bone="VLS_BACK_R" />
-    <trigger type="FTimedTriggerEffect" id="321" time="0.224073529" duration="0.08" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_L" />
-    <trigger type="FTimedTriggerEffect" id="325" time="0.4685178" duration="0.07" repeat="0" ec="2100" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="VLS_BACK_R" />
 
 
 
 
 
-	  <!-- ec 1100: AttackA.gr2 ... 102 is highest id -->
-	  <trigger type="FTimedTriggerTransfer" id="103" time="0.112613671" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="33" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
+	  <!-- ec 1100: AttackA.gr2 -->
+	  <trigger type="FTimedTriggerTransfer" id="903" time="0.424815" duration="0" repeat="0" ec="1100" track="3" tier="0" refid="33" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
     <trigger type="FTimedTriggerAction" id="6" time="0.437037" duration="0" repeat="0" ec="1100" track="4" action="1" tier="0"/>
     <trigger type="FTimedTriggerEffect" id="2" time="0" duration="1.33333" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_IDLE_WATER_WAKE_LONG_01_MISSILECRUISER" bone="World_Center"/>
     <trigger type="FTimedTriggerSound" id="50" time="0.348148" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_MECH_RAILGUN_FIRE" bone=""/>
@@ -411,7 +374,7 @@
     <trigger type="FTimedTriggerSound" id="51" time="0.453704" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_MECH_RAILGUN_FIRE" bone=""/>
 
 	  <!-- ec 2100: AttackB.gr2 -->
-	  <trigger type="FTimedTriggerTransfer" id="104" time="0.112613671" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="36" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
+	  <trigger type="FTimedTriggerTransfer" id="904" time="0.461852" duration="0" repeat="0" ec="2100" track="3" tier="0" refid="36" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
     <trigger type="FTimedTriggerAction" id="5" time="0.474074" duration="0" repeat="0" ec="2100" track="4" action="1" tier="0"/>
     <trigger type="FTimedTriggerEffect" id="3" time="0" duration="1.33333" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_IDLE_WATER_WAKE_LONG_01_MISSILECRUISER" bone="World_Center"/>
     <trigger type="FTimedTriggerEffect" id="36" time="0.451852" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_TRAIL_RAILGUN_PROJ" bone="Bone_Cannon_Front_01"/>
@@ -420,7 +383,7 @@
     <trigger type="FTimedTriggerSound" id="78" time="0.00185185" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_MISSILE_CRUISER_OCEAN_SPRAY" bone=""/>
 
 	  <!-- ec 1160, 2160: AttackCity.gr2 -->
-	  <trigger type="FTimedTriggerTransfer" id="105" time="0.112613671" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="41" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
+	  <trigger type="FTimedTriggerTransfer" id="905" time="0.18037" duration="0" repeat="0" ec="1160" track="3" tier="0" refid="41" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
     <trigger type="FTimedTriggerAction" id="8" time="0.175926" duration="0" repeat="0" ec="1160" track="4" action="1" tier="0"/>
     <trigger type="FTimedTriggerEffect" id="4" time="0" duration="1.33333" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_IDLE_WATER_WAKE_LONG_01_MISSILECRUISER" bone="World_Center"/>
     <trigger type="FTimedTriggerEffect" id="41" time="0.17037" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_TRAIL_RAILGUN_PROJ" bone="Bone_Cannon_Front_01"/>
@@ -428,7 +391,7 @@
     <trigger type="FTimedTriggerSound" id="59" time="0" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_MISSILE_CRUISER_OCEAN_SPRAY" bone=""/>
     <trigger type="FTimedTriggerSound" id="61" time="0.287037" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_MECH_RAILGUN_FIRE" bone=""/>
 
-	  <trigger type="FTimedTriggerTransfer" id="106" time="0.112613671" duration="0" repeat="0" ec="2160" track="3" tier="0" refid="44" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
+	  <trigger type="FTimedTriggerTransfer" id="906" time="0.35814832" duration="0" repeat="0" ec="2160" track="3" tier="0" refid="44" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
     <trigger type="FTimedTriggerAction" id="46" time="0.183333" duration="0" repeat="0" ec="2160" track="4" action="1" tier="0"/>
     <trigger type="FTimedTriggerEffect" id="42" time="0" duration="1.33333" repeat="0" ec="2160" track="2" tier="0" event="ART_DEF_VEFFECT_IDLE_WATER_WAKE_LONG_01_MISSILECRUISER" bone="World_Center"/>
     <trigger type="FTimedTriggerEffect" id="44" time="0.348148316" duration="0" repeat="0" ec="2160" track="2" tier="0" event="ART_DEF_VEFFECT_TRAIL_RAILGUN_PROJ" bone="Bone_Cannon_Front_01"/>
@@ -437,7 +400,7 @@
     <trigger type="FTimedTriggerSound" id="74" time="0.162963" duration="0" repeat="0" ec="2160" track="1" tier="-1" event="AS3D_UNIT_MECH_RAILGUN_FIRE" bone=""/>
 
 	  <!-- ec 1180, 2180: Bombardment.gr2 -->
-	  <trigger type="FTimedTriggerTransfer" id="107" time="0.112613671" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="88" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
+	  <trigger type="FTimedTriggerTransfer" id="907" time="0.18037" duration="0" repeat="0" ec="1180" track="3" tier="0" refid="88" speed="4.34995" tangent.x="0.0338858142" tangent.y="-0.9204834" tangent.z="0.0564469" />
     <trigger type="FTimedTriggerAction" id="37" time="0.204651" duration="0" repeat="0" ec="1180" track="4" action="1" tier="0"/>
     <trigger type="FTimedTriggerEffect" id="12" time="0" duration="1.33333" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_IDLE_WATER_WAKE_LONG_01_MISSILECRUISER" bone="World_Center"/>
     <trigger type="FTimedTriggerEffect" id="88" time="0.17037" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_TRAIL_RAILGUN_PROJ" bone="Bone_Cannon_Front_01"/>

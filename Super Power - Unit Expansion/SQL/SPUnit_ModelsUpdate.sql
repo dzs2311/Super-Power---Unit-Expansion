@@ -5,11 +5,11 @@
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'Swordsman_Greece_v2.fxsxml'
 WHERE Type = 'ART_DEF_UNIT_MEMBER_SPARTAN300';
 --LCS--
--- UPDATE ArtDefine_UnitMemberInfos SET Model =  'Sweden_VisbyCorvettes_VLS_FWD.fxsxml', Scale = 0.12
--- WHERE Type = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
+UPDATE ArtDefine_UnitMemberInfos SET Model =  'Sweden_VisbyCorvettes_VLS_FWD.fxsxml', Scale = 0.12
+WHERE Type = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
 
--- UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
--- WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
+UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
+WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
 -- SP arsenal hull: retain the SP combat settings for its original turret rig.
 UPDATE ArtDefine_UnitMemberInfos SET Model = 'SPUE_Arsenal.fxsxml', Scale = 0.14
 WHERE Type = 'ART_DEF_UNIT_MEMBER_ARSENAL_SHIP';
