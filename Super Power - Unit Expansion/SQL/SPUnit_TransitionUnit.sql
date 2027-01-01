@@ -100,3 +100,20 @@ INSERT INTO UnitPromotions
 		(Type,									Description,								Help,											Sound,		CannotBeChosen,	LostWithUpgrade,	PortraitIndex,	IconAtlas,		PediaType,	PediaEntry)
 SELECT	'PROMOTION_SPUE_TU_TRANSFORMING',		'TXT_KEY_PROMOTION_SPUE_TU_TRANSFORMING',	'TXT_KEY_PROMOTION_SPUE_TU_TRANSFORMING_HELP',	Sound,		1,				1,					PortraitIndex,	IconAtlas,		PediaType,	PediaEntry
 FROM UnitPromotions WHERE Type = 'PROMOTION_SPUE_AUTOCRACY_JUFORTRESS';
+
+-- Also load safely with older MPDLL releases that lack the optional table.
+-- TransitionUnitType supplies art only. Its EC 1500 sequence is the transition clip.
+CREATE TABLE IF NOT EXISTS Unit_Transformations (
+    SourceUnitType TEXT NOT NULL REFERENCES Units(Type),
+    TargetUnitType TEXT NOT NULL REFERENCES Units(Type),
+    TransitionUnitType TEXT REFERENCES Units(Type),
+    DurationMS INTEGER NOT NULL DEFAULT 0 CHECK(DurationMS BETWEEN 0 AND 60000),
+    ConsumeMoves INTEGER NOT NULL DEFAULT 1,
+    RequireWater INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY(SourceUnitType, TargetUnitType)
+);
+INSERT OR REPLACE INTO Unit_Transformations
+    (SourceUnitType, TargetUnitType, TransitionUnitType, DurationMS, ConsumeMoves, RequireWater)
+VALUES
+    ('UNIT_SPUE_AUTOCRACY_JUFORTRESSSHIP', 'UNIT_SPUE_AUTOCRACY_JUFORTRESSHEAD', 'UNIT_SPUE_TU_SEA2AIR', 3533, 1, 0),
+    ('UNIT_SPUE_AUTOCRACY_JUFORTRESSHEAD', 'UNIT_SPUE_AUTOCRACY_JUFORTRESSSHIP', 'UNIT_SPUE_TU_AIR2SEA', 3533, 1, 1);

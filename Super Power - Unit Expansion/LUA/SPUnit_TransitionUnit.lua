@@ -125,6 +125,12 @@ local function StartTransform(unit, dummyType, targetType)
 	local ownerID = unit:GetOwner()
 	local plot    = unit:GetPlot()
 	if not plot then return end
+	-- Older hosts and games without animated SP64 units keep the original dummy path.
+	if unit.HasUnitTransitions and unit.Transform and unit:HasUnitTransitions() then
+		local target = unit:Transform(targetType)
+		if target then return end
+	end
+
 	local x, y     = plot:GetX(), plot:GetY()
 	local facing   = unit:GetFacingDirection()
 	local snap     = Snapshot(unit)
