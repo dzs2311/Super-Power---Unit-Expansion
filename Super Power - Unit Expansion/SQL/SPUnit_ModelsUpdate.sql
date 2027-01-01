@@ -10,9 +10,11 @@ WHERE Type = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
 
 UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
 WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
--- SP arsenal hull: retain the SP combat settings for its original turret rig.
+-- Forward-facing VLS uses the edited missile cruiser attack graphs.
 UPDATE ArtDefine_UnitMemberInfos SET Model = 'SPUE_Arsenal.fxsxml', Scale = 0.14
 WHERE Type = 'ART_DEF_UNIT_MEMBER_ARSENAL_SHIP';
+UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
+WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_ARSENAL_SHIP';
 --Modern Militia--
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'Infantry_American_v3.fxsxml', Scale = 0.14
 WHERE Type = 'ART_DEF_UNIT_MEMBER_MILITIA_MODERN';
