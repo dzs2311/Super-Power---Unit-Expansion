@@ -5,11 +5,11 @@
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'Swordsman_Greece_v2.fxsxml'
 WHERE Type = 'ART_DEF_UNIT_MEMBER_SPARTAN300';
 --LCS--
-UPDATE ArtDefine_UnitMemberInfos SET Model =  'Sweden_VisbyCorvettes_VLS_FWD.fxsxml', Scale = 0.12
-WHERE Type = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
+-- UPDATE ArtDefine_UnitMemberInfos SET Model =  'Sweden_VisbyCorvettes_VLS_FWD.fxsxml', Scale = 0.12
+-- WHERE Type = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
 
-UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
-WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
+-- UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
+-- WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
 --ArsenalShip--
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'USN_ArsenalShip_VLS_FWD.fxsxml', Scale = 0.17
 WHERE Type = 'ART_DEF_UNIT_MEMBER_ARSENAL_SHIP';
@@ -32,8 +32,8 @@ WHERE Type = 'ART_DEF_UNIT_MEMBER_ENTERPRISE';
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'Russia_Kuznetsov_New.fxsxml', Scale = 0.12
 WHERE Type = 'ART_DEF_UNIT_MEMBER_NUCLEAR_CARRIER';
 --Corvette--
-UPDATE ArtDefine_UnitMemberInfos SET Model =  'ri_flower_corvette.fxsxml', Scale = 0.09
-WHERE Type = 'ART_DEF_UNIT_MEMBER_CORVETTE';
+-- UPDATE ArtDefine_UnitMemberInfos SET Model =  'ri_flower_corvette.fxsxml', Scale = 0.09
+-- WHERE Type = 'ART_DEF_UNIT_MEMBER_CORVETTE';
 --Modern Destroyer--
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'ArleighBurkeDDG83_VLS_FWD.fxsxml', Scale = 0.11
 WHERE Type = 'ART_DEF_UNIT_MEMBER_MODERNDESTROYER';
