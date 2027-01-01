@@ -10,12 +10,9 @@ WHERE Type = 'ART_DEF_UNIT_MEMBER_SPARTAN300';
 
 -- UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
 -- WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_FW_NEODESTROYER';
---ArsenalShip--
-UPDATE ArtDefine_UnitMemberInfos SET Model =  'USN_ArsenalShip_VLS_FWD.fxsxml', Scale = 0.17
+-- SP arsenal hull: retain the SP combat settings for its original turret rig.
+UPDATE ArtDefine_UnitMemberInfos SET Model = 'SPUE_Arsenal.fxsxml', Scale = 0.14
 WHERE Type = 'ART_DEF_UNIT_MEMBER_ARSENAL_SHIP';
-
-UPDATE ArtDefine_UnitMemberCombats SET HasLeftRightAttack = 0, HasIndependentWeaponFacing = 0
-WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_ARSENAL_SHIP';
 --Modern Militia--
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'Infantry_American_v3.fxsxml', Scale = 0.14
 WHERE Type = 'ART_DEF_UNIT_MEMBER_MILITIA_MODERN';
@@ -364,7 +361,7 @@ WHERE Type = 'UNIT_CULVERIN';
 UPDATE Units
 SET UnitArtInfo = 'ART_DEF_UNIT_KIROV_BATTLECRUISER_DZS'
 WHERE Type = 'UNIT_KIROV_BATTLECRUISER';
--- 武库舰VLS
+-- 武库舰
 UPDATE Units
 SET UnitArtInfo = 'ART_DEF_UNIT_ARSENAL_SHIP'
 WHERE Type = 'UNIT_FUTURE_BATTLESHIP';
@@ -466,7 +463,7 @@ BEGIN
 	UPDATE Units
 	SET UnitArtInfo = 'ART_DEF_UNIT_KIROV_BATTLECRUISER_DZS'
 	WHERE Type = 'UNIT_KIROV_BATTLECRUISER';
-	-- 武库舰VLS
+	-- 武库舰
 	UPDATE Units
 	SET UnitArtInfo = 'ART_DEF_UNIT_ARSENAL_SHIP'
 	WHERE Type = 'UNIT_FUTURE_BATTLESHIP';

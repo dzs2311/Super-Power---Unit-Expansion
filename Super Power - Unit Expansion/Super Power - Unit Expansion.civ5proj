@@ -3621,6 +3621,26 @@
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
+    <Content Include="Art\Units\General\9-Future\SPUE_Arsenal\fx_triggers_spue_arsenal.ftsxml">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art\Units\General\9-Future\SPUE_Arsenal\SPUE_Arsenal.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art\Units\General\9-Future\SPUE_Arsenal\SPUE_Arsenal.fxsxml">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art\Units\General\9-Future\SPUE_Arsenal\SPUE_Arsenal.gr2">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art\Units\General\9-Future\SPUE_Arsenal\SPUE_Arsenal_gloss.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
     <Content Include="Art\Units\General\9-Future\VLS\USN_ArsenalShip_VLS_FWD.gr2">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
@@ -4321,19 +4341,27 @@
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
-    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\fx_triggers_u_korean_hwacha.ftsxml">
+    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\fx_spue_rib.ftsxml">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
-    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\multibarre.dds">
+    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\spue_rib_crew.dds">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
-    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\multibarre.fxsxml">
+    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\spue_rib_gun.dds">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
-    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\multibarre.gr2">
+    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\spue_rib_sref.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\spue_rib.fxsxml">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art\Units\Policy\05-Aesthetics\DVC_MachineGun\spue_rib.gr2">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
