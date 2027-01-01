@@ -96,7 +96,6 @@ local function preview(group, hover)
     for _, item in ipairs(group) do
         local key = item.key
         Controls["Bg"..key]:SetHide(item ~= shown or not item.unit)
-        Controls["Pulse"..key]:SetHide(item ~= selected)
         Controls["Tick"..key]:SetHide(item ~= selected)
     end
     local u = shown.unit
@@ -115,18 +114,15 @@ local function updateButton()
     local ready = true
     for _, group in ipairs(groups) do
         local selection = group.chosen or group.pick
-        local icon = Controls["SignedIcon"..group.side]
-        local label = Controls["SignedName"..group.side]
-        local name, size = text("EMPTY"), 0
+        local name = text("EMPTY")
         if selection then
-            local u = selection.unit
-            if IconHookup(u.PortraitIndex, 32, u.IconAtlas, icon) then size = 32 end
-            name = (group.chosen and "[ICON_LOCKED] " or "") .. title(u)
+            local mark = group.chosen and "[ICON_LOCKED] " or "[ICON_CHECKBOX] "
+            name = mark .. title(selection.unit)
         elseif group.first then
             ready = false
             name = text(group.era) .. " · " .. text("WAIT")
         end
-        caption(icon, label, name, size)
+        Controls["SignedName"..group.side]:SetText(name)
     end
     Controls.OKButton:SetDisabled(not ready)
     Controls.ReadyGlow:SetHide(not ready)

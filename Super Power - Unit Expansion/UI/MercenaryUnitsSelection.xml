@@ -5,18 +5,17 @@
     <Image Anchor="L,C" AnchorSide="O,I" Offset="-17,0" Size="32,64" Texture="Dec32x64Left.dds"/>
     <Image Anchor="R,C" AnchorSide="O,I" Offset="-17,0" Size="32,64" Texture="Dec32x64Right.dds"/>
     <Image Anchor="C,T" Offset="0,-43" Size="256,64" Texture="DecTop256x64.dds"/>
-    <Button ID="Rules" Anchor="C,T" Offset="0,-68" Size="72,72">
-      <Image Anchor="C,C" Size="72,72" Texture="Assets/UI/Art/Icons/LeaderPortraits1024Frame.dds"/>
+    <Button ID="Rules" Anchor="C,T" Offset="0,-64" Size="64,64" Texture="64x64FrameButtons.dds">
       <Image ID="LeaderPortrait" Anchor="C,C" Size="64,64"/>
     </Button>
     <Label Anchor="C,T" Offset="0,13" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" String="TXT_KEY_SPUE_PACT_TITLE"/>
     <Image Anchor="C,T" Offset="0,47" Size="8,434" Texture="VerticalTrim.dds"/>
     <!-- L : full-size portrait and contract details -->
     <Box Anchor="L,T" Offset="30,44" Size="300,45" Color="7,15,23,0">
-      <Image Anchor="L,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
-      <Image Anchor="R,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
+      <Image Anchor="L,C" Size="38,2" Offset="8,0" Texture="HorizontalTrim.dds" TextureOffset="0,2"/>
+      <Image Anchor="R,C" Size="38,2" Offset="8,0" Texture="HorizontalTrim.dds" TextureOffset="0,2"/>
       <Image ID="EraIconL" Anchor="L,C" Offset="44,0" Size="45,45"/>
-      <Label ID="EraL" Anchor="L,C" Offset="99,0" Font="TwCenMT22" Color0="Gold.255" Color1="Black.255" WrapWidth="198"/>
+      <Label ID="EraL" Anchor="L,C" Offset="99,0" Font="TwCenMT22" Color0="242,211,137,255" Color1="Black.255" WrapWidth="198"/>
     </Box>
     <Box Anchor="L,T" Offset="30,89" Size="300,392" Color="7,15,23,255">
       <AlphaAnim ID="FadeL" Anchor="C,C" Size="300,392" AlphaStart=".60" AlphaEnd="1" Speed="5" Cycle="Once" Stopped="1" Pause="0">
@@ -27,18 +26,17 @@
         <Image ID="BgL5" Size="300,392" Anchor="C,C" Texture="UI_MercWarWagon.dds" Hidden="1"/>
       </AlphaAnim>
       <Image Size="300,392" Anchor="C,C" Texture="SPUE_Vellum.dds"/>
-      <Label ID="NameL" Anchor="C,T" Offset="0,235" Font="TwCenMT24" Color0="Gold.255" Color1="Black.255" WrapWidth="284"/>
+      <Label ID="NameL" Anchor="C,T" Offset="0,235" Font="TwCenMT24" Color0="242,211,137,255" Color1="Black.255" WrapWidth="284"/>
       <Label ID="StatsL" Anchor="C,T" Offset="0,268" Font="TwCenMT18" Color0="Beige.255" Color1="Black.255" WrapWidth="284"/>
       <Image ID="TraitL" Anchor="L,T" Offset="28,294" Size="32,32" Hidden="1"/>
       <Label ID="RoleL" Anchor="L,T" Offset="64,300" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="248"/>
-      <Image Anchor="C,T" Offset="0,332" Size="270,4" Texture="HorizontalTrim.dds"/>
+      <Image Anchor="C,T" Offset="0,332" Size="270,2" Texture="HorizontalTrim.dds" TextureOffset="0,2"/>
       <Image ID="ActionL" Anchor="L,T" Offset="8,345" Size="32,32" Hidden="1"/>
-      <Label ID="TargetL" Anchor="C,T" Offset="0,351" Font="TwCenMT16" Color0="Gold.255" Color1="Black.255" WrapWidth="216"/>
+      <Label ID="TargetL" Anchor="C,T" Offset="0,351" Font="TwCenMT16" Color0="242,211,137,255" Color1="Black.255" WrapWidth="216"/>
       <Image ID="EliteL" Anchor="R,T" Offset="8,345" Size="32,32" Hidden="1"/>
     </Box>
-    <Box Anchor="L,T" Offset="30,549" Size="300,32" Color="0,0,0,0">
-      <Image ID="SignedIconL" Anchor="L,C" Size="32,32" Hidden="1"/>
-      <Label ID="SignedNameL" Anchor="L,C" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="250"/>
+    <Box Anchor="L,T" Offset="30,556" Size="300,20" Color="0,0,0,0">
+      <Label ID="SignedNameL" Anchor="C,C" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="284"/>
     </Box>
     <Button ID="PickL1" Anchor="L,T" Offset="20,486" Size="64,64" Texture="64x64FrameButtons.dds">
       <ShowOnMouseOver>
@@ -46,11 +44,8 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconL1" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseL1" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickL1" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickL1" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivL1" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <Button ID="PickL2" Anchor="L,T" Offset="84,486" Size="64,64" Texture="64x64FrameButtons.dds">
@@ -59,11 +54,8 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconL2" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseL2" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickL2" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickL2" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivL2" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <Button ID="PickL3" Anchor="L,T" Offset="148,486" Size="64,64" Texture="64x64FrameButtons.dds">
@@ -72,11 +64,8 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconL3" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseL3" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickL3" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickL3" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivL3" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <Button ID="PickL4" Anchor="L,T" Offset="212,486" Size="64,64" Texture="64x64FrameButtons.dds">
@@ -85,11 +74,8 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconL4" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseL4" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickL4" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickL4" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivL4" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <Button ID="PickL5" Anchor="L,T" Offset="276,486" Size="64,64" Texture="64x64FrameButtons.dds">
@@ -98,19 +84,16 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconL5" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseL5" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickL5" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickL5" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivL5" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <!-- R : full-size portrait and contract details -->
     <Box Anchor="L,T" Offset="350,44" Size="300,45" Color="7,15,23,0">
-      <Image Anchor="L,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
-      <Image Anchor="R,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
+      <Image Anchor="L,C" Size="38,2" Offset="8,0" Texture="HorizontalTrim.dds" TextureOffset="0,2"/>
+      <Image Anchor="R,C" Size="38,2" Offset="8,0" Texture="HorizontalTrim.dds" TextureOffset="0,2"/>
       <Image ID="EraIconR" Anchor="L,C" Offset="44,0" Size="45,45"/>
-      <Label ID="EraR" Anchor="L,C" Offset="99,0" Font="TwCenMT22" Color0="Gold.255" Color1="Black.255" WrapWidth="198"/>
+      <Label ID="EraR" Anchor="L,C" Offset="99,0" Font="TwCenMT22" Color0="242,211,137,255" Color1="Black.255" WrapWidth="198"/>
     </Box>
     <Box Anchor="L,T" Offset="350,89" Size="300,392" Color="7,15,23,255">
       <AlphaAnim ID="FadeR" Anchor="C,C" Size="300,392" AlphaStart=".60" AlphaEnd="1" Speed="5" Cycle="Once" Stopped="1" Pause="0">
@@ -120,18 +103,17 @@
         <Image ID="BgR4" Size="300,392" Anchor="C,C" Texture="UI_MercWako.dds" Hidden="1"/>
       </AlphaAnim>
       <Image Size="300,392" Anchor="C,C" Texture="SPUE_Vellum.dds"/>
-      <Label ID="NameR" Anchor="C,T" Offset="0,235" Font="TwCenMT24" Color0="Gold.255" Color1="Black.255" WrapWidth="284"/>
+      <Label ID="NameR" Anchor="C,T" Offset="0,235" Font="TwCenMT24" Color0="242,211,137,255" Color1="Black.255" WrapWidth="284"/>
       <Label ID="StatsR" Anchor="C,T" Offset="0,268" Font="TwCenMT18" Color0="Beige.255" Color1="Black.255" WrapWidth="284"/>
       <Image ID="TraitR" Anchor="L,T" Offset="28,294" Size="32,32" Hidden="1"/>
       <Label ID="RoleR" Anchor="L,T" Offset="64,300" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="248"/>
-      <Image Anchor="C,T" Offset="0,332" Size="270,4" Texture="HorizontalTrim.dds"/>
+      <Image Anchor="C,T" Offset="0,332" Size="270,2" Texture="HorizontalTrim.dds" TextureOffset="0,2"/>
       <Image ID="ActionR" Anchor="L,T" Offset="8,345" Size="32,32" Hidden="1"/>
-      <Label ID="TargetR" Anchor="C,T" Offset="0,351" Font="TwCenMT16" Color0="Gold.255" Color1="Black.255" WrapWidth="216"/>
+      <Label ID="TargetR" Anchor="C,T" Offset="0,351" Font="TwCenMT16" Color0="242,211,137,255" Color1="Black.255" WrapWidth="216"/>
       <Image ID="EliteR" Anchor="R,T" Offset="8,345" Size="32,32" Hidden="1"/>
     </Box>
-    <Box Anchor="L,T" Offset="350,549" Size="300,32" Color="0,0,0,0">
-      <Image ID="SignedIconR" Anchor="L,C" Size="32,32" Hidden="1"/>
-      <Label ID="SignedNameR" Anchor="L,C" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="250"/>
+    <Box Anchor="L,T" Offset="350,556" Size="300,20" Color="0,0,0,0">
+      <Label ID="SignedNameR" Anchor="C,C" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="284"/>
     </Box>
     <Button ID="PickR1" Anchor="L,T" Offset="372,486" Size="64,64" Texture="64x64FrameButtons.dds">
       <ShowOnMouseOver>
@@ -139,11 +121,8 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconR1" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseR1" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickR1" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickR1" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivR1" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <Button ID="PickR2" Anchor="L,T" Offset="436,486" Size="64,64" Texture="64x64FrameButtons.dds">
@@ -152,11 +131,8 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconR2" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseR2" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickR2" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickR2" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivR2" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <Button ID="PickR3" Anchor="L,T" Offset="500,486" Size="64,64" Texture="64x64FrameButtons.dds">
@@ -165,11 +141,8 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconR3" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseR3" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickR3" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickR3" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivR3" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <Button ID="PickR4" Anchor="L,T" Offset="564,486" Size="64,64" Texture="64x64FrameButtons.dds">
@@ -178,19 +151,16 @@
         <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
       </ShowOnMouseOver>
       <Image ID="IconR4" Anchor="C,C" Size="64,64"/>
-      <Box ID="PulseR4" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-      </Box>
-      <Image ID="TickR4" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <AlphaAnim ID="TickR4" Anchor="R,B" Size="32,32" Offset="1,1" Texture="IconFrame32Check.dds" TextureOffset="0,0"
+                 Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".78" Pause="0" Hidden="1"/>
       <Image ID="CivR4" Anchor="R,B" Size="32,32" Hidden="1"/>
     </Button>
     <GridButton ID="OKButton" Anchor="C,T" Offset="0,603" Size="184,36" Style="BaseButton"
                 Font="TwCenMT18" FontStyle="Shadow" Color0="Beige.255" Color1="Black.128"
                 String="TXT_KEY_SPUE_PACT_SIGN">
-      <Box ID="ReadyGlow" Anchor="C,C" Size="184,36" Color="0,0,0,0" Hidden="1">
-        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="0,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
-        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="0,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      <Box ID="ReadyGlow" Anchor="C,C" Size="144,32" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds" Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".5" Pause="0"/>
+        <AlphaAnim Anchor="R,C" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds" Cycle="Bounce" Speed=".8" AlphaStart="1" AlphaEnd=".5" Pause="0"/>
       </Box>
     </GridButton>
   </Grid>
