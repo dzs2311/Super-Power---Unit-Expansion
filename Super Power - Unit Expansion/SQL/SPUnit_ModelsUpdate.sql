@@ -66,7 +66,7 @@ WHERE Type = 'ART_DEF_UNIT_MEMBER_ELITE_RIDER';
 --UPDATE ArtDefine_UnitMemberInfos SET Model = 'aoed3mm-tc.fxsxml'
 --WHERE Type = 'ART_DEF_UNIT_MEMBER_MUSKETMAN';
 --ZHENGHE_FLEET--
-UPDATE ArtDefine_UnitMemberInfos SET Model =  'ZHENGHE_FLEET_DE.fxsxml', Scale = 0.16
+UPDATE ArtDefine_UnitMemberInfos SET Model =  'ZH_Classic.fxsxml', Scale = 0.16
 WHERE Type = 'ART_DEF_UNIT_MEMBER_ZHENGHE_FLEET';
 --十字军自行火炮--
 UPDATE ArtDefine_UnitMemberInfos SET Model =  'PZH2000_CSPG.fxsxml'
