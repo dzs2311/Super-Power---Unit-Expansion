@@ -33,8 +33,11 @@
 	<Animation file="ModernArmor_DeathA_Idle.gr2" ec="1220"/>
 	<Animation file="ModernArmor_DeathB.gr2" ec="2200"/>
 	<Animation file="ModernArmor_DeathB_Idle.gr2" ec="2220"/>
-	<Texture file="ModernArmor_DIFF.dds"/>
-	<Texture file="ModernArmor_SREF.dds"/>
+	<Texture file="nvovrlrd.dds"/>
+	<Texture file="nvovrlrd_u.dds"/>
+	<Texture file="SPUE_YH_Detail.dds"/>
+	<Texture file="nvtreads.dds"/>
+	<Texture file="blacksref_sref.dds"/>
 	<Texture file="Unit_Irradiance.dds"/>
 	<Texture file="Unit_Environment_Dull.dds"/>
 	<Texture file="Unit_Environment_Sharp.dds"/>

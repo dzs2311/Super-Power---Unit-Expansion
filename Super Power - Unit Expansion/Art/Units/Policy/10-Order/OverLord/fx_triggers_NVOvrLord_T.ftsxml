@@ -245,11 +245,11 @@
     <trigger type="FTimedTriggerEffect" id="2" time="0" duration="1" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_DUST_TRAIL_MD" bone="tank_bone_main"/>
     <trigger type="FTimedTriggerEffect" id="1" time="0" duration="0.666667" repeat="0" ec="1400" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_DUST_TRAIL_SM" bone="tank_bone_main"/>
 
-    <trigger type="FTimedTriggerEffect" id="10" time="0.385185" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR"/>
-    <trigger type="FTimedTriggerEffect" id="12" time="0.511111" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR"/>
-    <trigger type="FTimedTriggerEffect" id="8" time="0.451852" duration="0" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR"/>
-    <trigger type="FTimedTriggerEffect" id="11" time="0.540741" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR"/>
-    <trigger type="FTimedTriggerEffect" id="9" time="0.377778" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR"/>
+    <trigger type="FTimedTriggerEffect" id="10" time="0.645185" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR" />
+    <trigger type="FTimedTriggerEffect" id="12" time="0.771111" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR" />
+    <trigger type="FTimedTriggerEffect" id="8" time="0.711852" duration="0" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR" />
+    <trigger type="FTimedTriggerEffect" id="11" time="0.800741" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR" />
+    <trigger type="FTimedTriggerEffect" id="9" time="0.637778" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunR" />
 
     <trigger type="FTimedTriggerEffect" id="110" time="0.385185" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunL"/>
     <trigger type="FTimedTriggerEffect" id="112" time="0.511111" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_TANK_MUZBLAST_01" bone="tank_bone_gunL"/>
@@ -260,11 +260,11 @@
     <trigger type="FTimedTriggerSound" id="47" time="0.00740741" duration="0" repeat="0" ec="1500" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_FORTIFY" bone=""/>
     <trigger type="FTimedTriggerSound" id="13" time="0.0074074" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_IMPACT_$(WEAPON)" bone=""/>
     <trigger type="FTimedTriggerSound" id="40" time="1.02445E-08" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_IMPACT_$(WEAPON)" bone=""/>
-    <trigger type="FTimedTriggerSound" id="23" time="0.507368" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone=""/>
-    <trigger type="FTimedTriggerSound" id="15" time="0.52" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone=""/>
-    <trigger type="FTimedTriggerSound" id="19" time="0.385455" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone=""/>
-    <trigger type="FTimedTriggerSound" id="20" time="0.405455" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone=""/>
-    <trigger type="FTimedTriggerSound" id="25" time="0.431579" duration="0" repeat="0" ec="1140" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone=""/>
+    <trigger type="FTimedTriggerSound" id="23" time="0.511111" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerSound" id="15" time="0.540741" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerSound" id="19" time="0.377778" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerSound" id="20" time="0.385185" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerSound" id="25" time="0.451852" duration="0" repeat="0" ec="1140" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
     <trigger type="FTimedTriggerSound" id="58" time="0" duration="0.67" repeat="0" ec="1400" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_LOOP" bone=""/>
     <trigger type="FTimedTriggerSound" id="49" time="0.681482" duration="0" repeat="0" ec="1500" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MOBILE_SAM_TURRET_CLANK" bone=""/>
     <trigger type="FTimedTriggerSound" id="26" time="0.002105" duration="0" repeat="0" ec="1440" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MODERN_ARMOR_STOP_RUN_$(TERRAIN)" bone=""/>
@@ -294,5 +294,15 @@
     <trigger type="FTimedTriggerEffect" id="581" time="0.224073529" duration="0.08" repeat="0" ec="1130" track="6" tier="0" event="ART_DEF_VEFFECT_GUNSHIP_ROCKET_PROJECTILE" bone="tank_bone_main" />
     <trigger type="FTimedTriggerSound" id="588" time="0.224074021" duration="0" repeat="0" ec="1130" track="1" tier="-1" event="AS3D_UNIT_HELICOPTER_GUNSHIP_MECH_ROCKET" bone="" />
 
+    <trigger type="FTimedTriggerSound" id="601" time="0.637778" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerAction" id="602" time="0.741481" duration="0" repeat="0" ec="1100" track="4" tier="0" action="1" />
+    <trigger type="FTimedTriggerSound" id="603" time="0.645185" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerAction" id="604" time="0.747037" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
+    <trigger type="FTimedTriggerSound" id="605" time="0.711852" duration="0" repeat="0" ec="1140" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerAction" id="606" time="0.785926" duration="0" repeat="0" ec="1140" track="4" tier="0" action="1" />
+    <trigger type="FTimedTriggerSound" id="607" time="0.800741" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerAction" id="608" time="0.976667" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
+    <trigger type="FTimedTriggerSound" id="609" time="0.771111" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_MODERN_ARMOR_MDRN_ARMR_CANNON" bone="" />
+    <trigger type="FTimedTriggerAction" id="610" time="0.885925" duration="0" repeat="0" ec="1180" track="4" tier="0" action="1" />
   </triggers>
 </trigger_system>
