@@ -27,3 +27,10 @@ VALUES	('AS2D_SELECT_SPUE_ORDER_SUPER_055',            'SND_SELECT_SPUE_ORDER_SU
 		('AS2D_BIRTH_SPUE_FREEDOM_HELICARRIER',         'SND_BIRTH_SPUE_FREEDOM_HELICARRIER',       'GAME_SFX', 85,         85),
 		('AS2D_SELECT_SPUE_AUTOCRACY_JUFORTRESSSHIP',   'SND_SELECT_SPUE_AUTOCRACY_JUFORTRESSSHIP', 'GAME_SFX', 85,         85),
 		('AS2D_BIRTH_SPUE_AUTOCRACY_JUFORTRESSSHIP',    'SND_BIRTH_SPUE_AUTOCRACY_JUFORTRESSSHIP',  'GAME_SFX', 85,         85);
+
+-- One prerecorded five-shot volley per firing model. Keep pitch fixed for the 190 ms spacing.
+INSERT OR REPLACE INTO Audio_Sounds (SoundID, Filename, LoadType)
+VALUES ('SND_SPUE_RIB_VOLLEY', 'SPUE_Rib_Volley', 'DynamicResident');
+
+INSERT OR REPLACE INTO Audio_3DSounds (ScriptID, SoundID, SoundType, MinVolume, MaxVolume, PitchChangeDown, PitchChangeUp)
+VALUES ('AS3D_SPUE_RIB_VOLLEY', 'SND_SPUE_RIB_VOLLEY', 'GAME_SFX', 90, 90, 0, 0);

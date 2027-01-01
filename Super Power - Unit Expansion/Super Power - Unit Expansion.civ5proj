@@ -5489,6 +5489,10 @@
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
+    <Content Include="Sounds\SPUE_Rib_Volley.wav">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
     <Content Include="Sounds\055_Select.WAV">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>

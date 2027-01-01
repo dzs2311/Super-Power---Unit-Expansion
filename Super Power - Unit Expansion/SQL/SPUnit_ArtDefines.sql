@@ -2558,7 +2558,7 @@ FROM ArtDefine_UnitMemberCombats WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_CAN
 
 INSERT INTO ArtDefine_UnitMemberCombatWeapons	
 		(UnitMemberType,							"Index", SubIndex, ID, VisKillStrengthMin, VisKillStrengthMax, ProjectileSpeed, ProjectileTurnRateMin, ProjectileTurnRateMax, HitEffect, HitEffectScale, HitRadius, ProjectileChildEffectScale, AreaDamageDelay, ContinuousFire, WaitForEffectCompletion, TargetGround, IsDropped, WeaponTypeTag, WeaponTypeSoundOverrideTag)
-SELECT	'ART_DEF_UNIT_MEMBER_SPUE_DVC_MACHINEGUN',	"Index", SubIndex, ID, VisKillStrengthMin, VisKillStrengthMax, ProjectileSpeed, ProjectileTurnRateMin, ProjectileTurnRateMax, HitEffect, 0.35, HitRadius, 0.50, AreaDamageDelay, ContinuousFire, WaitForEffectCompletion, TargetGround, IsDropped, WeaponTypeTag, WeaponTypeSoundOverrideTag
+SELECT	'ART_DEF_UNIT_MEMBER_SPUE_DVC_MACHINEGUN',	"Index", SubIndex, ID, 5, 10, 7.5, ProjectileTurnRateMin, ProjectileTurnRateMax, HitEffect, 0.16, 12, 0.10, AreaDamageDelay, 1, WaitForEffectCompletion, TargetGround, IsDropped, WeaponTypeTag, 'BOULDER'
 FROM ArtDefine_UnitMemberCombatWeapons WHERE UnitMemberType = 'ART_DEF_UNIT_MEMBER_CANNON';
 
 INSERT INTO ArtDefine_UnitMemberInfos 	

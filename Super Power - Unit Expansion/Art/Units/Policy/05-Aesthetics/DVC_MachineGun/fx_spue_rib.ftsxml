@@ -295,141 +295,109 @@
     <trigger type="FTimedTriggerSound" id="89" time="0" duration="0.67" repeat="0" ec="1120" track="1" tier="-1" event="AS3D_UNIT_CANNON_T2_RUN_$(TERRAIN)" bone="" />
     <trigger type="FTimedTriggerSound" id="90" time="0.00185184972" duration="0" repeat="0" ec="1120" track="1" tier="-1" event="AS3D_UNIT_CANNON_RUN_VOX_T1" bone="" />
     <trigger type="FTimedTriggerSound" id="91" time="0.0111111095" duration="0" repeat="0" ec="1200" track="1" tier="0" event="AS3D_UNIT_CARAVEL_SHIP_HIT" bone="" />
-    <trigger type="FTimedTriggerEffect" id="92" time="0.6600" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" />
-    <trigger type="FTimedTriggerAction" id="93" time="0.6600" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="94" time="0.6600" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_CANNON_CANNON_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="95" time="0.7010" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" />
-    <trigger type="FTimedTriggerAction" id="96" time="0.7010" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="97" time="0.7010" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_UNIT_GATLING_GUN_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="98" time="0.7420" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" />
-    <trigger type="FTimedTriggerAction" id="99" time="0.7420" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="100" time="0.7830" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerAction" id="101" time="0.7830" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="102" time="0.8070" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerEffect" id="103" time="0.8240" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" />
-    <trigger type="FTimedTriggerAction" id="104" time="0.8240" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="105" time="0.8650" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" />
-    <trigger type="FTimedTriggerAction" id="106" time="0.8650" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="107" time="0.9060" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" />
-    <trigger type="FTimedTriggerAction" id="108" time="0.9060" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="109" time="0.9470" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" />
-    <trigger type="FTimedTriggerAction" id="110" time="0.9470" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="111" time="0.9880" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" />
-    <trigger type="FTimedTriggerAction" id="112" time="0.9880" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="113" time="1.0290" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" />
-    <trigger type="FTimedTriggerAction" id="114" time="1.0290" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="115" time="1.0700" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" />
-    <trigger type="FTimedTriggerAction" id="116" time="1.0700" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="117" time="1.1110" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerAction" id="118" time="1.1110" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="119" time="1.1350" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerEffect" id="120" time="1.1520" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" />
-    <trigger type="FTimedTriggerAction" id="121" time="1.1520" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="122" time="1.1930" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" />
-    <trigger type="FTimedTriggerAction" id="123" time="1.1930" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="124" time="1.2340" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" />
-    <trigger type="FTimedTriggerAction" id="125" time="1.2340" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="126" time="0.6600" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" />
-    <trigger type="FTimedTriggerAction" id="127" time="0.6600" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="128" time="0.6600" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_CANNON_CANNON_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="129" time="0.7010" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" />
-    <trigger type="FTimedTriggerAction" id="130" time="0.7010" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="131" time="0.7010" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_UNIT_GATLING_GUN_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="132" time="0.7420" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" />
-    <trigger type="FTimedTriggerAction" id="133" time="0.7420" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="134" time="0.7830" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerAction" id="135" time="0.7830" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="136" time="0.8070" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerEffect" id="137" time="0.8240" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" />
-    <trigger type="FTimedTriggerAction" id="138" time="0.8240" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="139" time="0.8650" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" />
-    <trigger type="FTimedTriggerAction" id="140" time="0.8650" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="141" time="0.9060" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" />
-    <trigger type="FTimedTriggerAction" id="142" time="0.9060" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="143" time="0.9470" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" />
-    <trigger type="FTimedTriggerAction" id="144" time="0.9470" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="145" time="0.9880" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" />
-    <trigger type="FTimedTriggerAction" id="146" time="0.9880" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="147" time="1.0290" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" />
-    <trigger type="FTimedTriggerAction" id="148" time="1.0290" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="149" time="1.0700" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" />
-    <trigger type="FTimedTriggerAction" id="150" time="1.0700" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="151" time="1.1110" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerAction" id="152" time="1.1110" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="153" time="1.1350" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerEffect" id="154" time="1.1520" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" />
-    <trigger type="FTimedTriggerAction" id="155" time="1.1520" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="156" time="1.1930" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" />
-    <trigger type="FTimedTriggerAction" id="157" time="1.1930" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="158" time="1.2340" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" />
-    <trigger type="FTimedTriggerAction" id="159" time="1.2340" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="160" time="0.9650" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" />
-    <trigger type="FTimedTriggerAction" id="161" time="0.9650" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="162" time="0.9650" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_CANNON_CANNON_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="163" time="1.0060" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" />
-    <trigger type="FTimedTriggerAction" id="164" time="1.0060" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="165" time="1.0060" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_UNIT_GATLING_GUN_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="166" time="1.0470" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" />
-    <trigger type="FTimedTriggerAction" id="167" time="1.0470" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="168" time="1.0880" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerAction" id="169" time="1.0880" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="170" time="1.1120" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerEffect" id="171" time="1.1290" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" />
-    <trigger type="FTimedTriggerAction" id="172" time="1.1290" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="173" time="1.1700" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" />
-    <trigger type="FTimedTriggerAction" id="174" time="1.1700" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="175" time="1.2110" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" />
-    <trigger type="FTimedTriggerAction" id="176" time="1.2110" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="177" time="1.2520" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" />
-    <trigger type="FTimedTriggerAction" id="178" time="1.2520" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="179" time="1.2930" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" />
-    <trigger type="FTimedTriggerAction" id="180" time="1.2930" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="181" time="1.3340" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" />
-    <trigger type="FTimedTriggerAction" id="182" time="1.3340" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="183" time="1.3750" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" />
-    <trigger type="FTimedTriggerAction" id="184" time="1.3750" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="185" time="1.4160" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerAction" id="186" time="1.4160" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="187" time="1.4400" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerEffect" id="188" time="1.4570" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" />
-    <trigger type="FTimedTriggerAction" id="189" time="1.4570" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="190" time="1.4980" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" />
-    <trigger type="FTimedTriggerAction" id="191" time="1.4980" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="192" time="1.5390" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" />
-    <trigger type="FTimedTriggerAction" id="193" time="1.5390" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="194" time="0.9900" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" />
-    <trigger type="FTimedTriggerAction" id="195" time="0.9900" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="196" time="0.9900" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_CANNON_CANNON_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="197" time="1.0310" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" />
-    <trigger type="FTimedTriggerAction" id="198" time="1.0310" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerSound" id="199" time="1.0310" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_GATLING_GUN_FIRE" bone="" />
-    <trigger type="FTimedTriggerEffect" id="200" time="1.0720" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" />
-    <trigger type="FTimedTriggerAction" id="201" time="1.0720" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="202" time="1.1130" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerAction" id="203" time="1.1130" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="204" time="1.1370" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_04" />
-    <trigger type="FTimedTriggerEffect" id="205" time="1.1540" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" />
-    <trigger type="FTimedTriggerAction" id="206" time="1.1540" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="207" time="1.1950" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" />
-    <trigger type="FTimedTriggerAction" id="208" time="1.1950" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="209" time="1.2360" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" />
-    <trigger type="FTimedTriggerAction" id="210" time="1.2360" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="211" time="1.2770" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" />
-    <trigger type="FTimedTriggerAction" id="212" time="1.2770" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="213" time="1.3180" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" />
-    <trigger type="FTimedTriggerAction" id="214" time="1.3180" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="215" time="1.3590" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" />
-    <trigger type="FTimedTriggerAction" id="216" time="1.3590" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="217" time="1.4000" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" />
-    <trigger type="FTimedTriggerAction" id="218" time="1.4000" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="219" time="1.4410" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerAction" id="220" time="1.4410" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="221" time="1.4650" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_CANNON_SMOKE" bone="FX_Rib_12" />
-    <trigger type="FTimedTriggerEffect" id="222" time="1.4820" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" />
-    <trigger type="FTimedTriggerAction" id="223" time="1.4820" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="224" time="1.5230" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" />
-    <trigger type="FTimedTriggerAction" id="225" time="1.5230" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
-    <trigger type="FTimedTriggerEffect" id="226" time="1.5640" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" />
-    <trigger type="FTimedTriggerAction" id="227" time="1.5640" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" />
+    <trigger type="FTimedTriggerEffect" time="0.616" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" id="92" />
+    <trigger type="FTimedTriggerEffect" time="0.635" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" id="93" />
+    <trigger type="FTimedTriggerEffect" time="0.654" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" id="94" />
+    <trigger type="FTimedTriggerEffect" time="0.645" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_02" id="95" />
+    <trigger type="FTimedTriggerSound" time="0.560" duration="0" repeat="0" ec="1100" track="1" tier="-1" event="AS3D_SPUE_RIB_VOLLEY" bone="" id="96" />
+    <trigger type="FTimedTriggerAction" time="0.635" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" id="97" />
+    <trigger type="FTimedTriggerEffect" time="0.806" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" id="98" />
+    <trigger type="FTimedTriggerEffect" time="0.825" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" id="99" />
+    <trigger type="FTimedTriggerEffect" time="0.844" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" id="100" />
+    <trigger type="FTimedTriggerEffect" time="0.835" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_05" id="101" />
+    <trigger type="FTimedTriggerAction" time="0.825" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" id="103" />
+    <trigger type="FTimedTriggerEffect" time="0.996" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" id="104" />
+    <trigger type="FTimedTriggerEffect" time="1.015" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" id="105" />
+    <trigger type="FTimedTriggerEffect" time="1.034" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" id="106" />
+    <trigger type="FTimedTriggerEffect" time="1.025" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_08" id="107" />
+    <trigger type="FTimedTriggerAction" time="1.015" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" id="109" />
+    <trigger type="FTimedTriggerEffect" time="1.186" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" id="110" />
+    <trigger type="FTimedTriggerEffect" time="1.205" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" id="111" />
+    <trigger type="FTimedTriggerEffect" time="1.224" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" id="112" />
+    <trigger type="FTimedTriggerEffect" time="1.215" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_11" id="113" />
+    <trigger type="FTimedTriggerAction" time="1.205" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" id="115" />
+    <trigger type="FTimedTriggerEffect" time="1.376" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" id="116" />
+    <trigger type="FTimedTriggerEffect" time="1.395" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" id="117" />
+    <trigger type="FTimedTriggerEffect" time="1.414" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" id="118" />
+    <trigger type="FTimedTriggerEffect" time="1.405" duration="0" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_14" id="119" />
+    <trigger type="FTimedTriggerAction" time="1.395" duration="0" repeat="0" ec="1100" track="5" tier="0" action="1" id="121" />
+    <trigger type="FTimedTriggerEffect" time="0.616" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" id="122" />
+    <trigger type="FTimedTriggerEffect" time="0.635" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" id="123" />
+    <trigger type="FTimedTriggerEffect" time="0.654" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" id="124" />
+    <trigger type="FTimedTriggerEffect" time="0.645" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_02" id="125" />
+    <trigger type="FTimedTriggerSound" time="0.560" duration="0" repeat="0" ec="1180" track="1" tier="-1" event="AS3D_SPUE_RIB_VOLLEY" bone="" id="126" />
+    <trigger type="FTimedTriggerAction" time="0.635" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" id="127" />
+    <trigger type="FTimedTriggerEffect" time="0.806" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" id="128" />
+    <trigger type="FTimedTriggerEffect" time="0.825" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" id="129" />
+    <trigger type="FTimedTriggerEffect" time="0.844" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" id="130" />
+    <trigger type="FTimedTriggerEffect" time="0.835" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_05" id="131" />
+    <trigger type="FTimedTriggerAction" time="0.825" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" id="133" />
+    <trigger type="FTimedTriggerEffect" time="0.996" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" id="134" />
+    <trigger type="FTimedTriggerEffect" time="1.015" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" id="135" />
+    <trigger type="FTimedTriggerEffect" time="1.034" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" id="136" />
+    <trigger type="FTimedTriggerEffect" time="1.025" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_08" id="137" />
+    <trigger type="FTimedTriggerAction" time="1.015" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" id="139" />
+    <trigger type="FTimedTriggerEffect" time="1.186" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" id="140" />
+    <trigger type="FTimedTriggerEffect" time="1.205" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" id="141" />
+    <trigger type="FTimedTriggerEffect" time="1.224" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" id="142" />
+    <trigger type="FTimedTriggerEffect" time="1.215" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_11" id="143" />
+    <trigger type="FTimedTriggerAction" time="1.205" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" id="145" />
+    <trigger type="FTimedTriggerEffect" time="1.376" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" id="146" />
+    <trigger type="FTimedTriggerEffect" time="1.395" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" id="147" />
+    <trigger type="FTimedTriggerEffect" time="1.414" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" id="148" />
+    <trigger type="FTimedTriggerEffect" time="1.405" duration="0" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_14" id="149" />
+    <trigger type="FTimedTriggerAction" time="1.395" duration="0" repeat="0" ec="1180" track="5" tier="0" action="1" id="151" />
+    <trigger type="FTimedTriggerEffect" time="0.825" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" id="152" />
+    <trigger type="FTimedTriggerEffect" time="0.844" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" id="153" />
+    <trigger type="FTimedTriggerEffect" time="0.863" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" id="154" />
+    <trigger type="FTimedTriggerEffect" time="0.854" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_02" id="155" />
+    <trigger type="FTimedTriggerSound" time="0.769" duration="0" repeat="0" ec="1160" track="1" tier="-1" event="AS3D_SPUE_RIB_VOLLEY" bone="" id="156" />
+    <trigger type="FTimedTriggerAction" time="0.844" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" id="157" />
+    <trigger type="FTimedTriggerEffect" time="1.015" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" id="158" />
+    <trigger type="FTimedTriggerEffect" time="1.034" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" id="159" />
+    <trigger type="FTimedTriggerEffect" time="1.053" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" id="160" />
+    <trigger type="FTimedTriggerEffect" time="1.044" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_05" id="161" />
+    <trigger type="FTimedTriggerAction" time="1.034" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" id="163" />
+    <trigger type="FTimedTriggerEffect" time="1.205" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" id="164" />
+    <trigger type="FTimedTriggerEffect" time="1.224" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" id="165" />
+    <trigger type="FTimedTriggerEffect" time="1.243" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" id="166" />
+    <trigger type="FTimedTriggerEffect" time="1.234" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_08" id="167" />
+    <trigger type="FTimedTriggerAction" time="1.224" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" id="169" />
+    <trigger type="FTimedTriggerEffect" time="1.395" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" id="170" />
+    <trigger type="FTimedTriggerEffect" time="1.414" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" id="171" />
+    <trigger type="FTimedTriggerEffect" time="1.433" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" id="172" />
+    <trigger type="FTimedTriggerEffect" time="1.424" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_11" id="173" />
+    <trigger type="FTimedTriggerAction" time="1.414" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" id="175" />
+    <trigger type="FTimedTriggerEffect" time="1.585" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" id="176" />
+    <trigger type="FTimedTriggerEffect" time="1.604" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" id="177" />
+    <trigger type="FTimedTriggerEffect" time="1.623" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" id="178" />
+    <trigger type="FTimedTriggerEffect" time="1.614" duration="0" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_14" id="179" />
+    <trigger type="FTimedTriggerAction" time="1.604" duration="0" repeat="0" ec="1160" track="4" tier="0" action="1" id="181" />
+    <trigger type="FTimedTriggerEffect" time="0.831" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_01" id="182" />
+    <trigger type="FTimedTriggerEffect" time="0.850" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_02" id="183" />
+    <trigger type="FTimedTriggerEffect" time="0.869" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_03" id="184" />
+    <trigger type="FTimedTriggerEffect" time="0.860" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_02" id="185" />
+    <trigger type="FTimedTriggerSound" time="0.775" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_SPUE_RIB_VOLLEY" bone="" id="186" />
+    <trigger type="FTimedTriggerAction" time="0.850" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" id="187" />
+    <trigger type="FTimedTriggerEffect" time="1.021" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_04" id="188" />
+    <trigger type="FTimedTriggerEffect" time="1.040" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_05" id="189" />
+    <trigger type="FTimedTriggerEffect" time="1.059" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_06" id="190" />
+    <trigger type="FTimedTriggerEffect" time="1.050" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_05" id="191" />
+    <trigger type="FTimedTriggerAction" time="1.040" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" id="193" />
+    <trigger type="FTimedTriggerEffect" time="1.211" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_07" id="194" />
+    <trigger type="FTimedTriggerEffect" time="1.230" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_08" id="195" />
+    <trigger type="FTimedTriggerEffect" time="1.249" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_09" id="196" />
+    <trigger type="FTimedTriggerEffect" time="1.240" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_08" id="197" />
+    <trigger type="FTimedTriggerAction" time="1.230" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" id="199" />
+    <trigger type="FTimedTriggerEffect" time="1.401" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_10" id="200" />
+    <trigger type="FTimedTriggerEffect" time="1.420" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_11" id="201" />
+    <trigger type="FTimedTriggerEffect" time="1.439" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_12" id="202" />
+    <trigger type="FTimedTriggerEffect" time="1.430" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_11" id="203" />
+    <trigger type="FTimedTriggerAction" time="1.420" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" id="205" />
+    <trigger type="FTimedTriggerEffect" time="1.591" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_13" id="206" />
+    <trigger type="FTimedTriggerEffect" time="1.610" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_14" id="207" />
+    <trigger type="FTimedTriggerEffect" time="1.629" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_GATLING_GUN_MUZBLAST_01" bone="FX_Rib_15" id="208" />
+    <trigger type="FTimedTriggerEffect" time="1.620" duration="0" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="FX_Rib_14" id="209" />
+    <trigger type="FTimedTriggerAction" time="1.610" duration="0" repeat="0" ec="2100" track="4" tier="0" action="1" id="211" />
   </triggers>
 </trigger_system>
