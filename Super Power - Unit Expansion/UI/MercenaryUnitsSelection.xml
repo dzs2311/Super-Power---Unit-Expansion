@@ -1,250 +1,197 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<!--
-  MercenaryUnitsSelection.xml  ·  商业政策佣兵选择（v7）
-  ===============================================================
-  本版：
-    · 面板 645x480（两列整体下移 10px，避开顶边 y≈41 的金线；底部黑条仍 42px）
-    · 两列各 300x392 @ (20,46) / (325,46)，四周留 20px
-    · 每列：组名 → 大圆环 80(居中, C 锚点 Offset 0) → 当前选中名(18号) → 滚动列表
-    · 列表用 ScrollPanel + Stack，行高 50、字号 18、右侧滚动条（5 行刚好放满，超出才滚）
-    · 确定在面板外下方
-  图标尺寸（IconHookup 必须用图集注册值）：大圆环 80、行图标 45
--->
+<?xml version="1.0" encoding="utf-8"?>
 <Context ColorSet="Beige_Black_Alpha" Font="TwCenMT16" FontStyle="Shadow">
-	<Box Style="BGBlock_ClearTopBar"/>
-
-	<Grid ID="MainGrid" Size="645,480" Anchor="C,C" Style="Grid9DetailFive140" ConsumeMouse="1">
-
-		<!-- ================= 左列 ================= -->
-		<Box Size="300,392" Anchor="L,T" Offset="20,46" Color="0,0,0,0">
-			<Image ID="BgL1" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercVarangian.dds" Hidden="1"/>
-			<Image ID="BgL2" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercGenoese.dds"   Hidden="1"/>
-			<Image ID="BgL3" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercSwiss.dds"      Hidden="1"/>
-			<Image ID="BgL4" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercCavalry.dds"    Hidden="1"/>
-			<Image ID="BgL5" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercWarWagon.dds"   Hidden="1"/>
-
-			<Label ID="GroupLabelL" Anchor="C,T" Offset="0,4" Font="TwCenMT18" FontStyle="Shadow"
-			       Color0="Beige.255" Color1="Black.255" String="TXT_KEY_SPUE_MERCENARY_ROW_MEDIEVAL"/>
-
-			<Image Anchor="C,T" Offset="0,18" Size="80,80" Texture="NotificationFrameBase.dds">
-				<Image ID="BigIconL" Anchor="C,C" Offset="0,0" Size="80,80"/>
-			</Image>
-
-			<!-- 名单区半透明底带：承托文字，避免亮美术处发花 -->
-			<Box Anchor="C,T" Offset="0,128" Size="300,264" Color="6,10,14,105"/>
-
-			<Box Anchor="C,T" Offset="0,100" Size="300,26" Color="6,10,14,170"/>
-			<Label ID="NameL" Anchor="C,T" Offset="0,102" WrapWidth="284" Font="TwCenMT18" FontStyle="Shadow"
-			       Color0="Beige.255" Color1="Black.255" String=""/>
-
-			<!-- 滚动列表 -->
-			<ScrollPanel ID="ListL" Anchor="C,T" Offset="4,130" Size="288,256" Vertical="1">
-				<ScrollBar  Anchor="R,C" AnchorSide="I,I" Offset="-2,0"  Style="VertSlider"   Length="240"/>
-				<UpButton   Anchor="R,T" AnchorSide="I,I" Offset="-2,-2" Style="ScrollBarUp"/>
-				<DownButton Anchor="R,B" AnchorSide="I,I" Offset="-2,-2" Style="ScrollBarDown"/>
-				<Stack ID="StackL" Anchor="L,T" Offset="0,0" StackGrowth="Bottom" Padding="0" Size="280,250">
-					<Button ID="RowL1" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowL1Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowL1Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowL1Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowL1Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowL1Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowL1Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowL1Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowL2" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowL2Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowL2Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowL2Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowL2Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowL2Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowL2Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowL2Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowL3" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowL3Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowL3Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowL3Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowL3Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowL3Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowL3Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowL3Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowL4" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowL4Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowL4Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowL4Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowL4Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowL4Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowL4Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowL4Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowL5" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowL5Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowL5Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowL5Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowL5Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowL5Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowL5Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowL5Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-				</Stack>
-			</ScrollPanel>
-		</Box>
-
-		<!-- 接缝 -->
-		<Image Anchor="L,T" Offset="320,46" Size="5,392" Texture="VerticalTrim.dds"/>
-
-		<!-- ================= 右列 ================= -->
-		<Box Size="300,392" Anchor="L,T" Offset="325,46" Color="0,0,0,0">
-			<Image ID="BgR1" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercHessian.dds"   Hidden="1"/>
-			<Image ID="BgR2" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercJunk.dds"      Hidden="1"/>
-			<Image ID="BgR3" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercPrivateer.dds" Hidden="1"/>
-			<Image ID="BgR4" Anchor="C,T" Offset="0,0" Size="300,392" Texture="UI_MercWako.dds"      Hidden="1"/>
-
-			<Label ID="GroupLabelR" Anchor="C,T" Offset="0,4" Font="TwCenMT18" FontStyle="Shadow"
-			       Color0="Beige.255" Color1="Black.255" String="TXT_KEY_SPUE_MERCENARY_ROW_ENLIGHTENMENT"/>
-
-			<Image Anchor="C,T" Offset="0,18" Size="80,80" Texture="NotificationFrameBase.dds">
-				<Image ID="BigIconR" Anchor="C,C" Offset="0,0" Size="80,80"/>
-			</Image>
-
-			<!-- 名单区半透明底带：承托文字，避免亮美术处发花 -->
-			<Box Anchor="C,T" Offset="0,128" Size="300,264" Color="6,10,14,105"/>
-
-			<Box Anchor="C,T" Offset="0,100" Size="300,26" Color="6,10,14,170"/>
-			<Label ID="NameR" Anchor="C,T" Offset="0,102" WrapWidth="284" Font="TwCenMT18" FontStyle="Shadow"
-			       Color0="Beige.255" Color1="Black.255" String=""/>
-
-			<ScrollPanel ID="ListR" Anchor="C,T" Offset="4,130" Size="288,256" Vertical="1">
-				<ScrollBar  Anchor="R,C" AnchorSide="I,I" Offset="-2,0"  Style="VertSlider"   Length="240"/>
-				<UpButton   Anchor="R,T" AnchorSide="I,I" Offset="-2,-2" Style="ScrollBarUp"/>
-				<DownButton Anchor="R,B" AnchorSide="I,I" Offset="-2,-2" Style="ScrollBarDown"/>
-				<Stack ID="StackR" Anchor="L,T" Offset="0,0" StackGrowth="Bottom" Padding="0" Size="280,250">
-					<Button ID="RowR1" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowR1Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowR1Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowR1Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowR1Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowR1Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowR1Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowR1Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowR2" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowR2Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowR2Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowR2Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowR2Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowR2Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowR2Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowR2Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowR3" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowR3Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowR3Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowR3Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowR3Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowR3Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowR3Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowR3Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowR4" Anchor="L,T" Size="280,50">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowR4Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowR4Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowR4Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowR4Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowR4Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowR4Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowR4Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-					<Button ID="RowR5" Anchor="L,T" Size="280,50" Hidden="1">
-						<!-- 选中底：左深右浅 -->
-						<Box ID="RowR5Hi"  Anchor="L,C" Offset="0,0" Size="150,50" Color="214,178,90,120" Hidden="1"/>
-						<Box ID="RowR5Hi2" Anchor="L,C" Offset="150,0" Size="130,50" Color="214,178,90,45" Hidden="1"/>
-						<Box ID="RowR5Bar" Anchor="L,C" Offset="0,0" Size="3,50" Color="255,215,120,255" Hidden="1"/>
-						<Image ID="RowR5Icon"  Anchor="L,C" Offset="5,2" Size="45,45"/>
-						<!-- 两行：上=名字，下=永备化目标（无精英版时隐藏） -->
-						<Label ID="RowR5Name" Anchor="L,T" Offset="60,1" WrapWidth="210" Font="TwCenMT18" FontStyle="Shadow"
-						       Color0="Beige.255" Color1="Black.128"/>
-						<Label ID="RowR5Up"   Anchor="L,B" Offset="60,8" WrapWidth="210" Font="TwCenMT14" FontStyle="Shadow"
-						       Color0="Gold.255" Color1="Black.255" Hidden="1"/>
-						<!-- 行间分隔条：放在 Button 内部，不参与 Stack 排版 -->
-						<Image ID="RowR5Sep" Anchor="L,B" Offset="0,0" Size="280,4" Texture="HorizontalTrim.dds" Hidden="1"/>
-					</Button>
-				</Stack>
-			</ScrollPanel>
-		</Box>
-
-		<!-- ===== 标题 ===== -->
-		<Label Anchor="C,T" Offset="0,15" Font="TwCenMT24" FontStyle="Shadow"
-		       ColorSet="Beige_Black_Alpha" String="TXT_KEY_SPUE_MERCENARY_SELECT_TITLE"/>
-
-		<!-- ===== 领袖头像组 ===== -->
-		<Button ID="IconButtonTop" Anchor="C,T" Offset="0,0" Size="256,128" ToolTip="TXT_KEY_SPUE_MERCENARY_BUTTON_ICON_LEADER_TOP">
-			<Image Anchor="C,T" AnchorSide="I,O" Offset="0,-91" Size="256,128" Texture="DecTop256x64.dds">
-				<Image Anchor="C,T" Offset="0,-60" Size="128,128" Texture="Assets/UI/Art/Icons/LeaderPortraits1024Frame.dds">
-					<Image ID="MercenaryUnitLeaderPortrait" Anchor="C,C" Offset="0,0" Size="128,128" Texture="Assets/UI/Art/Icons/LeaderPortraits1024.dds"/>
-				</Image>
-			</Image>
-		</Button>
-
-		<!-- ===== 侧饰 ===== -->
-		<Image Anchor="L,C" AnchorSide="O,I" Offset="-17,0" Size="32,64" Texture="Dec32x64Left.dds" />
-		<Image Anchor="R,C" AnchorSide="O,I" Offset="-17,0" Size="32,64" Texture="Dec32x64Right.dds" />
-
-		<!-- ===== 确定（面板外，与底边留 8px） ===== -->
-		<GridButton ID="OKButton" Anchor="C,B" Offset="0,-44" Size="170,36" Style="BaseButton"
-		            ToolTip="TXT_KEY_SPUE_MERCENARY_SELECT_OK_TOOLTIP">
-			<Label Anchor="C,C" Offset="0,-2" String="TXT_KEY_SPUE_MERCENARY_SELECT_OK"
-			       Font="TwCenMT20" FontStyle="Shadow" ColorSet="Beige_Black_Alpha"/>
-		</GridButton>
-
-		<Label Anchor="C,B" Offset="0,26" Font="TwCenMT14" FontStyle="Shadow"
-		       Color0="Beige.255" Color1="Black.128" String="TXT_KEY_SPUE_MERCENARY_HINT_CARDS"/>
-	</Grid>
+  <Box Style="BGBlock_ClearTopBar"/>
+  <Grid ID="MainGrid" Size="680,595" Offset="0,12" Anchor="C,C" Style="Grid9DetailFive140" ConsumeMouse="1">
+    <Image Anchor="L,C" AnchorSide="O,I" Offset="-17,0" Size="32,64" Texture="Dec32x64Left.dds"/>
+    <Image Anchor="R,C" AnchorSide="O,I" Offset="-17,0" Size="32,64" Texture="Dec32x64Right.dds"/>
+    <Image Anchor="C,T" Offset="0,-43" Size="256,64" Texture="DecTop256x64.dds"/>
+    <Button ID="Rules" Anchor="C,T" Offset="0,-68" Size="72,72">
+      <Image Anchor="C,C" Size="72,72" Texture="Assets/UI/Art/Icons/LeaderPortraits1024Frame.dds"/>
+      <Image ID="LeaderPortrait" Anchor="C,C" Size="64,64"/>
+    </Button>
+    <Label Anchor="C,T" Offset="0,13" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" String="TXT_KEY_SPUE_PACT_TITLE"/>
+    <Image Anchor="C,T" Offset="0,47" Size="8,434" Texture="VerticalTrim.dds"/>
+    <!-- L : full-size portrait and contract details -->
+    <Box Anchor="L,T" Offset="30,44" Size="300,45" Color="7,15,23,0">
+      <Image Anchor="L,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
+      <Image Anchor="R,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
+      <Image ID="EraIconL" Anchor="L,C" Offset="44,0" Size="45,45"/>
+      <Label ID="EraL" Anchor="L,C" Offset="99,0" Font="TwCenMT22" Color0="Gold.255" Color1="Black.255" WrapWidth="198"/>
+    </Box>
+    <Box Anchor="L,T" Offset="30,89" Size="300,392" Color="7,15,23,255">
+      <AlphaAnim ID="FadeL" Anchor="C,C" Size="300,392" AlphaStart=".60" AlphaEnd="1" Speed="5" Cycle="Once" Stopped="1" Pause="0">
+        <Image ID="BgL1" Size="300,392" Anchor="C,C" Texture="UI_MercVarangian.dds" Hidden="1"/>
+        <Image ID="BgL2" Size="300,392" Anchor="C,C" Texture="UI_MercGenoese.dds" Hidden="1"/>
+        <Image ID="BgL3" Size="300,392" Anchor="C,C" Texture="UI_MercSwiss.dds" Hidden="1"/>
+        <Image ID="BgL4" Size="300,392" Anchor="C,C" Texture="UI_MercCavalry.dds" Hidden="1"/>
+        <Image ID="BgL5" Size="300,392" Anchor="C,C" Texture="UI_MercWarWagon.dds" Hidden="1"/>
+      </AlphaAnim>
+      <Image Size="300,392" Anchor="C,C" Texture="SPUE_Vellum.dds"/>
+      <Label ID="NameL" Anchor="C,T" Offset="0,235" Font="TwCenMT24" Color0="Gold.255" Color1="Black.255" WrapWidth="284"/>
+      <Label ID="StatsL" Anchor="C,T" Offset="0,268" Font="TwCenMT18" Color0="Beige.255" Color1="Black.255" WrapWidth="284"/>
+      <Image ID="TraitL" Anchor="L,T" Offset="28,294" Size="32,32" Hidden="1"/>
+      <Label ID="RoleL" Anchor="L,T" Offset="64,300" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="248"/>
+      <Image Anchor="C,T" Offset="0,332" Size="270,4" Texture="HorizontalTrim.dds"/>
+      <Image ID="ActionL" Anchor="L,T" Offset="8,345" Size="32,32" Hidden="1"/>
+      <Label ID="TargetL" Anchor="C,T" Offset="0,351" Font="TwCenMT16" Color0="Gold.255" Color1="Black.255" WrapWidth="216"/>
+      <Image ID="EliteL" Anchor="R,T" Offset="8,345" Size="32,32" Hidden="1"/>
+    </Box>
+    <Box Anchor="L,T" Offset="30,549" Size="300,32" Color="0,0,0,0">
+      <Image ID="SignedIconL" Anchor="L,C" Size="32,32" Hidden="1"/>
+      <Label ID="SignedNameL" Anchor="L,C" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="250"/>
+    </Box>
+    <Button ID="PickL1" Anchor="L,T" Offset="20,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconL1" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseL1" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickL1" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivL1" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <Button ID="PickL2" Anchor="L,T" Offset="84,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconL2" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseL2" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickL2" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivL2" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <Button ID="PickL3" Anchor="L,T" Offset="148,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconL3" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseL3" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickL3" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivL3" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <Button ID="PickL4" Anchor="L,T" Offset="212,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconL4" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseL4" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickL4" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivL4" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <Button ID="PickL5" Anchor="L,T" Offset="276,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconL5" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseL5" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickL5" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivL5" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <!-- R : full-size portrait and contract details -->
+    <Box Anchor="L,T" Offset="350,44" Size="300,45" Color="7,15,23,0">
+      <Image Anchor="L,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
+      <Image Anchor="R,C" Size="38,4" Offset="8,0" Texture="HorizontalTrim.dds"/>
+      <Image ID="EraIconR" Anchor="L,C" Offset="44,0" Size="45,45"/>
+      <Label ID="EraR" Anchor="L,C" Offset="99,0" Font="TwCenMT22" Color0="Gold.255" Color1="Black.255" WrapWidth="198"/>
+    </Box>
+    <Box Anchor="L,T" Offset="350,89" Size="300,392" Color="7,15,23,255">
+      <AlphaAnim ID="FadeR" Anchor="C,C" Size="300,392" AlphaStart=".60" AlphaEnd="1" Speed="5" Cycle="Once" Stopped="1" Pause="0">
+        <Image ID="BgR1" Size="300,392" Anchor="C,C" Texture="UI_MercHessian.dds" Hidden="1"/>
+        <Image ID="BgR2" Size="300,392" Anchor="C,C" Texture="UI_MercJunk.dds" Hidden="1"/>
+        <Image ID="BgR3" Size="300,392" Anchor="C,C" Texture="UI_MercPrivateer.dds" Hidden="1"/>
+        <Image ID="BgR4" Size="300,392" Anchor="C,C" Texture="UI_MercWako.dds" Hidden="1"/>
+      </AlphaAnim>
+      <Image Size="300,392" Anchor="C,C" Texture="SPUE_Vellum.dds"/>
+      <Label ID="NameR" Anchor="C,T" Offset="0,235" Font="TwCenMT24" Color0="Gold.255" Color1="Black.255" WrapWidth="284"/>
+      <Label ID="StatsR" Anchor="C,T" Offset="0,268" Font="TwCenMT18" Color0="Beige.255" Color1="Black.255" WrapWidth="284"/>
+      <Image ID="TraitR" Anchor="L,T" Offset="28,294" Size="32,32" Hidden="1"/>
+      <Label ID="RoleR" Anchor="L,T" Offset="64,300" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="248"/>
+      <Image Anchor="C,T" Offset="0,332" Size="270,4" Texture="HorizontalTrim.dds"/>
+      <Image ID="ActionR" Anchor="L,T" Offset="8,345" Size="32,32" Hidden="1"/>
+      <Label ID="TargetR" Anchor="C,T" Offset="0,351" Font="TwCenMT16" Color0="Gold.255" Color1="Black.255" WrapWidth="216"/>
+      <Image ID="EliteR" Anchor="R,T" Offset="8,345" Size="32,32" Hidden="1"/>
+    </Box>
+    <Box Anchor="L,T" Offset="350,549" Size="300,32" Color="0,0,0,0">
+      <Image ID="SignedIconR" Anchor="L,C" Size="32,32" Hidden="1"/>
+      <Label ID="SignedNameR" Anchor="L,C" Font="TwCenMT16" Color0="Beige.255" Color1="Black.255" WrapWidth="250"/>
+    </Box>
+    <Button ID="PickR1" Anchor="L,T" Offset="372,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconR1" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseR1" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickR1" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivR1" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <Button ID="PickR2" Anchor="L,T" Offset="436,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconR2" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseR2" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickR2" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivR2" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <Button ID="PickR3" Anchor="L,T" Offset="500,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconR3" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseR3" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickR3" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivR3" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <Button ID="PickR4" Anchor="L,T" Offset="564,486" Size="64,64" Texture="64x64FrameButtons.dds">
+      <ShowOnMouseOver>
+        <Image Anchor="L,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="0,0" Texture="ButtonSides.dds"/>
+        <Image Anchor="R,C" AnchorSide="O.O" Offset="-9,0" Size="8,16" TextureOffset="8,0" Texture="ButtonSides.dds"/>
+      </ShowOnMouseOver>
+      <Image ID="IconR4" Anchor="C,C" Size="64,64"/>
+      <Box ID="PulseR4" Anchor="C,C" Size="64,64" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="-9,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+      <Image ID="TickR4" Anchor="R,B" Size="32,32" Texture="IconFrame32Check.dds" TextureOffset="0,0" Hidden="1"/>
+      <Image ID="CivR4" Anchor="R,B" Size="32,32" Hidden="1"/>
+    </Button>
+    <GridButton ID="OKButton" Anchor="C,T" Offset="0,603" Size="184,36" Style="BaseButton"
+                Font="TwCenMT18" FontStyle="Shadow" Color0="Beige.255" Color1="Black.128"
+                String="TXT_KEY_SPUE_PACT_SIGN">
+      <Box ID="ReadyGlow" Anchor="C,C" Size="184,36" Color="0,0,0,0" Hidden="1">
+        <AlphaAnim Anchor="L,C" AnchorSide="O.O" Offset="0,0" TextureOffset="0,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+        <AlphaAnim Anchor="R,C" AnchorSide="O.O" Offset="0,0" TextureOffset="16,0" Size="16,32" Texture="ButtonSidesGlow.dds" Cycle="Bounce" Speed="1" AlphaStart=".95" AlphaEnd=".32" Pause="0"/>
+      </Box>
+    </GridButton>
+  </Grid>
 </Context>

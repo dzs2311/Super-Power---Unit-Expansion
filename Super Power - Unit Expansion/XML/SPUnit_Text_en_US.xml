@@ -1911,5 +1911,30 @@
 			<Text> (chosen)</Text>
 		</Row>
 
+		<Row Tag="TXT_KEY_SPUE_PACT_TITLE"><Text>[ICON_GOLD] Mercenary Contracts</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_RULES"><Text>Rules</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_SIGN"><Text>Sign contracts</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_MED"><Text>Medieval</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_ENL"><Text>Enlightenment</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_HINT"><Text>Hover to preview. Pick one per era. Civilization bonuses are extra.</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_READY"><Text>These choices are permanent.</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_AUTO"><Text>Civilization bonus · Extra</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_DONE"><Text>Signed</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_PICK"><Text>Selected</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_WAIT"><Text>Choose a company</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_PREVIEW"><Text>Preview</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_EMPTY"><Text>No available companies</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_ELITE"><Text>Elite</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_NAVAL"><Text>Naval company · Gold only</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_RANGE"><Text>Range</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_VARANGIAN"><Text>Heavy infantry · Coastal combat</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_GENOAXBOW"><Text>Defensive fire · Anti-cavalry</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_SWISSGUARD"><Text>Charge · Knockback and trample</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_ELMETI"><Text>Mobile assault · City attacks</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_TABOR"><Text>Anti-cavalry · Siege</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_HESSIAN"><Text>End resistance · Resettlement</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_SSPRIVATEER"><Text>Iron Troop · Ranged raids</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_PRIVATEER"><Text>Cross borders · Raid cities</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_FUNE"><Text>Fisheries · Pillage for movement</Text></Row>
 	</Language_en_US>
 </GameData>

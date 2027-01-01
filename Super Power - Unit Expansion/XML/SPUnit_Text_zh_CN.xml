@@ -1911,5 +1911,30 @@
 			<Text>（已完成）</Text>
 		</Row>
 
+		<Row Tag="TXT_KEY_SPUE_PACT_TITLE"><Text>[ICON_GOLD] 佣兵契约</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_RULES"><Text>契约说明</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_SIGN"><Text>签订契约</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_MED"><Text>中古时代</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_ENL"><Text>启蒙时代</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_HINT"><Text>悬停预览，点击头像选定。每个时代各选一支，文明赠送另计。</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_READY"><Text>签订后无法更改</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_AUTO"><Text>文明赠送 · 不占名额</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_DONE"><Text>已签约</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_PICK"><Text>已选定</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_WAIT"><Text>待选定</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_PREVIEW"><Text>预览</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_EMPTY"><Text>暂无可选佣兵</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_ELITE"><Text>永备化</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_NAVAL"><Text>海上佣兵 · 金币购买</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_RANGE"><Text>射程</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_VARANGIAN"><Text>重装步兵 · 海滨作战</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_GENOAXBOW"><Text>防御射击 · 克制骑兵</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_SWISSGUARD"><Text>冲锋击退 · 践踏</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_ELMETI"><Text>机动突袭 · 强攻城市</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_TABOR"><Text>克制骑兵 · 攻城破垒</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_HESSIAN"><Text>镇压抵抗 · 移民安置</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_SSPRIVATEER"><Text>携铁人军 · 远程劫掠</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_PRIVATEER"><Text>自由越境 · 袭击港城</Text></Row>
+		<Row Tag="TXT_KEY_SPUE_PACT_FUNE"><Text>海上养殖 · 劫掠恢复移动</Text></Row>
 	</Language_zh_CN>
 </GameData>
