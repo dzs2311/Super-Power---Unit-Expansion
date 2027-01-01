@@ -51,7 +51,7 @@
 	<AnimGraph file="EDITED_AIM_MS_FIDGETS_GRAPH.dge"/>
 	<AnimGraph file="EDITED_AIM_MS_MODERN_SHIP_ATTACKS.dge"/>
 	<StateMachine file="EDITED_MODERN_SHIP_AIM_STATE_01.fsmxml"/>
-	<TimedTrigger file="Edited_FX_Triggers_Battleship.ftsxml"/>
+	<TimedTrigger file="fx_triggers_torpedoboat.ftsxml"/>
 	<BoneUsage>
 		<Bone name="World_Center"/>
 		<Bone name="Box05"/>
@@ -68,6 +68,8 @@
 		<Bone name="Box04"/>
 		<Bone name="Box01"/>
 		<Bone name="Box07"/>
+		<Bone name="FX_Tube_01"/>
+		<Bone name="FX_Tube_02"/>
 	</BoneUsage>
 </Asset>
 

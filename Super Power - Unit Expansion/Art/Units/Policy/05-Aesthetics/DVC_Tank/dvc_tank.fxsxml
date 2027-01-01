@@ -34,7 +34,7 @@
 	<Texture file="Unit_Environment_Dull.dds"/>
 	<Texture file="Unit_Environment_Sharp.dds"/>
 	<Texture file="Unit_Irradiance.dds"/>
-	<TimedTrigger file="FX_Triggers_Cannon.ftsxml"/>
+	<TimedTrigger file="fx_triggers_spue_dvc_ring.ftsxml"/>
 	<StateMachine file="1_OMNI_STATE_01.fsmxml"/>
 	<AnimGraph file="SHUFFLE_STOP_GRAPH.dge"/>
 	<AnimGraph file="START_RUN_CHARGE_SHUFFLE.dge"/>
@@ -64,6 +64,18 @@
 		<Bone name="Driver_Cannon"/>
 		<Bone name="Bone_CannonBarrel"/>
 		<!--<Bone name="Qtip_Bone"/>-->
+		<Bone name="FX_Muzzle_01"/>
+		<Bone name="FX_Muzzle_02"/>
+		<Bone name="FX_Muzzle_03"/>
+		<Bone name="FX_Muzzle_04"/>
+		<Bone name="FX_Muzzle_05"/>
+		<Bone name="FX_Muzzle_06"/>
+		<Bone name="FX_Muzzle_07"/>
+		<Bone name="FX_Muzzle_08"/>
+		<Bone name="FX_Muzzle_09"/>
+		<Bone name="FX_Muzzle_10"/>
+		<Bone name="FX_Muzzle_11"/>
+		<Bone name="FX_Muzzle_12"/>
 	</BoneUsage>
 </Asset>
 
