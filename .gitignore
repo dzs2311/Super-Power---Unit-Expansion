@@ -6,13 +6,5 @@ build-*.log
 *.nb2
 *.na2
 
-# 美术优化目录中的本地工具二进制（不纳入版本库）
-ArtSource/**/*.exe
-ArtSource/**/*.dll
-ArtSource/**/*.exe.config
-
-# HeliCarrier 美术风格迭代工作目录（候选与中间产物，不纳入版本库）
-ArtSource/HeliCarrier_ArtStyle_*/
-
-# Nexus Buddy 工具运行缓存
-ArtSource/**/_tools/_tmp/
+# 美术源文件与优化工作目录（仅本地保存，不纳入版本库）
+ArtSource/
