@@ -25,7 +25,9 @@
   <Animation file="SPUE_Tabor3_1100.gr2" ec="1100" />
   <Animation file="SPUE_Tabor3_2100.gr2" ec="2100" />
   <Animation file="SPUE_Tabor3_1180.gr2" ec="1180" />
+  <Animation file="SPUE_Tabor3_2180.gr2" ec="2180" />
   <Animation file="SPUE_Tabor3_1160.gr2" ec="1160" />
+  <Animation file="SPUE_Tabor3_2160.gr2" ec="2160" />
   <Animation file="SPUE_Tabor3_1800.gr2" ec="1800" />
   <Animation file="SPUE_Tabor3_1280.gr2" ec="1280" />
   <Animation file="SPUE_Tabor3_1285.gr2" ec="1285" />
@@ -56,6 +58,7 @@
   <AnimGraph file="SHUFFLE_STOP_GRAPH.dge" />
   <AnimGraph file="FORTIFY_FIDGET_GRAPH.dge" />
   <AnimGraph file="MELEE_ATTACKS.dge" />
+  <AnimGraph file="SHIP_ATTACKS.dge" />
   <AnimGraph file="MOUNTED_RUNNING_LOOP.dge" />
   <AnimGraph file="ENTER_FORTIFY.dge" />
   <AnimGraph file="LEAVE_BOMBARD_DEFEND_TRANS_IDLE_A_GRAPH.dge" />

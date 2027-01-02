@@ -6,6 +6,12 @@
       <track id="3" name="Transfer" />
       <track id="4" name="Action" />
     </event_track>
+    <event_track ec="2160">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
     <event_track ec="1480">
       <track id="1" name="Sound" />
       <track id="2" name="Effect" />
@@ -67,6 +73,12 @@
       <track id="4" name="Action" />
     </event_track>
     <event_track ec="1180">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2180">
       <track id="1" name="Sound" />
       <track id="2" name="Effect" />
       <track id="3" name="Transfer" />
@@ -281,7 +293,7 @@
     <trigger type="FTimedTriggerSound" id="142" time="0.544347346" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
     <trigger type="FTimedTriggerSound" id="143" time="0.785852" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
     <trigger type="FTimedTriggerEffect" id="144" time="0.820000" duration="0.090000" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
-    <trigger type="FTimedTriggerTransfer" id="145" time="0.866000" duration="0.000000" repeat="0" ec="1100" track="3" tier="0" refid="144" speed="71.1529" tangent.x="0.0996525" tangent.y="-0.9948024" tangent.z="-0.0209159125" />
+    <trigger type="FTimedTriggerTransfer" id="145" time="0.866000" duration="0.000000" repeat="0" ec="1100" track="3" tier="0" refid="144" speed="71.1529" tangent.x="-0.99480240" tangent.y="-0.09965250" tangent.z="-0.0209159125" />
     <trigger type="FTimedTriggerEffect" id="146" time="1.353330" duration="0.066670" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
     <trigger type="FTimedTriggerEffect" id="147" time="1.420000" duration="0.000000" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
     <trigger type="FTimedTriggerSound" id="148" time="0.820000" duration="0.000000" repeat="0" ec="1100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
@@ -292,7 +304,7 @@
     <trigger type="FTimedTriggerSound" id="153" time="1.420000" duration="0.000000" repeat="0" ec="1100" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
     <trigger type="FTimedTriggerSound" id="154" time="1.492895" duration="0.000000" repeat="0" ec="1100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
     <trigger type="FTimedTriggerEffect" id="155" time="1.420000" duration="0.090000" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
-    <trigger type="FTimedTriggerTransfer" id="156" time="1.466000" duration="0.000000" repeat="0" ec="2100" track="3" tier="0" refid="155" speed="25.4476" tangent.x="0.09965251" tangent.y="-0.9948024" tangent.z="-0.0209164582" />
+    <trigger type="FTimedTriggerTransfer" id="156" time="1.466000" duration="0.000000" repeat="0" ec="2100" track="3" tier="0" refid="155" speed="25.4476" tangent.x="0.99480240" tangent.y="0.09965251" tangent.z="-0.0209164582" />
     <trigger type="FTimedTriggerEffect" id="157" time="0.753330" duration="0.066670" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
     <trigger type="FTimedTriggerEffect" id="158" time="0.820000" duration="0.000000" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
     <trigger type="FTimedTriggerSound" id="159" time="1.420000" duration="0.000000" repeat="0" ec="2100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
@@ -303,7 +315,7 @@
     <trigger type="FTimedTriggerSound" id="164" time="0.820000" duration="0.000000" repeat="0" ec="2100" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
     <trigger type="FTimedTriggerSound" id="165" time="2.028060" duration="0.000000" repeat="0" ec="2100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
     <trigger type="FTimedTriggerEffect" id="166" time="0.820000" duration="0.090000" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT_FIRE" bone="fx_PROJECTILE" />
-    <trigger type="FTimedTriggerTransfer" id="167" time="0.866000" duration="0.000000" repeat="0" ec="1160" track="3" tier="0" refid="166" speed="11.7884" tangent.x="0.08520431" tangent.y="-0.6809251" tangent.z="0.727379739" />
+    <trigger type="FTimedTriggerTransfer" id="167" time="0.866000" duration="0.000000" repeat="0" ec="1160" track="3" tier="0" refid="166" speed="11.7884" tangent.x="-0.68092510" tangent.y="-0.08520431" tangent.z="0.727379739" />
     <trigger type="FTimedTriggerEffect" id="168" time="1.353330" duration="0.066670" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
     <trigger type="FTimedTriggerEffect" id="169" time="1.420000" duration="0.000000" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
     <trigger type="FTimedTriggerSound" id="170" time="0.820000" duration="0.000000" repeat="0" ec="1160" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
@@ -314,7 +326,7 @@
     <trigger type="FTimedTriggerSound" id="175" time="1.420000" duration="0.000000" repeat="0" ec="1160" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
     <trigger type="FTimedTriggerSound" id="176" time="1.530865" duration="0.000000" repeat="0" ec="1160" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
     <trigger type="FTimedTriggerEffect" id="177" time="0.820000" duration="0.090000" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
-    <trigger type="FTimedTriggerTransfer" id="178" time="0.866000" duration="0.000000" repeat="0" ec="1180" track="3" tier="0" refid="177" speed="74.4567" tangent.x="0.085204415" tangent.y="-0.6809252" tangent.z="0.72737956" />
+    <trigger type="FTimedTriggerTransfer" id="178" time="0.866000" duration="0.000000" repeat="0" ec="1180" track="3" tier="0" refid="177" speed="74.4567" tangent.x="-0.68092520" tangent.y="-0.08520442" tangent.z="0.72737956" />
     <trigger type="FTimedTriggerEffect" id="179" time="1.353330" duration="0.066670" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
     <trigger type="FTimedTriggerEffect" id="180" time="1.420000" duration="0.000000" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
     <trigger type="FTimedTriggerSound" id="181" time="0.820000" duration="0.000000" repeat="0" ec="1180" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
@@ -325,7 +337,7 @@
     <trigger type="FTimedTriggerSound" id="186" time="1.420000" duration="0.000000" repeat="0" ec="1180" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
     <trigger type="FTimedTriggerSound" id="187" time="1.530865" duration="0.000000" repeat="0" ec="1180" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
     <trigger type="FTimedTriggerEffect" id="188" time="1.520000" duration="0.090000" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
-    <trigger type="FTimedTriggerTransfer" id="189" time="1.566000" duration="0.000000" repeat="0" ec="1140" track="3" tier="0" refid="188" speed="6.56281" tangent.x="0.09965256" tangent.y="-0.9948025" tangent.z="-0.02091621" />
+    <trigger type="FTimedTriggerTransfer" id="189" time="1.566000" duration="0.000000" repeat="0" ec="1140" track="3" tier="0" refid="188" speed="6.56281" tangent.x="0.99480250" tangent.y="0.09965256" tangent.z="-0.02091621" />
     <trigger type="FTimedTriggerEffect" id="190" time="1.953330" duration="0.066670" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
     <trigger type="FTimedTriggerEffect" id="191" time="2.020000" duration="0.000000" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
     <trigger type="FTimedTriggerSound" id="192" time="1.520000" duration="0.000000" repeat="0" ec="1140" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
@@ -335,5 +347,27 @@
     <trigger type="FTimedTriggerSound" id="196" time="1.520000" duration="0.000000" repeat="0" ec="1140" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
     <trigger type="FTimedTriggerSound" id="197" time="2.020000" duration="0.000000" repeat="0" ec="1140" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
     <trigger type="FTimedTriggerSound" id="198" time="2.051901" duration="0.000000" repeat="0" ec="1140" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
+    <trigger type="FTimedTriggerEffect" id="206" time="0.820000" duration="0.090000" repeat="0" ec="2160" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT_FIRE" bone="fx_PROJECTILE" />
+    <trigger type="FTimedTriggerTransfer" id="207" time="0.866000" duration="0.000000" repeat="0" ec="2160" track="3" tier="0" refid="206" speed="11.7884" tangent.x="0.68092510" tangent.y="0.08520431" tangent.z="0.727379739" />
+    <trigger type="FTimedTriggerEffect" id="208" time="1.353330" duration="0.066670" repeat="0" ec="2160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerEffect" id="209" time="1.420000" duration="0.000000" repeat="0" ec="2160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerSound" id="210" time="0.820000" duration="0.000000" repeat="0" ec="2160" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="211" time="1.420000" duration="0.000000" repeat="0" ec="2160" track="1" tier="0" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="212" time="0.820000" duration="0.000000" repeat="0" ec="2160" track="1" tier="1" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="213" time="1.420000" duration="0.000000" repeat="0" ec="2160" track="1" tier="1" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="214" time="0.820000" duration="0.000000" repeat="0" ec="2160" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="215" time="1.420000" duration="0.000000" repeat="0" ec="2160" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="216" time="1.530865" duration="0.000000" repeat="0" ec="2160" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
+    <trigger type="FTimedTriggerEffect" id="217" time="0.820000" duration="0.090000" repeat="0" ec="2180" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
+    <trigger type="FTimedTriggerTransfer" id="218" time="0.866000" duration="0.000000" repeat="0" ec="2180" track="3" tier="0" refid="217" speed="74.4567" tangent.x="0.68092520" tangent.y="0.08520442" tangent.z="0.72737956" />
+    <trigger type="FTimedTriggerEffect" id="219" time="1.353330" duration="0.066670" repeat="0" ec="2180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerEffect" id="220" time="1.420000" duration="0.000000" repeat="0" ec="2180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerSound" id="221" time="0.820000" duration="0.000000" repeat="0" ec="2180" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="222" time="1.420000" duration="0.000000" repeat="0" ec="2180" track="1" tier="0" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="223" time="0.820000" duration="0.000000" repeat="0" ec="2180" track="1" tier="1" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="224" time="1.420000" duration="0.000000" repeat="0" ec="2180" track="1" tier="1" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="225" time="0.820000" duration="0.000000" repeat="0" ec="2180" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="226" time="1.420000" duration="0.000000" repeat="0" ec="2180" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="227" time="1.530865" duration="0.000000" repeat="0" ec="2180" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
   </triggers>
 </trigger_system>
