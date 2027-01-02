@@ -77,5 +77,5 @@
   <AnimGraph file="ATTACK_CITY_TO_RUN_CHARGE_SHUFFLE.dge" />
   <AnimGraph file="ATTACK_TO_RUN_CHARGE_SHUFFLE.dge" />
   <AnimGraph file="START_RUN_CHARGE_SHUFFLE.dge" />
-  <StateMachine file="1_OMNI_MOUNTED_STATE_01.fsmxml" />
+  <StateMachine file="SPUE_Tabor3.fsmxml" />
 </Asset>
