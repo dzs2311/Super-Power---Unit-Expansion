@@ -1,0 +1,255 @@
+[
+  {
+    "action": "1000_idlea",
+    "ec": 1000,
+    "seconds": 6.0,
+    "frames": 145,
+    "markers": {}
+  },
+  {
+    "action": "1020_idlea_trans_idleb",
+    "ec": 1020,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "1040_fidgeta",
+    "ec": 1040,
+    "seconds": 5.0,
+    "frames": 121,
+    "markers": {}
+  },
+  {
+    "action": "1100_attacka",
+    "ec": 1100,
+    "seconds": 1.333333,
+    "frames": 33,
+    "markers": {
+      "Bolt": 12,
+      "Musket": 16
+    }
+  },
+  {
+    "action": "1120_charge_run",
+    "ec": 1120,
+    "seconds": 0.5333334,
+    "frames": 14,
+    "markers": {}
+  },
+  {
+    "action": "1140_charge_attack",
+    "ec": 1140,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {
+      "Bolt": 14,
+      "Musket": 16
+    }
+  },
+  {
+    "action": "1160_attack_city",
+    "ec": 1160,
+    "seconds": 1.333333,
+    "frames": 33,
+    "markers": {
+      "Bolt": 11,
+      "Musket": 16
+    }
+  },
+  {
+    "action": "1180_bombardment",
+    "ec": 1180,
+    "seconds": 1.333333,
+    "frames": 33,
+    "markers": {
+      "Bolt": 11,
+      "Musket": 16
+    }
+  },
+  {
+    "action": "1200_deatha",
+    "ec": 1200,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "1220_deatha_idle",
+    "ec": 1220,
+    "seconds": 0.6333334,
+    "frames": 16,
+    "markers": {}
+  },
+  {
+    "action": "1280_bombard_defense",
+    "ec": 1280,
+    "seconds": 0.5,
+    "frames": 13,
+    "markers": {}
+  },
+  {
+    "action": "1285_bombard_defense_idle",
+    "ec": 1285,
+    "seconds": 3.0,
+    "frames": 73,
+    "markers": {}
+  },
+  {
+    "action": "1290_bombard_defnese_idle_trans_idlea",
+    "ec": 1290,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "1400_run",
+    "ec": 1400,
+    "seconds": 0.5333334,
+    "frames": 14,
+    "markers": {}
+  },
+  {
+    "action": "1440_stop_run",
+    "ec": 1440,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "1450_shuffle",
+    "ec": 1450,
+    "seconds": 0.6666667,
+    "frames": 17,
+    "markers": {}
+  },
+  {
+    "action": "1460_turnrunright",
+    "ec": 1460,
+    "seconds": 0.5333334,
+    "frames": 14,
+    "markers": {}
+  },
+  {
+    "action": "1480_turnrunleft",
+    "ec": 1480,
+    "seconds": 0.5333334,
+    "frames": 14,
+    "markers": {}
+  },
+  {
+    "action": "1500_fortify",
+    "ec": 1500,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "1520_fortify_idle",
+    "ec": 1520,
+    "seconds": 3.0,
+    "frames": 73,
+    "markers": {}
+  },
+  {
+    "action": "1540_fortify_idle_fidget",
+    "ec": 1540,
+    "seconds": 6.0,
+    "frames": 145,
+    "markers": {}
+  },
+  {
+    "action": "1560_fortify_idle_trans_combat_ready_idle",
+    "ec": 1560,
+    "seconds": 0.6666667,
+    "frames": 17,
+    "markers": {}
+  },
+  {
+    "action": "1580_fortify_idle_trans_idlea",
+    "ec": 1580,
+    "seconds": 0.6666667,
+    "frames": 17,
+    "markers": {}
+  },
+  {
+    "action": "1600_combat_ready",
+    "ec": 1600,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "1620_combat_ready_idle",
+    "ec": 1620,
+    "seconds": 4.0,
+    "frames": 97,
+    "markers": {}
+  },
+  {
+    "action": "1640_combat_ready_idle_trans_idlea",
+    "ec": 1640,
+    "seconds": 0.6666667,
+    "frames": 17,
+    "markers": {}
+  },
+  {
+    "action": "1800_victory",
+    "ec": 1800,
+    "seconds": 1.333333,
+    "frames": 33,
+    "markers": {}
+  },
+  {
+    "action": "2000_idleb",
+    "ec": 2000,
+    "seconds": 6.0,
+    "frames": 145,
+    "markers": {}
+  },
+  {
+    "action": "2020_idleb_trans_idlea",
+    "ec": 2020,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "2040_fidgetb",
+    "ec": 2040,
+    "seconds": 5.0,
+    "frames": 121,
+    "markers": {}
+  },
+  {
+    "action": "2100_attackb",
+    "ec": 2100,
+    "seconds": 1.333333,
+    "frames": 33,
+    "markers": {
+      "Bolt": 18,
+      "Musket": 10
+    }
+  },
+  {
+    "action": "2200_deathb",
+    "ec": 2200,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  },
+  {
+    "action": "2220_deathb_idle",
+    "ec": 2220,
+    "seconds": 0.6333334,
+    "frames": 16,
+    "markers": {}
+  },
+  {
+    "action": "2440_stop_run_b",
+    "ec": 2440,
+    "seconds": 1.0,
+    "frames": 25,
+    "markers": {}
+  }
+]

@@ -1,0 +1,339 @@
+<trigger_system type="FGrannyTimedTriggerSystem">
+  <event_tracks>
+    <event_track ec="1160">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1480">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1800">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1580">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2220">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1200">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1520">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1620">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1400">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2040">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1450">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1180">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1500">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1120">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Effect" />
+      <track id="5" name="Action" />
+    </event_track>
+    <event_track ec="1440">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1220">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1540">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1000">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1640">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1100">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1420">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1040">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2000">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1140">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Effect" />
+      <track id="5" name="Action" />
+    </event_track>
+    <event_track ec="1460">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2100">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1560">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2200">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1290">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1020">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1285">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1280">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1600">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2020">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="1110">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+    <event_track ec="2440">
+      <track id="1" name="Sound" />
+      <track id="2" name="Effect" />
+      <track id="3" name="Transfer" />
+      <track id="4" name="Action" />
+    </event_track>
+  </event_tracks>
+  <triggers>
+    <trigger type="FTimedTriggerEffect" id="8" time="0.018705" duration="0" repeat="0" ec="2200" track="2" tier="0" event="ART_DEF_VEFFECT_CHARIOT_DEATH" bone="bone_FRAME" />
+    <trigger type="FTimedTriggerSound" id="72" time="0.261765" duration="0" repeat="0" ec="1120" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_WHL_SQUEAK_LOW" bone="" />
+    <trigger type="FTimedTriggerSound" id="58" time="0.00396" duration="0" repeat="0" ec="1500" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_FORTIFY" bone="" />
+    <trigger type="FTimedTriggerSound" id="67" time="0.355372" duration="0" repeat="0" ec="1800" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_VICTORY_VOX_D" bone="" />
+    <trigger type="FTimedTriggerSound" id="44" time="0.31750524" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_ARCH_DIE_WHEEL" bone="" />
+    <trigger type="FTimedTriggerSound" id="53" time="0.278931946" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_ARCH_DIE_WHEEL" bone="" />
+    <trigger type="FTimedTriggerSound" id="48" time="0.740777" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_WOOD_SHIELD_DROP_20" bone="" />
+    <trigger type="FTimedTriggerSound" id="89" time="0.435045" duration="0" repeat="0" ec="1140" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_WHL_SQUEAK_HIGH" bone="" />
+    <trigger type="FTimedTriggerEffect" id="11" time="0.236364" duration="0" repeat="0" ec="1200" track="2" tier="0" event="ART_DEF_VEFFECT_BLUNT_HIT_SM" bone="bow_Spine2" />
+    <trigger type="FTimedTriggerSound" id="20" time="0.535664" duration="0" repeat="0" ec="1140" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_RUN_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="84" time="0.785852" duration="0" repeat="0" ec="1440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="61" time="0.08764275" duration="0" repeat="0" ec="1400" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_RUN_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerEffect" id="6" time="0" duration="0.533333" repeat="0" ec="1460" track="2" tier="0" event="ART_DEF_VEFFECT_CHARIOT_DUST_TRAIL_SM" bone="bone_BODY" />
+    <trigger type="FTimedTriggerSound" id="70" time="0.6317462" duration="0" repeat="0" ec="1140" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_WHL_SQUEAK_LOW" bone="" />
+    <trigger type="FTimedTriggerSound" id="47" time="0.487073243" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHARIOT_HIT" bone="" />
+    <trigger type="FTimedTriggerSound" id="56" time="0.5994755" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_BODY_FALL_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerEffect" id="1" time="0.165657" duration="0" repeat="0" ec="1200" track="2" tier="0" event="ART_DEF_VEFFECT_BLUNT_HIT_SM" bone="Base_HumanSpine2" />
+    <trigger type="FTimedTriggerSound" id="42" time="0.112168133" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_DEATH_VOX_D" bone="" />
+    <trigger type="FTimedTriggerSound" id="59" time="0.398746133" duration="0" repeat="0" ec="1500" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_FORTIFY_VOX_D" bone="" />
+    <trigger type="FTimedTriggerEffect" id="4" time="0" duration="0" repeat="0" ec="2200" track="2" tier="0" event="ART_DEF_VEFFECT_BLUNT_HIT_SM" bone="Base_HumanSpine2" />
+    <trigger type="FTimedTriggerSound" id="68" time="0.615808" duration="0" repeat="0" ec="1800" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_WHINNY_SHORT" bone="" />
+    <trigger type="FTimedTriggerSound" id="45" time="0.48674" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_ANIMAL_BODY_FALL_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="54" time="0.4803247" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_ANIMAL_BODY_FALL_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="49" time="0.112582147" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_IMPACT_$(WEAPON)" bone="" />
+    <trigger type="FTimedTriggerSound" id="26" time="0.133062154" duration="0" repeat="0" ec="2100" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_LEATHER_CREAK_SHORT" bone="" />
+    <trigger type="FTimedTriggerSound" id="90" time="0.348768234" duration="0" repeat="0" ec="1400" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_WHL_SQUEAK_HIGH" bone="" />
+    <trigger type="FTimedTriggerEffect" id="12" time="0.20404" duration="0" repeat="0" ec="1200" track="2" tier="0" event="ART_DEF_VEFFECT_CHARIOT_DEATH" bone="bone_FRAME" />
+    <trigger type="FTimedTriggerSound" id="85" time="0.177143" duration="0" repeat="0" ec="1800" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_LEATHER_CREAK_SHORT" bone="" />
+    <trigger type="FTimedTriggerSound" id="62" time="0.06256526" duration="0" repeat="0" ec="1120" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_RUN_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerEffect" id="7" time="0.03741" duration="0" repeat="0" ec="2200" track="2" tier="0" event="ART_DEF_VEFFECT_BLUNT_HIT_SM" bone="bow_Spine2" />
+    <trigger type="FTimedTriggerSound" id="71" time="0.14244023" duration="0" repeat="0" ec="1400" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_WHL_SQUEAK_LOW" bone="" />
+    <trigger type="FTimedTriggerSound" id="57" time="0.909901" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_WOOD_SHIELD_DROP_20" bone="" />
+    <trigger type="FTimedTriggerEffect" id="2" time="0" duration="0.533333" repeat="0" ec="1400" track="2" tier="0" event="ART_DEF_VEFFECT_CHARIOT_DUST_TRAIL_SM" bone="bone_BODY" />
+    <trigger type="FTimedTriggerEffect" id="10" time="0" duration="1" repeat="0" ec="1140" track="4" tier="0" event="ART_DEF_VEFFECT_CHARIOT_DUST_TRAIL_MD" bone="bone_BODY" />
+    <trigger type="FTimedTriggerSound" id="74" time="0.123037472" duration="0" repeat="0" ec="1440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="19" time="0.07226066" duration="0" repeat="0" ec="1140" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_RUN_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerEffect" id="5" time="0" duration="0.533333" repeat="0" ec="1480" track="2" tier="0" event="ART_DEF_VEFFECT_CHARIOT_DUST_TRAIL_SM" bone="bone_BODY" />
+    <trigger type="FTimedTriggerSound" id="46" time="0.5762493" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_BODY_FALL_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="55" time="0.418290764" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHARIOT_HIT" bone="" />
+    <trigger type="FTimedTriggerSound" id="41" time="0.111110687" duration="0" repeat="0" ec="1200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_IMPACT_$(WEAPON)" bone="" />
+    <trigger type="FTimedTriggerSound" id="50" time="0.114334449" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_DEATH_VOX_D" bone="" />
+    <trigger type="FTimedTriggerSound" id="91" time="0.173677176" duration="0" repeat="0" ec="1120" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHAR_WHL_SQUEAK_HIGH" bone="" />
+    <trigger type="FTimedTriggerEffect" id="13" time="0" duration="0.533333" repeat="0" ec="1120" track="4" tier="0" event="ART_DEF_VEFFECT_CHARIOT_DUST_TRAIL_MD" bone="bone_BODY" />
+    <trigger type="FTimedTriggerSound" id="86" time="0.797143" duration="0" repeat="0" ec="1800" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_LEATHER_CREAK_SHORT" bone="" />
+    <trigger type="FTimedTriggerSound" id="205" time="0" duration="0.53" repeat="0" ec="1400" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_RUN" bone="" />
+    <trigger type="FTimedTriggerSound" id="3" time="0.298148185" duration="0" repeat="0" ec="1280" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_FORTIFY_VOX_D" bone="" />
+    <trigger type="FTimedTriggerSound" id="65" time="0.401851982" duration="0" repeat="0" ec="1280" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="83" time="0.3896804" duration="0" repeat="0" ec="1600" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_FORTIFY_VOX_D" bone="" />
+    <trigger type="FTimedTriggerSound" id="129" time="0" duration="0.53" repeat="0" ec="1400" track="1" tier="2" event="AS3D_UNIT_CHARIOT_ARCHER_T2_RUN_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="130" time="0.177778423" duration="0" repeat="0" ec="1440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="131" time="0.375236839" duration="0" repeat="0" ec="1440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="132" time="0.544347346" duration="0" repeat="0" ec="1440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="133" time="0.00195503421" duration="0" repeat="0" ec="1440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHARIOT_ARCHER_STOP_RUN_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="137" time="0.703204036" duration="0" repeat="0" ec="2200" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_STAFF_DIRT" bone="" />
+    <trigger type="FTimedTriggerSound" id="138" time="0.00195503421" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_CHARIOT_ARCHER_STOP_RUN_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="139" time="0.123037472" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="140" time="0.177778423" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="141" time="0.375236839" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="142" time="0.544347346" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerSound" id="143" time="0.785852" duration="0" repeat="0" ec="2440" track="1" tier="-1" event="AS3D_UNIT_CHARIOT_ARCHER_HORSE_FOOT_DPMT_$(TERRAIN)" bone="" />
+    <trigger type="FTimedTriggerEffect" id="144" time="0.446815" duration="0.090000" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
+    <trigger type="FTimedTriggerTransfer" id="145" time="0.492815" duration="0.000000" repeat="0" ec="1100" track="3" tier="0" refid="144" speed="71.1529" tangent.x="0.0996525" tangent.y="-0.9948024" tangent.z="-0.0209159125" />
+    <trigger type="FTimedTriggerEffect" id="146" time="0.558515" duration="0.066670" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerEffect" id="147" time="0.625185" duration="0.000000" repeat="0" ec="1100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerSound" id="148" time="0.446815" duration="0.000000" repeat="0" ec="1100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="149" time="0.625185" duration="0.000000" repeat="0" ec="1100" track="1" tier="0" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="150" time="0.446815" duration="0.000000" repeat="0" ec="1100" track="1" tier="1" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="151" time="0.625185" duration="0.000000" repeat="0" ec="1100" track="1" tier="1" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="152" time="0.446815" duration="0.000000" repeat="0" ec="1100" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="153" time="0.625185" duration="0.000000" repeat="0" ec="1100" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="154" time="0.832000" duration="0.000000" repeat="0" ec="1100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
+    <trigger type="FTimedTriggerEffect" id="155" time="0.690666" duration="0.090000" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
+    <trigger type="FTimedTriggerTransfer" id="156" time="0.736666" duration="0.000000" repeat="0" ec="2100" track="3" tier="0" refid="155" speed="25.4476" tangent.x="0.09965251" tangent.y="-0.9948024" tangent.z="-0.0209164582" />
+    <trigger type="FTimedTriggerEffect" id="157" time="0.318515" duration="0.066670" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerEffect" id="158" time="0.385185" duration="0.000000" repeat="0" ec="2100" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerSound" id="159" time="0.690666" duration="0.000000" repeat="0" ec="2100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="160" time="0.385185" duration="0.000000" repeat="0" ec="2100" track="1" tier="0" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="161" time="0.690666" duration="0.000000" repeat="0" ec="2100" track="1" tier="1" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="162" time="0.385185" duration="0.000000" repeat="0" ec="2100" track="1" tier="1" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="163" time="0.690666" duration="0.000000" repeat="0" ec="2100" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="164" time="0.385185" duration="0.000000" repeat="0" ec="2100" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="165" time="1.072000" duration="0.000000" repeat="0" ec="2100" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
+    <trigger type="FTimedTriggerEffect" id="166" time="0.416000" duration="0.090000" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT_FIRE" bone="fx_PROJECTILE" />
+    <trigger type="FTimedTriggerTransfer" id="167" time="0.462000" duration="0.000000" repeat="0" ec="1160" track="3" tier="0" refid="166" speed="11.7884" tangent.x="0.08520431" tangent.y="-0.6809251" tangent.z="0.727379739" />
+    <trigger type="FTimedTriggerEffect" id="168" time="0.558515" duration="0.066670" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerEffect" id="169" time="0.625185" duration="0.000000" repeat="0" ec="1160" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerSound" id="170" time="0.416000" duration="0.000000" repeat="0" ec="1160" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="171" time="0.625185" duration="0.000000" repeat="0" ec="1160" track="1" tier="0" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="172" time="0.416000" duration="0.000000" repeat="0" ec="1160" track="1" tier="1" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="173" time="0.625185" duration="0.000000" repeat="0" ec="1160" track="1" tier="1" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="174" time="0.416000" duration="0.000000" repeat="0" ec="1160" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="175" time="0.625185" duration="0.000000" repeat="0" ec="1160" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="176" time="0.832000" duration="0.000000" repeat="0" ec="1160" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
+    <trigger type="FTimedTriggerEffect" id="177" time="0.416000" duration="0.090000" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
+    <trigger type="FTimedTriggerTransfer" id="178" time="0.462000" duration="0.000000" repeat="0" ec="1180" track="3" tier="0" refid="177" speed="74.4567" tangent.x="0.085204415" tangent.y="-0.6809252" tangent.z="0.72737956" />
+    <trigger type="FTimedTriggerEffect" id="179" time="0.558515" duration="0.066670" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerEffect" id="180" time="0.625185" duration="0.000000" repeat="0" ec="1180" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerSound" id="181" time="0.416000" duration="0.000000" repeat="0" ec="1180" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="182" time="0.625185" duration="0.000000" repeat="0" ec="1180" track="1" tier="0" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="183" time="0.416000" duration="0.000000" repeat="0" ec="1180" track="1" tier="1" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="184" time="0.625185" duration="0.000000" repeat="0" ec="1180" track="1" tier="1" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="185" time="0.416000" duration="0.000000" repeat="0" ec="1180" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="186" time="0.625185" duration="0.000000" repeat="0" ec="1180" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="187" time="0.832000" duration="0.000000" repeat="0" ec="1180" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
+    <trigger type="FTimedTriggerEffect" id="188" time="0.537778" duration="0.090000" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_PROJ_CROSSBOW_BOLT" bone="fx_PROJECTILE" />
+    <trigger type="FTimedTriggerTransfer" id="189" time="0.583778" duration="0.000000" repeat="0" ec="1140" track="3" tier="0" refid="188" speed="6.56281" tangent.x="0.09965256" tangent.y="-0.9948025" tangent.z="-0.02091621" />
+    <trigger type="FTimedTriggerEffect" id="190" time="0.540552" duration="0.066670" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_IGNITE" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerEffect" id="191" time="0.607222" duration="0.000000" repeat="0" ec="1140" track="2" tier="0" event="ART_DEF_VEFFECT_MUSKET_SMOKE_02" bone="b_RIFLE" />
+    <trigger type="FTimedTriggerSound" id="192" time="0.537778" duration="0.000000" repeat="0" ec="1140" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CROSSBOW_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="193" time="0.607222" duration="0.000000" repeat="0" ec="1140" track="1" tier="0" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE" bone="" />
+    <trigger type="FTimedTriggerSound" id="194" time="0.537778" duration="0.000000" repeat="0" ec="1140" track="1" tier="1" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="195" time="0.607222" duration="0.000000" repeat="0" ec="1140" track="1" tier="1" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T1" bone="" />
+    <trigger type="FTimedTriggerSound" id="196" time="0.537778" duration="0.000000" repeat="0" ec="1140" track="1" tier="2" event="AS3D_UNIT_CROSSBOWMAN_ARROW_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="197" time="0.607222" duration="0.000000" repeat="0" ec="1140" track="1" tier="2" event="AS3D_UNIT_MUSKETMAN_MUSKET_FIRE_T2" bone="" />
+    <trigger type="FTimedTriggerSound" id="198" time="0.760000" duration="0.000000" repeat="0" ec="1140" track="1" tier="0" event="AS3D_UNIT_CROSSBOWMAN_CB_DRAW_PULL" bone="" />
+  </triggers>
+</trigger_system>
