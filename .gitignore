@@ -5,3 +5,8 @@ _preview/
 build-*.log
 *.nb2
 *.na2
+
+# 美术优化目录中的本地工具二进制（不纳入版本库）
+ArtSource/**/*.exe
+ArtSource/**/*.dll
+ArtSource/**/*.exe.config

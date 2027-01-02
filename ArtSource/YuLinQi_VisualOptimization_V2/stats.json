@@ -1,0 +1,82 @@
+[
+  {
+    "mesh": "\"2h_spear_quiang_upgrad#M\" 0 0",
+    "before": 188,
+    "after": 188,
+    "vertices": 173,
+    "parts": []
+  },
+  {
+    "mesh": "\"50huanshou#M\" 0 1",
+    "before": 425,
+    "after": 425,
+    "vertices": 352,
+    "parts": []
+  },
+  {
+    "mesh": "\"duanya_scute#M\" 0 2",
+    "before": 3026,
+    "after": 3026,
+    "vertices": 2052,
+    "parts": []
+  },
+  {
+    "mesh": "\"ep_horse_armour_02#M\" 0 3",
+    "before": 66,
+    "after": 66,
+    "vertices": 62,
+    "parts": []
+  },
+  {
+    "mesh": "\"generic_head_09#M\" 0 4",
+    "before": 1749,
+    "after": 1203,
+    "vertices": 861,
+    "parts": [
+      [
+        2,
+        60,
+        19
+      ],
+      [
+        3,
+        60,
+        19
+      ],
+      [
+        4,
+        40,
+        12
+      ],
+      [
+        5,
+        94,
+        24
+      ],
+      [
+        6,
+        95,
+        23
+      ],
+      [
+        7,
+        580,
+        286
+      ]
+    ]
+  },
+  {
+    "mesh": "\"horse#M\" 0 5",
+    "before": 1897,
+    "after": 1897,
+    "vertices": 1408,
+    "parts": []
+  },
+  {
+    "mesh": "\"yulin_helmet#M\" 0 6",
+    "before": 474,
+    "after": 474,
+    "vertices": 472,
+    "parts": []
+  }
+]
