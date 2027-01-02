@@ -14,7 +14,7 @@
     <state id="13" type="FGrannyState" x="-256" y="1664" name="DEATHS" asset="DEATH_GRAPH.dge" action="0" sockets="1" />
     <state id="14" type="FGrannyState" x="960" y="672" name="ATTACKS" asset="MELEE_ATTACKS.dge" action="1100" sockets="5" />
     <state id="15" type="FGrannyState" x="384" y="1216" name="ENTER_BOMBARD_DEFEND" asset="ENTER_BOMBARD_DEFEND_GRAPH.dge" action="0" sockets="1" />
-    <state id="17" type="FGrannyState" x="-1088" y="1776" name="RUNNING_LOOP" asset="MOUNTED_RUNNING_LOOP.dge" action="1400" sockets="6" />
+    <state id="17" type="FGrannyState" x="-1088" y="1776" name="RUNNING_LOOP" asset="MOUNTED_RUNNING_LOOP.dge" action="1400" sockets="7" />
     <state id="18" type="FGrannyState" x="640" y="1152" name="BOMBARD_DEFEND_LOOP" asset="BOMBARD_DEFEND_LOOP_GRAPH.dge" action="1280" sockets="4" />
     <state id="20" type="FGrannyState" x="1088" y="48" name="ATTACK_TRANS_COMBAT_READY_DUMMY" asset="COMBAT_READY_GRAPH.dge" action="0" sockets="1" />
     <state id="21" type="FGrannyState" x="-256" y="1840" name="DEATH_FINAL" asset="DEATH_FINAL_GRAPH.dge" action="1200" sockets="0" />
@@ -562,7 +562,7 @@
         <condition type="FFSMConditionECComplete" order="0.439578" desc="" ec="1280" />
       </conditions>
     </socket>
-    <socket from="17" too="26" bidirectional="0" order="0" conditions="29">
+    <socket from="17" too="26" bidirectional="0" order="0" conditions="9">
       <conditions>
         <condition type="FFSMConditionCheckPathOption" order="0.0473007" desc="" method="1" path="1" value="2" />
         <condition type="FFSMConditionCheckPathOption" order="0.069774" desc="" method="1" path="4" value="1000" />
@@ -583,36 +583,47 @@
             <weight v="0" w="0.6" />
           </weights>
         </condition>
-        <condition type="FFSMConditionOrOperator" order="0.361664" desc="" />
-        <condition type="FFSMConditionCheckPathOption" order="0.399881" desc="" method="1" path="1" value="2" />
-        <condition type="FFSMConditionCheckPathOption" order="0.429624" desc="" method="1" path="4" value="1160" />
-        <condition type="FFSMConditionEventSetPathOption" order="0.461268" desc="" path="6" value="1" />
-        <condition type="FFSMConditionEventSetPathOption" order="0.4924825" desc="" path="0" value="0" />
-        <condition type="FFSMConditionOrOperator" order="0.52134" desc="" />
-        <condition type="FFSMConditionCheckPathOption" order="0.566466" desc="" method="1" path="1" value="2" />
-        <condition type="FFSMConditionCheckPathOption" order="0.595367" desc="" method="1" path="4" value="1180" />
-        <condition type="FFSMConditionEventSetPathOption" order="0.636163" desc="" path="6" value="1" />
-        <condition type="FFSMConditionEventSetPathOption" order="0.6791743" desc="" path="0" value="0" />
-        <condition type="FFSMConditionOrOperator" order="0.711453" desc="" />
-        <condition type="FFSMConditionCheckPathOption" order="0.751793" desc="" method="1" path="1" value="2" />
-        <condition type="FFSMConditionCheckPathOption" order="0.772571" desc="" method="1" path="4" value="1100" />
-        <condition type="FFSMConditionEventSetPathOption" order="0.795865953" desc="" path="6" value="1" />
-        <condition type="FFSMConditionEventRandomPathOption" order="0.8248101" desc="" path="0" value="0" useweights="1">
+      </conditions>
+    </socket>
+    <socket from="17" too="8" bidirectional="0" order="0" conditions="27">
+      <conditions>
+        <condition type="FFSMConditionCheckPathOption" order="0.035714" desc="" method="1" path="1" value="2" />
+        <condition type="FFSMConditionCheckPathOption" order="0.071429" desc="" method="1" path="4" value="1160" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.107143" desc="" path="6" value="1" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.142857" desc="" path="0" value="0" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.178571" desc="" path="2" value="2" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.214286" desc="" path="3" value="0" />
+        <condition type="FFSMConditionOrOperator" order="0.25" desc="" />
+        <condition type="FFSMConditionCheckPathOption" order="0.285714" desc="" method="1" path="1" value="2" />
+        <condition type="FFSMConditionCheckPathOption" order="0.321429" desc="" method="1" path="4" value="1180" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.357143" desc="" path="6" value="1" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.392857" desc="" path="0" value="0" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.428571" desc="" path="2" value="2" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.464286" desc="" path="3" value="0" />
+        <condition type="FFSMConditionOrOperator" order="0.5" desc="" />
+        <condition type="FFSMConditionCheckPathOption" order="0.535714" desc="" method="1" path="1" value="2" />
+        <condition type="FFSMConditionCheckPathOption" order="0.571429" desc="" method="1" path="4" value="1100" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.607143" desc="" path="6" value="1" />
+        <condition type="FFSMConditionEventRandomPathOption" order="0.642857" desc="" path="0" value="0" useweights="1">
           <weights>
             <weight v="0" w="0.5" />
             <weight v="1" w="0.5" />
           </weights>
         </condition>
-        <condition type="FFSMConditionOrOperator" order="0.855438" desc="" />
-        <condition type="FFSMConditionCheckPathOption" order="0.878421843" desc="" method="1" path="1" value="2" />
-        <condition type="FFSMConditionCheckPathOption" order="0.903089" desc="" method="1" path="4" value="1600" />
-        <condition type="FFSMConditionEventSetPathOption" order="0.9224268" desc="" path="6" value="1" />
-        <condition type="FFSMConditionEventRandomPathOption" order="0.9573471" desc="" path="0" value="0" useweights="1">
+        <condition type="FFSMConditionEventSetPathOption" order="0.678571" desc="" path="2" value="2" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.714286" desc="" path="3" value="0" />
+        <condition type="FFSMConditionOrOperator" order="0.75" desc="" />
+        <condition type="FFSMConditionCheckPathOption" order="0.785714" desc="" method="1" path="1" value="2" />
+        <condition type="FFSMConditionCheckPathOption" order="0.821429" desc="" method="1" path="4" value="1600" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.857143" desc="" path="6" value="1" />
+        <condition type="FFSMConditionEventRandomPathOption" order="0.892857" desc="" path="0" value="0" useweights="1">
           <weights>
             <weight v="0" w="0.5" />
             <weight v="1" w="0.5" />
           </weights>
         </condition>
+        <condition type="FFSMConditionEventSetPathOption" order="0.928571" desc="" path="2" value="2" />
+        <condition type="FFSMConditionEventSetPathOption" order="0.964286" desc="" path="3" value="0" />
       </conditions>
     </socket>
     <socket from="17" too="9" bidirectional="0" order="0" conditions="29">
