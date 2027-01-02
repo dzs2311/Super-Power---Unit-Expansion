@@ -1,0 +1,1030 @@
+{
+  "Art/Units/Elite/Spartan300/Swordsman_Greece_v2.blend": {
+    "sha256": "d1c2fbf9d138e5b22eb1848669d8b81425e3551f41b54e374ecf5595b06123b3",
+    "bytes": 312264,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Elite\\Spartan300\\Swordsman_Greece_v2.blend\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Elite/Spartan300/Swordsman_Greece_v2.jpg": {
+    "sha256": "2d8957454f35f4043927b4fde279bd97061fe3797bfd0975eebc448932e2e844",
+    "bytes": 27274,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Elite\\Spartan300\\Swordsman_Greece_v2.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Elite/ZhengHeFleet/ZHENGHE_FLEET_DE.fxsxml": {
+    "sha256": "9fc78856129bd88870242d0a05de0a6f7377565e5baac40bea08f1cc56be2585",
+    "bytes": 4428,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Elite\\ZhengHeFleet\\ZHENGHE_FLEET_DE.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Elite/ZhengHeFleet/ZHENGHE_FLEET_DE.gr2": {
+    "sha256": "bc3ed0076257f77c888ff58e4e9abd2a07e23979ecdd0c8394cd7156290c6ac3",
+    "bytes": 401152,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Elite\\ZhengHeFleet\\ZHENGHE_FLEET_DE.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Elite/ZhengHeFleet/zhenghe_fleet_de.nb2": {
+    "sha256": "4ac46a4969c109081f83ebb734b5ccbb361e5a0fa03cc262cc67957abb01f7ea",
+    "bytes": 4511128
+  },
+  "Art/Units/General/2-Medieval/Keshik_Mongol/Keshik Mongol.jpg": {
+    "sha256": "bf4d4d8d87b59911c5cb58e0f028af5fe668420059aaa95b09709e49c03eb832",
+    "bytes": 44366,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\Keshik_Mongol\\Keshik Mongol.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/Keshik_Mongol/Keshik_Mongol.blend": {
+    "sha256": "1b6eb608c46495b8500505655c1092dee49171fde1443734ef5f54ff04d03fef",
+    "bytes": 439628,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\Keshik_Mongol\\Keshik_Mongol.blend\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/austria/austria_longsw2.dds": {
+    "sha256": "469a948f71a0a562d281cbaa0b872dba2f69f767128584995609e22bf49ad75b",
+    "bytes": 43832,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\austria\\austria_longsw2.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/austria/austria_longsw2.fxsxml": {
+    "sha256": "ea6e3ac6a4db830eb162b3d5ceb91fe046f472ecca7aa8f07b745a9bd55e3ce8",
+    "bytes": 3744,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\austria\\austria_longsw2.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/austria/austria_longsw2.gr2": {
+    "sha256": "80c77d78c48d0b97788011985f5747a422a76255c6ae5c80952cf3296b07e06c",
+    "bytes": 30164,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\austria\\austria_longsw2.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/austria/austria_longsw2.nb2": {
+    "sha256": "22b1c7a7849ba201220851074a8428c211797b2a6526587bc41448f61fc39b2b",
+    "bytes": 126197
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/austria/austria_longsw2_sref.dds": {
+    "sha256": "4cf8353b2f8c867ed30bc186f97ab1bc97fe0c5f44bec556136bfdd6cba58c75",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\austria\\austria_longsw2_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/byzantium/byzantium_longsw1.dds": {
+    "sha256": "b96e37a135f2ab7727f31c073e7ec1470e045fa41b69db4ce5acc2546a3dae03",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\byzantium\\byzantium_longsw1.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/byzantium/byzantium_longsw1.fxsxml": {
+    "sha256": "aeaaa36768c689cf146dd7566354b845a18565afcd06bde3f26f8f37e648b53f",
+    "bytes": 3746,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\byzantium\\byzantium_longsw1.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/byzantium/byzantium_longsw1.gr2": {
+    "sha256": "9fa0ff73b88bec5f680170a62ae8d5e2b81f0cdd6732da8176512f0556ced7c2",
+    "bytes": 29460,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\byzantium\\byzantium_longsw1.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/byzantium/byzantium_longsw1.nb2": {
+    "sha256": "3d6ff37106e3f0ca9618399609bb6f2fce0e688a24866d46f030ffbfd600234c",
+    "bytes": 117305
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/byzantium/byzantium_longsw1_sref.dds": {
+    "sha256": "771915839be8f0a42d42afb121e4ca7d47a773ad5e6e04402a8b91559a94f175",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\byzantium\\byzantium_longsw1_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/denmark/denmark_longsw3.dds": {
+    "sha256": "9c590de14260647c4f665dacfdca8951091fe3789107fd97d80641ef87ffcdbf",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\denmark\\denmark_longsw3.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/denmark/denmark_longsw3.fxsxml": {
+    "sha256": "e2538a26866276a75034a9aab2ae2ae67c481b320b6451935f73c6925600b1e1",
+    "bytes": 3744,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\denmark\\denmark_longsw3.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/denmark/denmark_longsw3.gr2": {
+    "sha256": "22a662fd58d79ae6c29cb71cb990852a75a353d414656f76867a2b769680290d",
+    "bytes": 30196,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\denmark\\denmark_longsw3.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/denmark/denmark_longsw3.nb2": {
+    "sha256": "d490a6398e934b029acf4b7491a6432e3b94e4ee6ab0863937d2c5a39cf64ef8",
+    "bytes": 126315
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/denmark/denmark_longsw3_sref.dds": {
+    "sha256": "c1d9396efbe766102a5096fa69a831bae2f3cec53cb324b4da45a5c8844557e1",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\denmark\\denmark_longsw3_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/england/england_longsw1.dds": {
+    "sha256": "af2e2d2914a9f1e856d425d46eef2bfe790f75f95f8685e343f9f69237a96479",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\england\\england_longsw1.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/england/england_longsw1.fxsxml": {
+    "sha256": "16c2c14342ca73cb2832eb4485a47b0292577d90b69f48049cfb49f7918578f5",
+    "bytes": 3744,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\england\\england_longsw1.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/england/england_longsw1.gr2": {
+    "sha256": "86d2fadb2869bf1fd0bfd859731df7ddf25b81f087f083d60c891bfa4a7e57a5",
+    "bytes": 29456,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\england\\england_longsw1.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/england/england_longsw1.nb2": {
+    "sha256": "95ce91648b353d8fed74861d8614b4683868adf05c20b805ed530475a3fdbc5c",
+    "bytes": 117301
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/england/england_longsw1_sref.dds": {
+    "sha256": "771915839be8f0a42d42afb121e4ca7d47a773ad5e6e04402a8b91559a94f175",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\england\\england_longsw1_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/france/france_longsw2.dds": {
+    "sha256": "f9b48d8c1d9d2046b195d63a1d3f6682120a2e0968d12c4395417147899e4eea",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\france\\france_longsw2.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/france/france_longsw2.fxsxml": {
+    "sha256": "ae693ef9e3fcbcb623640ddbec7fa11ccfe8fda55fd378bebdd0e57a0646f17a",
+    "bytes": 3743,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\france\\france_longsw2.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/france/france_longsw2.gr2": {
+    "sha256": "eba16c45e69a6b2ee3ab29c7d6dc88549074fe067195f5f2f910f9c17c32b46f",
+    "bytes": 30172,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\france\\france_longsw2.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/france/france_longsw2.nb2": {
+    "sha256": "e98e20450890de9ce80e83d490337ab31ee54ad4045149cedfa55a2932029802",
+    "bytes": 126195
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/france/france_longsw2_sref.dds": {
+    "sha256": "4cf8353b2f8c867ed30bc186f97ab1bc97fe0c5f44bec556136bfdd6cba58c75",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\france\\france_longsw2_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/holy roman/hre_longsw1.dds": {
+    "sha256": "3cf44018f63c1ac27a24deb03bf142af5612428c2219b8a4f772aac094217bc5",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\holy roman\\hre_longsw1.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/holy roman/hre_longsw1.fxsxml": {
+    "sha256": "02992b9e80cb7e8e0b14ed677b9356e4096c3525a9c19e975d9902d939d9f97a",
+    "bytes": 3740,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\holy roman\\hre_longsw1.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/holy roman/hre_longsw1.gr2": {
+    "sha256": "70bcd1961ced212e2d4cca58ef2b1d1e43fa5bfdc61a6422d27bd8f82f369fa6",
+    "bytes": 29452,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\holy roman\\hre_longsw1.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/holy roman/hre_longsw1.nb2": {
+    "sha256": "5189c537bde6cde57b74318fb6d02621dace842f21e48a2608124e2fa7a9f47c",
+    "bytes": 117293
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/holy roman/hre_longsw1_sref.dds": {
+    "sha256": "771915839be8f0a42d42afb121e4ca7d47a773ad5e6e04402a8b91559a94f175",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\holy roman\\hre_longsw1_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/poland/poland_longsw1.dds": {
+    "sha256": "7bb07cff2e41a7c573ebdc7527fab4dd6210ac83dfcb7fb869a9f33c0b50aba6",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\poland\\poland_longsw1.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/poland/poland_longsw1.fxsxml": {
+    "sha256": "960be773a7da1478e266e8c0655ff8e88ac1c05b28cb04593060d55915d4dbbd",
+    "bytes": 3743,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\poland\\poland_longsw1.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/poland/poland_longsw1.gr2": {
+    "sha256": "ffb7ce246abdaaeac7ccfb1bed472cff44adc590aeca5c573a279d5dcc50f49c",
+    "bytes": 29460,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\poland\\poland_longsw1.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/poland/poland_longsw1.nb2": {
+    "sha256": "ef5ce0108c3661252e9e1adc1c34120c39189368a9927a0296352a35c07d9e9a",
+    "bytes": 117299
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/poland/poland_longsw1_sref.dds": {
+    "sha256": "771915839be8f0a42d42afb121e4ca7d47a773ad5e6e04402a8b91559a94f175",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\poland\\poland_longsw1_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/spain/spain_longsw2.dds": {
+    "sha256": "dbd4386d30a420b4bdfff7515d84ef364377a2105ecaaf97b0363848e834f61f",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\spain\\spain_longsw2.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/spain/spain_longsw2.fxsxml": {
+    "sha256": "23d81b2977e6bfaa0de4eb2eb5818c8da20488fa85a33391f3e3932c34a74b09",
+    "bytes": 3742,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\spain\\spain_longsw2.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/spain/spain_longsw2.gr2": {
+    "sha256": "8a0d773007fd792ec2cab607f458268840cc677fc0af1690f47f428bc1b7b647",
+    "bytes": 30168,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\spain\\spain_longsw2.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/spain/spain_longsw2.nb2": {
+    "sha256": "5640cc29f528e8621a073d64006008142d62ce6cdabfdee2236a216fa610e9eb",
+    "bytes": 126193
+  },
+  "Art/Units/General/2-Medieval/lotsa_longswords/spain/spain_longsw2_sref.dds": {
+    "sha256": "4cf8353b2f8c867ed30bc186f97ab1bc97fe0c5f44bec556136bfdd6cba58c75",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\2-Medieval\\lotsa_longswords\\spain\\spain_longsw2_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/ENG_MoW/ENG_MoW.fxsxml": {
+    "sha256": "ef785efaa93bed3a1aa7ef4a9caaf21bfa9dcdd49032e06acfe10532e2ae1755",
+    "bytes": 4660,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\ENG_MoW\\ENG_MoW.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/ENG_MoW/ENG_MoW.gr2": {
+    "sha256": "f784ea60d3b871ee1ba0543d693c209e016ade139ab2bcc7c305903f132a873e",
+    "bytes": 77768,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\ENG_MoW\\ENG_MoW.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/ENG_MoW/eng_mow.nb2": {
+    "sha256": "003f628bac11a0c8765601ea23eb16caed4aa0d67f539ab9719bc9abbd2c58fd",
+    "bytes": 577584
+  },
+  "Art/Units/General/3-Renaissance/ENG_MoW/twodecker_threedecker_diffuse.dds": {
+    "sha256": "e06baf4110f8af32f1eee7a78fbf9e701d183454219be11cd963b3d02d27b1f1",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\ENG_MoW\\twodecker_threedecker_diffuse.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc.fxsxml": {
+    "sha256": "5d587ef8ba2f7afa2c7cea84bffeb6ddf88456ace9578f6c5724436d3f7266ba",
+    "bytes": 3559,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\aoed3mm-tc.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc.gr2": {
+    "sha256": "6db827d2930fce2762f01e3952dc37c4c35613fdf01a64df9c4aa9096ccc15b6",
+    "bytes": 60568,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\aoed3mm-tc.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc.nb2": {
+    "sha256": "4b776c731ce8622aa3105fc0438335ea6d08e20ff83b76f71d7516002359eeb6",
+    "bytes": 333867
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc_al.fxsxml": {
+    "sha256": "6fd629b3cbe5959359e7db3d26800e74f8d62ff43ea5acc815bce09cc2f11943",
+    "bytes": 3562,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\aoed3mm-tc_al.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc_al.gr2": {
+    "sha256": "318a058c13453ac742800d287cc17c6f8fecd493287dbc126db40832df7b7116",
+    "bytes": 59732,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\aoed3mm-tc_al.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc_al.nb2": {
+    "sha256": "e64ed50f9f52d967b7fe4b2a78f3acd0b8f22adc7ddd88c2e0d7af219671b0b6",
+    "bytes": 322867
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc_v0.fxsxml": {
+    "sha256": "e2486c25e58e9645600a8661b865e0010a031aaf28df77cd1598d44504775e4a",
+    "bytes": 3562,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\aoed3mm-tc_v0.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc_v0.gr2": {
+    "sha256": "4482114a57b78d09ad474ed26bbec961167d0ae67c7db68f0baf9d936c83ce50",
+    "bytes": 55228,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\aoed3mm-tc_v0.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/aoed3mm-tc_v0.nb2": {
+    "sha256": "48f38a3c812b2b7daf9966112550f78b9bbb07750869d61a547c8e0252983cbd",
+    "bytes": 295039
+  },
+  "Art/Units/General/3-Renaissance/muskteer/musketeer_2age_gun_mata_basecolor.dds": {
+    "sha256": "8e5100af7cccb9af3bef21e5e35c3204751ee82643e72de15aafb64dbdf8b90d",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\musketeer_2age_gun_mata_basecolor.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/musketeer_2age_hat_mata_basecolor.dds": {
+    "sha256": "3aafc9334bf31621005a5316199972eda8151b43a55bc82c66b2ab254ccdf35d",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\musketeer_2age_hat_mata_basecolor.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/musketeer_2age_mata_basecolor.dds": {
+    "sha256": "f76e6e49a1c0eea85a997464f0c56891ec7fcd98be8d4d34d6c1448affc68d57",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\musketeer_2age_mata_basecolor.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/musketeer_3age_hat_mata_basecolor.dds": {
+    "sha256": "64e4402fdaa08d6f0b2c0034086e9fe41278b8e291d5e44dd691b184c27b80f2",
+    "bytes": 5592560,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\musketeer_3age_hat_mata_basecolor.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/muskteer/musketeer_3age_mata_basecolor.dds": {
+    "sha256": "446b8f7eb41fd9d2d160b30a749d7d84778810610585dece8db4d481b30f4b0f",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\muskteer\\musketeer_3age_mata_basecolor.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/ENG_02_diffuse.dds": {
+    "sha256": "189761756b6d8e0fe14488f8527c54907fa199561cc0923b06970df420887f7a",
+    "bytes": 43832,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\pistol_cavalry\\ENG_02_diffuse.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/FRA_02_diffuse.dds": {
+    "sha256": "48e55a3e211ae217571abc960ee52f6abd17ab9464bc075e33e6889914e92954",
+    "bytes": 43832,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\pistol_cavalry\\FRA_02_diffuse.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/mesh1_cavalry_pistol.fxsxml": {
+    "sha256": "e1d1789d1039255efd93ce95239319255780af2fd79746f84fabb64f10cd305f",
+    "bytes": 4315,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\pistol_cavalry\\mesh1_cavalry_pistol.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/mesh1_cavalry_pistol.gr2": {
+    "sha256": "dc95d87ae7a62e53ae158c565fe34e2538c84da79e136b6a60d6b43698edb8c1",
+    "bytes": 78800,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\pistol_cavalry\\mesh1_cavalry_pistol.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/mesh1_cavalry_pistol.nb2": {
+    "sha256": "9c6d2ed8fa2a36a655a00226183208aa23812a29a1678309a54aad7cc6983e2a",
+    "bytes": 385112
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/mesh2_cavalry_pistol.fxsxml": {
+    "sha256": "ca5d614c9b52e52b46300a8b8e03a9edee9339704c5b3297c8a2adde0942314e",
+    "bytes": 4315,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\pistol_cavalry\\mesh2_cavalry_pistol.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/mesh2_cavalry_pistol.gr2": {
+    "sha256": "5ab568f6d7a4ad0d47165233dde9b9158d673329f45a6f455ea8848f5712365d",
+    "bytes": 78804,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\3-Renaissance\\pistol_cavalry\\mesh2_cavalry_pistol.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/3-Renaissance/pistol_cavalry/mesh2_cavalry_pistol.nb2": {
+    "sha256": "ee9e4bd062d23015a77446ee080ad213056267453427356ab43fb8577226d3d2",
+    "bytes": 385112
+  },
+  "Art/Units/General/4-Industrial/Mortar/emp_mortar.fxsxml": {
+    "sha256": "b2cf41fae886e007c7f308e8007e6d0000f8902617295cc9abf3a1875a003701",
+    "bytes": 3280,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\4-Industrial\\Mortar\\emp_mortar.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/4-Industrial/Mortar/emp_mortar.gr2": {
+    "sha256": "0193f6d62e7c6a2766ba1514a869f6e1d050ab82ec5e8f68d5deccecaebf4776",
+    "bytes": 180140,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\4-Industrial\\Mortar\\emp_mortar.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/4-Industrial/Mortar/emp_mortar.nb2": {
+    "sha256": "8b397edb5cc648b1f673e046ce7c690d7caec6017f2f4ac17f79f62b006cb62c",
+    "bytes": 1469261
+  },
+  "Art/Units/General/4-Industrial/Mortar/emp_mortar_diffuse.dds": {
+    "sha256": "8f13cf44dec38e4e2e9646b38a4e4cfa0f979557966fe57d4881c1775ce8be30",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\4-Industrial\\Mortar\\emp_mortar_diffuse.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/4-Industrial/Mortar/emp_mortar_specular.dds": {
+    "sha256": "6f62dbde63bbd6ea2d45942da2b4a2a2eb19efb9d8e06029ec9233e2cd4c40da",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\4-Industrial\\Mortar\\emp_mortar_specular.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/ArmoredCar/FordM1918.dds": {
+    "sha256": "d50e2334382849e2d18e13ee5504f17e61cd2e77fdb08045680d1aa4396c3477",
+    "bytes": 1398228,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\ArmoredCar\\FordM1918.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/ArmoredCar/FordM1918.fxsxml": {
+    "sha256": "a7e108615e1925e1a098f2e088ee1239f01b859ea20d24774afaa51f6785e489",
+    "bytes": 3120,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\ArmoredCar\\FordM1918.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/ArmoredCar/FordM1918.gr2": {
+    "sha256": "d8f04e2903d850acb9e4e9b2653541dab71e84b8723413f6c37c4ad594966cc4",
+    "bytes": 25672,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\ArmoredCar\\FordM1918.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/ArmoredCar/FordM1918SREF.dds": {
+    "sha256": "338cda4d5d66a8d5c0ed3954853f5c499927aa75e686534d483673f41b6687ee",
+    "bytes": 1398228,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\ArmoredCar\\FordM1918SREF.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/ArmoredCar/fordm1918.nb2": {
+    "sha256": "d6fce4fd9c6e10e745d0f261efe416a483afec3c7cf6c02c1698744ebf82b081",
+    "bytes": 257946
+  },
+  "Art/Units/General/5-Morden/Fiat_3000/Fiat_3000.blend": {
+    "sha256": "00a3ae59518a4ab7c3ebc4a4dea4686c10ccfa900dc80e928d79291abb9dc5c3",
+    "bytes": 242868,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\Fiat_3000\\Fiat_3000.blend\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/Mk_A_Whippet/MK_A_Whippet.blend": {
+    "sha256": "17457471f0f3f588ec42edb5eafa10d887ad10be434b86e07dbca2fca3b771ca",
+    "bytes": 294492,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\Mk_A_Whippet\\MK_A_Whippet.blend\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/Mk_A_Whippet/MK_A_Whippet.dds": {
+    "sha256": "b80f07998b12a5037e4ca40020815d09318dc20b48aaa981a7253338cb925cac",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\Mk_A_Whippet\\MK_A_Whippet.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/Mk_A_Whippet/MK_A_Whippet.fxsxml": {
+    "sha256": "ab4dd3470ab7635407c792bb31b0e606d17dd410d80ac0fb3e425172efd32913",
+    "bytes": 3318,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\Mk_A_Whippet\\MK_A_Whippet.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/Mk_A_Whippet/MK_A_Whippet.gr2": {
+    "sha256": "9b9fdf23a45cccee1f513100378be49825834947cb7e7c0b61c9b975b945d654",
+    "bytes": 23116,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\5-Morden\\Mk_A_Whippet\\MK_A_Whippet.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/5-Morden/Mk_A_Whippet/mk_a_whippet.nb2": {
+    "sha256": "3f5ad97bacd333fe0366177a652d664688dca143e669b76a2047bdf7e78a980b",
+    "bytes": 147330
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Early.dds": {
+    "sha256": "21480fc09f8deff481ecbc54c8c5277c6aea5d44a8aae0ad1098abbe5fddccc4",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Early.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Early.fxsxml": {
+    "sha256": "9c133662999013e597abc4977a3db0d6df01c0d1ec62b769edeaa4bcdbee016f",
+    "bytes": 3435,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Early.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Early.gr2": {
+    "sha256": "c2d2bac98fb895b29e2107b4de3b5708382eb3a44004830180d9dda952e09b9a",
+    "bytes": 33408,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Early.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Late.dds": {
+    "sha256": "c6a88abf994d676463d6b8b6fe2cd1bde6c7210aad4c5b2aad59426c2e5d6b85",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Late.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Late.fxsxml": {
+    "sha256": "f9f31767a388b3de98d14164f2a3225fb715cef6938251c77cb38b1245c3d683",
+    "bytes": 3434,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Late.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Late.gr2": {
+    "sha256": "270d2c8bf2ca3d37d643ee714804fe41e10ca611c6e99c37731d767ea9b8bcb6",
+    "bytes": 33408,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Late.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Tunisia.dds": {
+    "sha256": "4b2229dd4d31d120ddaf9725ff0c842a567fde71297e63efe4942df236657f01",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Tunisia.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Tunisia.fxsxml": {
+    "sha256": "a7c28977ed965850f7f116c84f7093acf23a7324976c103872f88b69b2656737",
+    "bytes": 3437,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Tunisia.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/M4 US Tunisia.gr2": {
+    "sha256": "3965f71c6a83811a56a9ac15bd25361747fd6d1d803a25cd97a5eb0fdefd61a2",
+    "bytes": 33412,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\M4 US Tunisia.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/Preview.jpg": {
+    "sha256": "893ab693dbba6947ce468e09797dbfdeb72614e6784d9b85ac022ba3b67a962d",
+    "bytes": 156568,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\6-WorldWar\\M4Sherman\\Preview.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/m4 us early.nb2": {
+    "sha256": "d43e9ef9b4b70f0381543e85b41a126b20db33add0a2c5d56d09772fa5b8e505",
+    "bytes": 407974
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/m4 us late.nb2": {
+    "sha256": "213956a3b9762c81fc0a1f3c90713c61b7eaa4852df2e1e0016bba3f4d8617aa",
+    "bytes": 407973
+  },
+  "Art/Units/General/6-WorldWar/M4Sherman/m4 us tunisia.nb2": {
+    "sha256": "970ea0aa15499b0c7a371f875a7a02909f1131f208eb902d6577d1f1f9673e62",
+    "bytes": 407976
+  },
+  "Art/Units/General/7-PostModern/BMP2GreenTeam/BMP2GreenTeam.dds": {
+    "sha256": "644e892f224228fc550bdb739d043a75969b7409ac2f78b83b722c64d6835be4",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\BMP2GreenTeam\\BMP2GreenTeam.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/BMP2GreenTeam/BMP2GreenTeam.fxsxml": {
+    "sha256": "2cbbd886b02f3cf07c2aa3316885f860cbd4be892df226635a33a2ee638239c8",
+    "bytes": 3384,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\BMP2GreenTeam\\BMP2GreenTeam.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/BMP2GreenTeam/BMP2GreenTeam.gr2": {
+    "sha256": "9dafe704104db6c2a2afa122e03d13e19d99800fd582a8e3ee71a1da3b20177f",
+    "bytes": 25644,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\BMP2GreenTeam\\BMP2GreenTeam.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/BMP2GreenTeam/bmp2greenteam.nb2": {
+    "sha256": "1e83d3dd1b2e3e0e32f8ab328da4bdbb02e7785c14eef03e3a55dd677c80df8c",
+    "bytes": 218793
+  },
+  "Art/Units/General/7-PostModern/BMP2GreenTeam/fx_triggers_bmp2.ftsxml": {
+    "sha256": "9d5f6d1702b8a4905b0b12769032cfa25a1158fb061792f80480f9bd8dfbdb3f",
+    "bytes": 17674,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\BMP2GreenTeam\\fx_triggers_bmp2.ftsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Kuznetsov/Russia_Kuznetsov.dds": {
+    "sha256": "df970e91ecaa3403d8aedc61d7d5bdf555453633776bdef11b37fd6f9d91fe92",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\Kuznetsov\\Russia_Kuznetsov.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Kuznetsov/Russia_Kuznetsov.fxsxml": {
+    "sha256": "81d4925c9882280adcd986f798ec8f83016df5756d6ca97580cc244b5d92de7b",
+    "bytes": 3594,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\Kuznetsov\\Russia_Kuznetsov.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Kuznetsov/Russia_Kuznetsov.gr2": {
+    "sha256": "954dbd234cf6bccdd9db97c83ac4a040b56ebbfac4698230e7ef15bcf903664c",
+    "bytes": 42196,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\Kuznetsov\\Russia_Kuznetsov.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Kuznetsov/russia_kuznetsov.nb2": {
+    "sha256": "3ca4925acbaf37a231ee2741d37044cac55bc82fd004ab445ffcd1b6fe6bb4d9",
+    "bytes": 327342
+  },
+  "Art/Units/General/7-PostModern/Nimitz_Generic/SP_CVN_Nimitz_Generic_v1.fxsxml": {
+    "sha256": "0542aa267c88137904192d0d6cc3d772cc6fa402b5d2c86f0d2e0650541c9ca7",
+    "bytes": 3624,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\Nimitz_Generic\\SP_CVN_Nimitz_Generic_v1.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Nimitz_Generic/SP_CVN_Nimitz_Generic_v1.gr2": {
+    "sha256": "1a6228d62e5b60efbcbc881f93cb9ad922f0e31dc8b1752a5e066c86ea940847",
+    "bytes": 69968,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\Nimitz_Generic\\SP_CVN_Nimitz_Generic_v1.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Nimitz_Generic/SP_CVN_Nimitz_Generic_v1_Metallic.dds": {
+    "sha256": "1ec22ff2b7c9a2732c06bed43eb96244d513419579479af1e6f18908bbe8ae50",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\Nimitz_Generic\\SP_CVN_Nimitz_Generic_v1_Metallic.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Nimitz_Generic/SP_CVN_Nimitz_Generic_v1_diffuse.dds": {
+    "sha256": "e05fddd4115adf82560c52b187c6bcc1ceaa229b75726e2b33204503c8b7f299",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\7-PostModern\\Nimitz_Generic\\SP_CVN_Nimitz_Generic_v1_diffuse.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/7-PostModern/Nimitz_Generic/sp_cvn_nimitz_generic_v1.nb2": {
+    "sha256": "84f5dc3f2b98d40c8971d957546cf2bccc6ef528ec07d00a33af40492a4c58a3",
+    "bytes": 577621
+  },
+  "Art/Units/General/8-Information/Gerald Ford/Gerald Ford Diffuse.dds": {
+    "sha256": "461214a033582cc5e760dc16dfba1267a522c3750ab723957f8fee376e8ea831",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\8-Information\\Gerald Ford\\Gerald Ford Diffuse.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/8-Information/Gerald Ford/Gerald Ford Metallic.dds": {
+    "sha256": "8a01121914f846ead7ca2f0468a9e245fe9a36679353bb702b132e900189bc62",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\8-Information\\Gerald Ford\\Gerald Ford Metallic.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/8-Information/Gerald Ford/Gerald Ford.fxsxml": {
+    "sha256": "5a6206fd6c1443ce14ded0eb3f2d683d66443e7a8c9f4a18057db763ec34ef2c",
+    "bytes": 3589,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\8-Information\\Gerald Ford\\Gerald Ford.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/8-Information/Gerald Ford/Gerald Ford.gr2": {
+    "sha256": "8170fe94a5c2f54bbfc8be6e01d8282664d8569b40782a393f53d49fdce638df",
+    "bytes": 63916,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\8-Information\\Gerald Ford\\Gerald Ford.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/8-Information/Gerald Ford/gerald ford.nb2": {
+    "sha256": "492071bd3f7bf042c5691ad122de77c3c0a4e576f30f64ab61c53f1ea0bcd789",
+    "bytes": 485703
+  },
+  "Art/Units/General/8-Information/Marine888/Infantry_American.blend": {
+    "sha256": "28553bb8d4229565d44e62d3a1fd44871cf43ce4205fe9e3f1b66ffe3e104d97",
+    "bytes": 272272,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\8-Information\\Marine888\\Infantry_American.blend\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/8-Information/Shtorm/shtorm.nb2": {
+    "sha256": "97af030a917c6ee8cb50355bcde1a1423b39b4b0b5fdfbce5ae16cd4424ca15b",
+    "bytes": 818997,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\8-Information\\Shtorm\\shtorm.nb2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/PLAN_ArsenalShip_VLS_FWD.fxsxml": {
+    "sha256": "640509638214ab8a523a5a8871e52bffea7dca113f46acb6d1a2233cb87746d0",
+    "bytes": 3952,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\PLAN_ArsenalShip_VLS_FWD.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/PLAN_ArsenalShip_VLS_FWD.gr2": {
+    "sha256": "08bc27f2c8fb4eded8926b37c20283f120333df9b15953e0e23b847b7ee394fd",
+    "bytes": 247920,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\PLAN_ArsenalShip_VLS_FWD.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/PLAN_ArsenalShip_diff.dds": {
+    "sha256": "d284b0745cdfac57723aad52779b9bc4a7b1ac85a3acdbca81e8da94af7b616d",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\PLAN_ArsenalShip_diff.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/PLAN_ArsenalShip_sref.dds": {
+    "sha256": "61d9b8c36c64bdcfd67f8b9ea6987a5b3040e7d73c951e35f83528eab9cd1c2d",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\PLAN_ArsenalShip_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/USN_ArsenalShip_VLS_FWD.fxsxml": {
+    "sha256": "c823d17f0246101dfacf3af69c30b932f2b4f42e8dd5d8715d847f0c28e9fd6f",
+    "bytes": 3951,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\USN_ArsenalShip_VLS_FWD.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/USN_ArsenalShip_VLS_FWD.gr2": {
+    "sha256": "9dc8fcaddc12ebeb0d215dab1cb1c3adbf97d5376559e854a6420fb32a5eb3c8",
+    "bytes": 179036,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\USN_ArsenalShip_VLS_FWD.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/USN_ArsenalShip_diff.dds": {
+    "sha256": "891c7957f0fd79175f15fc042f8ed35a742bed05093c29ffd803f6e564d070a3",
+    "bytes": 1398256,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\USN_ArsenalShip_diff.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/USN_ArsenalShip_sref.dds": {
+    "sha256": "2fb7b7b42170bf4aa5a9a908e73b318d696c36715d03cf6342304293855cbe4d",
+    "bytes": 1398256,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\USN_ArsenalShip_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/fx_triggers_vls_ieup_arsenalship.ftsxml": {
+    "sha256": "a42292fc40cb6e7a0830e15cbb0ce0cbad8407e97d8b2b574acb8f83a05a8b58",
+    "bytes": 37984,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\General\\9-Future\\VLS\\fx_triggers_vls_ieup_arsenalship.ftsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/General/9-Future/VLS/plan_arsenalship_vls_fwd.nb2": {
+    "sha256": "b4232ee7ff079f7a60d4a45fb73c3dfe19d71bc6423022908fae16c8438950a1",
+    "bytes": 2814433
+  },
+  "Art/Units/General/9-Future/VLS/usn_arsenalship_vls_fwd.nb2": {
+    "sha256": "96f1bad52cd4955542f37ee846a0574739a4a3e17588d5f9ca1ef34d007be1c8",
+    "bytes": 3053585
+  },
+  "Art/Units/Policy/01-Liberty/Knight/gothic_knight.fxsxml": {
+    "sha256": "fc1b4c2c92e9e5db9223acc7c37f7579f06ea79c39012550086d18352adad36f",
+    "bytes": 3647,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\01-Liberty\\Knight\\gothic_knight.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/01-Liberty/Knight/gothic_knight.gr2": {
+    "sha256": "c5f61e2de728cd42c6d4cfae93596d892eb314600adbf53ced9b6d8415ca1d04",
+    "bytes": 57476,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\01-Liberty\\Knight\\gothic_knight.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/01-Liberty/Knight/gothic_knight.nb2": {
+    "sha256": "d5e6c7b7b46a031a9a37dfb787f6e590ecb47f3feac502dc9e0fa3fe354f5166",
+    "bytes": 288320
+  },
+  "Art/Units/Policy/01-Liberty/Reichritter/Civ5Screen0038.jpg": {
+    "sha256": "99fccced37f30d7d9c1aec884b93ed83377db0bf6ac1481ef5b6825b0d844b9e",
+    "bytes": 594060,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\01-Liberty\\Reichritter\\Civ5Screen0038.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/01-Liberty/Reichritter/Civ5Screen0041.jpg": {
+    "sha256": "de6152a06cc48325c348a959f8b7d6de829b90f7569fd54a81fd32d31d046f91",
+    "bytes": 546414,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\01-Liberty\\Reichritter\\Civ5Screen0041.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/01-Liberty/Reichritter/Civ5Screen0044.jpg": {
+    "sha256": "a9da286a22ca2ab49240ea02c0660bd0478552f302d2b99cbbb2016a8e673655",
+    "bytes": 539247,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\01-Liberty\\Reichritter\\Civ5Screen0044.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/01-Liberty/Reichritter/Civ5Screen0047.jpg": {
+    "sha256": "26ad26f22bc1f026c6d39f537a225a12327fedffbb0cff07509bad9c4e3f36fa",
+    "bytes": 89783,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\01-Liberty\\Reichritter\\Civ5Screen0047.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/03-Piety/GreatCross/GreatCross.jpg": {
+    "sha256": "588a7ed1ab25499ecc87c25de076e103316e4b82ae135b7440f4c0487664d4a7",
+    "bytes": 32727,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\03-Piety\\GreatCross\\GreatCross.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/03-Piety/Longswordsman_Hospitaller/Longswordsman_Hospitaller.jpg": {
+    "sha256": "5e898309c8a100268496c78bad2b1184bdb3edebd34a5be66d6eb27ac7e3d3e9",
+    "bytes": 39038,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\03-Piety\\Longswordsman_Hospitaller\\Longswordsman_Hospitaller.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/03-Piety/Longswordsman_Templar/Longswordsman_Templar.jpg": {
+    "sha256": "74e6e9f0ab3aee1d9f8e0351a2683ebbda698ef2e263b913d267814b33e3020d",
+    "bytes": 33609,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\03-Piety\\Longswordsman_Templar\\Longswordsman_Templar.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/03-Piety/Longswordsman_Teutonic/Longswordsman_Teutonic.jpg": {
+    "sha256": "3e97083048314f0816c8690a888499286d279ec794b2bad25cfb01b65a38afe9",
+    "bytes": 34965,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\03-Piety\\Longswordsman_Teutonic\\Longswordsman_Teutonic.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Bashtnik.dds": {
+    "sha256": "2d2965253ee15050c2f3c01b6b3f0ed399c7a9cb9eac767019a6652d69e82afd",
+    "bytes": 43856,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Bashtnik.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Bashtnik.fxsxml": {
+    "sha256": "ad4f2ccf15db993bd390096300a741773bc48c916cba95347ff667b103dbeb82",
+    "bytes": 3485,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Bashtnik.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Bashtnik.gr2": {
+    "sha256": "9db7357e0138579eeb030c5640415fed293d5f699e22ef0af82df995ddcb9dc8",
+    "bytes": 38320,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Bashtnik.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Bashtnik_gloss.dds": {
+    "sha256": "33a017ec71994f82321b6370c29307d84fc979b5cdf481e82269488980b83308",
+    "bytes": 43856,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Bashtnik_gloss.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Bashtnik_helm.dds": {
+    "sha256": "1b857feb3c65acfaee58667f1cf4d09a6d0783027f9425e0fcd2d43bebec70d3",
+    "bytes": 43856,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Bashtnik_helm.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Bashtnik_helm_gloss.dds": {
+    "sha256": "2b0a31f883dafea75e14cca82a2bd954b65cce5b2867a77cd58aa8746ecee255",
+    "bytes": 43856,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Bashtnik_helm_gloss.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Pikeman_German.dds": {
+    "sha256": "0dd6131e6600ab3d4968ad786ef5f7839c1a7dc9f6da408085e33fbb6bc8b774",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Pikeman_German.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/Pikeman_German_gloss.dds": {
+    "sha256": "074dc113767a8335e505b507e17bd1718f7396b17976a425b9c28d8052fa7aec",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Bashtnik\\Pikeman_German_gloss.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Bashtnik/bashtnik.nb2": {
+    "sha256": "d99fc6ba69a6853942fcbda5f2e1e79f82dd18b888c51b3a384a9c9230fff82d",
+    "bytes": 162070
+  },
+  "Art/Units/Policy/04-Patronage/Longbowman_Greece/Longbowman_Greece.blend": {
+    "sha256": "fa12d37a30aeca518f549964d0eb048852bebc68343fc5da4687d0dfc9797619",
+    "bytes": 302784,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Longbowman_Greece\\Longbowman_Greece.blend\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Longbowman_Greece/Longbowman_Greece.jpg": {
+    "sha256": "a01ce9cbd412a2a90262f80ced3e088aaa8560e2b5be8b1317ef83f570355457",
+    "bytes": 25203,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Longbowman_Greece\\Longbowman_Greece.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Rome/Knight/Knight_Rome.jpg": {
+    "sha256": "6b84e702d0a63504917da85b96050973ce296ac82619944aeb01190075899e41",
+    "bytes": 56913,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Rome\\Knight\\Knight_Rome.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Shenji Musketeer/shenji_armor09.fxsxml": {
+    "sha256": "0300f1e4bd2ec330496f26446ef1d305cbc0ab66ff50babaffa1f3a19a814989",
+    "bytes": 3478,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Shenji Musketeer\\shenji_armor09.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Shenji Musketeer/shenji_armor09.gr2": {
+    "sha256": "4e9ad612bd92f44b7c90fb2da25cc50ecaa45e38f57e51a916a077c6ba952ddd",
+    "bytes": 212400,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Shenji Musketeer\\shenji_armor09.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Shenji Musketeer/shenji_armor09.nb2": {
+    "sha256": "e1427d00f7ed519b032c09027451f179dd3b710b75110f691423f1c8f21398fb",
+    "bytes": 1368230
+  },
+  "Art/Units/Policy/04-Patronage/Shenji Musketeer/shenji_armor09_diff.dds": {
+    "sha256": "ba8c63321fbbc7f08fd88a8076e2814acbecaa6ebd364ce8ad451337733ed793",
+    "bytes": 699216,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Shenji Musketeer\\shenji_armor09_diff.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/04-Patronage/Shenji Musketeer/shenji_armor09_sref.dds": {
+    "sha256": "1cf6573e828e77405ca577c146ce81cb69e27ca05dec49e65608a707e6af7604",
+    "bytes": 174928,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\04-Patronage\\Shenji Musketeer\\shenji_armor09_sref.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/05-Aesthetics/DVC_MachineGun/fx_triggers_u_korean_hwacha.ftsxml": {
+    "sha256": "fe10c0210bbfe911d1217d55fabf4bf8ecc6986161e48c1d6d22861081910be1",
+    "bytes": 39548
+  },
+  "Art/Units/Policy/05-Aesthetics/DVC_MachineGun/multibarre.dds": {
+    "sha256": "d466674230769408b25a0be0b301cef4225cebc2319a42437f89c19683c918c5",
+    "bytes": 349680
+  },
+  "Art/Units/Policy/05-Aesthetics/DVC_MachineGun/multibarre.fxsxml": {
+    "sha256": "2659929bcc8d26e146c02f399db0973fdd5afd1f9f1c713fc7816c0141afed9e",
+    "bytes": 4250
+  },
+  "Art/Units/Policy/05-Aesthetics/DVC_MachineGun/multibarre.gr2": {
+    "sha256": "582df5647faeb8d00487447cf26f43dd5d6d20c3d69b7dc7babca67a833056d1",
+    "bytes": 135848
+  },
+  "Art/Units/Policy/05-Aesthetics/DVC_MachineGun/multibarre.nb2": {
+    "sha256": "e348b0d947fb8848e0ddab5188c4aa945407d27ea48314a6b3e38a89585142d5",
+    "bytes": 1267512
+  },
+  "Art/Units/Policy/06-Commerce/Musket_Landsknecht/landsknecht_musket_a.fxsxml": {
+    "sha256": "f4eea1018451927e511ac9e8fb8d99fe14f79458a188ccc4e8a77d7543f761b9",
+    "bytes": 3855,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\06-Commerce\\Musket_Landsknecht\\landsknecht_musket_a.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/06-Commerce/Musket_Landsknecht/landsknecht_musket_a.gr2": {
+    "sha256": "00e94d50174d8f27b0d37a1653292a5ca0213bdf5ae9cf9dbbd9b08f84bfa89a",
+    "bytes": 36752,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\06-Commerce\\Musket_Landsknecht\\landsknecht_musket_a.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/06-Commerce/Musket_Landsknecht/landsknecht_musket_a.nb2": {
+    "sha256": "211de1fcf74960862f92cc5fdea716f9918747facb4110d78dbbe488b8da13d5",
+    "bytes": 176722
+  },
+  "Art/Units/Policy/09-Freedom/Supermarine_Spitfire_MK_V/Supermarine_Spitfire_MK_V.blend": {
+    "sha256": "67c2546e3074139707b0724c7f614ba29a8616213db3aa63cea8a65efc14e435",
+    "bytes": 374356,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\09-Freedom\\Supermarine_Spitfire_MK_V\\Supermarine_Spitfire_MK_V.blend\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/09-Freedom/Supermarine_Spitfire_MK_V/Supermarine_Spitfire_MK_V.jpg": {
+    "sha256": "76559a363c0d33f353d1bcde9cb357f0ebb64568df9d9d2aeb9e7ea85b7bb582",
+    "bytes": 22972,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\09-Freedom\\Supermarine_Spitfire_MK_V\\Supermarine_Spitfire_MK_V.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/10-Order/KV-2/KV-2.jpg": {
+    "sha256": "cf79d3b2c425202eb7d62350c3205db8e8b35868dfce1f0bf28669bb0d987e07",
+    "bytes": 27670,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\10-Order\\KV-2\\KV-2.jpg\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/11-Autocracy/Sdkfz251/GER_SdKfz_251_D_win.dds": {
+    "sha256": "8cf398317abb535b0ac17d5a99be315747229a4130d58c9ff15ff31034e4a6b6",
+    "bytes": 349680,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\11-Autocracy\\Sdkfz251\\GER_SdKfz_251_D_win.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/11-Autocracy/Sdkfz251/GER_SdKfz_251_D_win.fxsxml": {
+    "sha256": "c9b58fa5311abd75f78b207c6c981874ebf2daf594e6bf83356fa8bdd90dee37",
+    "bytes": 3394,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\11-Autocracy\\Sdkfz251\\GER_SdKfz_251_D_win.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/11-Autocracy/Sdkfz251/GER_SdKfz_251_D_win.gr2": {
+    "sha256": "a4028930ca6bd39e70d0e398b98e9ebb5e549bd7a974dad87c54122411463dcb",
+    "bytes": 229940,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\11-Autocracy\\Sdkfz251\\GER_SdKfz_251_D_win.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/11-Autocracy/Sdkfz251/GER_SdKfz_251_Track_D_win.dds": {
+    "sha256": "b9eae2bff69a4cbb21d45c281ae556db4143a958d7ecff9c25f430827e8e1ab2",
+    "bytes": 87536,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Policy\\11-Autocracy\\Sdkfz251\\GER_SdKfz_251_Track_D_win.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Policy/11-Autocracy/Sdkfz251/ger_sdkfz_251_d_win.nb2": {
+    "sha256": "2834ad0076409987e2e8525d2e30b65ce2ed4e44d773f225032b3f6ec8df2def",
+    "bytes": 2707780
+  },
+  "Art/Units/Unique/Byzantium/limitanei/limitaneiV1.fxsxml": {
+    "sha256": "eadfd5ae2bb8ae005ad2296f06cc43c689b8e73710b7a6c057acdab2435401b6",
+    "bytes": 3488,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Unique\\Byzantium\\limitanei\\limitaneiV1.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Unique/Byzantium/limitanei/limitaneiV1.gr2": {
+    "sha256": "07b67b8960f10e252b4b23cec966cbdc93da075b191eb0fec56b454f87df3435",
+    "bytes": 95260,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Unique\\Byzantium\\limitanei\\limitaneiV1.gr2\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Unique/Byzantium/limitanei/limitaneiv1.nb2": {
+    "sha256": "b998788fbca741d340ba82a25757c8d7943abea2df9bcf1a7d5ecedf6e0e9946",
+    "bytes": 532830
+  },
+  "Art/Units/Unique/Byzantium/limitanei/xangelo_BYZ_infantry_01_diffuse.dds": {
+    "sha256": "1ef114931619d0191037a53d9a6977f457d189190fc622181fbfe313264d4892",
+    "bytes": 131200,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Unique\\Byzantium\\limitanei\\xangelo_BYZ_infantry_01_diffuse.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Unique/Byzantium/limitanei/xangelo_BYZ_infantry_01_specular.dds": {
+    "sha256": "f4d2d82a0c11d8e754d50d826f6ee674724a84533978e9520762cf72252c3c0b",
+    "bytes": 262272,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Unique\\Byzantium\\limitanei\\xangelo_BYZ_infantry_01_specular.dds\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  },
+  "Art/Units/Unique/German/tiger_germany.fxsxml": {
+    "sha256": "efd4ba3a5895e080c1625f198cf30c3cf147b883d79226d1137a671570e943f4",
+    "bytes": 3231,
+    "import": "1",
+    "project": "<Content Include=\"Art\\Units\\Unique\\German\\tiger_germany.fxsxml\">\r\n      <SubType>Lua</SubType>\r\n      <ImportIntoVFS>True</ImportIntoVFS>\r\n    </Content>"
+  }
+}
