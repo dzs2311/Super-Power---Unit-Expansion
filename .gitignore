@@ -10,3 +10,9 @@ build-*.log
 ArtSource/**/*.exe
 ArtSource/**/*.dll
 ArtSource/**/*.exe.config
+
+# HeliCarrier 美术风格迭代工作目录（候选与中间产物，不纳入版本库）
+ArtSource/HeliCarrier_ArtStyle_*/
+
+# Nexus Buddy 工具运行缓存
+ArtSource/**/_tools/_tmp/
